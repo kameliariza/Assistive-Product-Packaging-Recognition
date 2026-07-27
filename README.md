@@ -1,4 +1,4 @@
-# Journal1 — FIXED26 FAST/DEEP reproducibility package
+# Product Packaging Recognition - FIXED26 FAST/DEEP reproducibility package
 
 Clean, GitHub-ready research package for the Qwen inference core and evaluation
 artifacts used by the FIXED26 FAST and DEEP routes.
