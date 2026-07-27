@@ -1,0 +1,3503 @@
+image_name,image_path,glm_ocr_text,glm_ocr_latency_s,error,gt_view,gt_quality,gt_brand,gt_product_name,gt_variant,gt_bpom,glm_ocr_text_clean,brand_final,product_name_final,variant_final,bpom_final,kb_score,kb_margin,kb_evidence,kb_rank,glm_ocr_text_for_kb,detected_codes,brand_match_glm_kb,product_match_glm_kb,variant_match_glm_kb,brand_or_product_match_glm_kb
+tb_0003.jpg,images/tb_0003.jpg,"KOMPOSISI/INGREDIENTS
+Ikan Sarden/Sardines (64,52%), Air/Water,
+Cabe Merah Besar/Chilli (7,10%), Bumbu-Bumbu
+(mengandung penguat rasa (Mononatrium Glutamat))/
+Spices (Contains of Flavour Enhancer (Monosodium Glutamate)),
+Minyak Nabati/Vegetable Oil, Pasta Tomat/Tomato Poste,
+Cabe Merah Kecil/Chilli (2,10%),
+Pati Modifikasi/Modified Starch.
+""Mengandung alergen, ilhat daftar yang dicetak tebal",12.607242345809937,,back,usable,Del Monte,Pasta Tomat,Tomato Paste,ML 519910036078,"KOMPOSISI/INGREDIENTS
+Ikan Sarden/Sardines (64,52%), Air/Water,
+Cabe Merah Besar/Chilli (7,10%), Bumbu-Bumbu
+(mengandung penguat rasa (Mononatrium Glutamat))/
+Spices (Contains of Flavour Enhancer (Monosodium Glutamate)),
+Minyak Nabati/Vegetable Oil, Pasta Tomat/Tomato Poste,
+Cabe Merah Kecil/Chilli (2,10%),
+Pati Modifikasi/Modified Starch.
+""Mengandung alergen, ilhat daftar yang dicetak tebal",,,,,50.0,0.0,brand_phrase,11059,"KOMPOSISI/INGREDIENTS
+Ikan Sarden/Sardines (64,52%), Air/Water,
+Cabe Merah Besar/Chilli (7,10%), Bumbu-Bumbu
+(mengandung penguat rasa (Mononatrium Glutamat))/
+Spices (Contains of Flavour Enhancer (Monosodium Glutamate)),
+Minyak Nabati/Vegetable Oil, Pasta Tomat/Tomato Poste,
+Cabe Merah Kecil/Chilli (2,10%),
+Pati Modifikasi/Modified Starch.
+""Mengandung alergen, ilhat daftar yang dicetak tebal",NABATIVEGETABLEOILPAST NATRIUMGLUTAMATSPICESC,False,False,False,False
+tb_0006.jpg,images/tb_0006.jpg,"Kobe
+Britibu Aduk
+Nasi Uduk
+Bumbu Aduk
+
+TANGGAL
+ADUK GAK
+USAH DIMA SAK
+DI TUANG
+HE NASI
+MATANG
+
+SCAN
+UNTUK VIDEO
+CARA MEMBUAT
+
+Membuat Nasi Uduk semakin praktis dan mudah:
+
+Campur 500g nasi hangat dengan 1 bungkus Kobe Bumbu Nasi Uduk. aduk hingga rata.
+
+Mix 500g warm rice with 1 pack of Kobe Bumbu Nasi Uduk. Mix thoroughly.
+
+Social Media: @d",5.858607053756714,,back,usable,KOBE,Bumbu Nasi Uduk,Ayam,MD 655631033021,"Kobe
+Britibu Aduk
+Nasi Uduk
+Bumbu Aduk
+TANGGAL
+ADUK GAK
+USAH DIMA SAK
+DI TUANG
+HE NASI
+MATANG
+SCAN
+UNTUK VIDEO
+CARA MEMBUAT
+Membuat Nasi Uduk semakin praktis dan mudah:
+Campur 500g nasi hangat dengan 1 bungkus Kobe Bumbu Nasi Uduk. aduk hingga rata.
+Mix 500g warm rice with 1 pack of Kobe Bumbu Nasi Uduk. Mix thoroughly.
+Social Media: @d",,,,,65.34,0.0,brand_phrase;product_cov_0.67,4764,"Kobe
+Britibu Aduk
+Nasi Uduk
+Bumbu Aduk
+TANGGAL
+ADUK GAK
+USAH DIMA SAK
+DI TUANG
+HE NASI
+MATANG
+SCAN
+UNTUK VIDEO
+CARA MEMBUAT
+Membuat Nasi Uduk semakin praktis dan mudah:
+Campur 500g nasi hangat dengan 1 bungkus Kobe Bumbu Nasi Uduk. aduk hingga rata.
+Mix 500g warm rice with 1 pack of Kobe Bumbu Nasi Uduk. Mix thoroughly.
+Social Media: @d",NASIHANGATDENGAN1BUNGK NASIMATANGSCANUNTUKVID NASIUDUKADUKHINGGARATA NASIUDUKBUMBUADUKTANGG NASIUDUKMIXTHOROUGHLYS NASIUDUKSEMAKINPRAKTIS,False,False,False,False
+tb_0014.jpg,images/tb_0014.jpg,"Batch No., Mfg. Date & Exp. Date:
+
+4 1 6 9 8 1
+
+S F P 2 4
+
+S F P 2 7
+```markdown
+
+Batch No., Mfg. Date & Exp. Date:
+
+4 1 6 9 8 1
+
+S F P 2 4
+
+S F P 2 7
+```
+```
+Batch No., Mfg. Date & Exp. Date:
+
+4 1 6 9 8 1
+
+S F P 2 4
+
+S F P 2 7
+```",5.819869518280029,,bottom,unidentifiable,,,,,"Batch No., Mfg. Date & Exp. Date:
+4 1 6 9 8 1
+S F P 2 4
+S F P 2 7",,,,,0.0,0.0,,,"Batch No., Mfg. Date & Exp. Date:
+4 1 6 9 8 1
+S F P 2 4
+S F P 2 7",,,,,False
+tb_0018.jpg,images/tb_0018.jpg,"DERMATOLOGIST
+TESTED FOR
+SENSITIVE SKIN
+
+Cetaphil®
+
+Gentle Skin Cleanser
+
+All Skin Types
+
+Hydrates as it cleanses, to help soothe and replenish skin's moisture
+
+Hydrating Glycerin,
+Vitamin B3 & Pro-Vitamin B5
+
+SKIN SENSITIVITY
+5
+SIGNS
+
+1 Litre
+P55941-D
+GALDERMA2
+1 Litre
+DERMATOLOGIST
+TESTED FOR",5.317955732345581,,front,usable,CETAPHIL,Gentle Skin Cleanser,,NA18250702388,"DERMATOLOGIST
+TESTED FOR
+SENSITIVE SKIN
+Cetaphil®
+Gentle Skin Cleanser
+All Skin Types
+Hydrates as it cleanses, to help soothe and replenish skin's moisture
+Hydrating Glycerin,
+Vitamin B3 & Pro-Vitamin B5
+SKIN SENSITIVITY
+5
+SIGNS
+1 Litre
+P55941-D
+GALDERMA2",,,,,30.277,0.004,product_cov_0.67,5881,"DERMATOLOGIST
+TESTED FOR
+SENSITIVE SKIN
+Cetaphil®
+Gentle Skin Cleanser
+All Skin Types
+Hydrates as it cleanses, to help soothe and replenish skin's moisture
+Hydrating Glycerin,
+Vitamin B3 & Pro-Vitamin B5
+SKIN SENSITIVITY
+5
+SIGNS
+1 Litre
+P55941-D
+GALDERMA2",,False,False,,False
+tb_0023.jpg,images/tb_0023.jpg,"Vaseline®
+HEALTHY BRIGHT™
+
+UV Extra
+Brightening
+
+GlutaGlow
+Lotion
+
+KULIT CERAH TERASA
+LEMBAP DALAM 3 HARI*
+
+10x Active Niacinamide^
+Triple UV Filters
+
+Vaseline® Jelly
+
+FORMULA TIDAK LENGKET 200 mL",4.678213834762573,,front,usable,VASELINE,Healthy Bright UV Extra Brightening (Lotion),,NA18240118418,"Vaseline®
+HEALTHY BRIGHT™
+UV Extra
+Brightening
+GlutaGlow
+Lotion
+KULIT CERAH TERASA
+LEMBAP DALAM 3 HARI*
+10x Active Niacinamide^
+Triple UV Filters
+Vaseline® Jelly
+FORMULA TIDAK LENGKET 200 mL",VASELINE,Healthy Bright UV Extra Brightening (Lotion),,NA18240118418,84.322,0.0,brand_phrase;product_cov_1.00,16550,"Vaseline®
+HEALTHY BRIGHT™
+UV Extra
+Brightening
+GlutaGlow
+Lotion
+KULIT CERAH TERASA
+LEMBAP DALAM 3 HARI*
+10x Active Niacinamide^
+Triple UV Filters
+Vaseline® Jelly
+FORMULA TIDAK LENGKET 200 mL",NAMIDETRIPLEUVFILTERSV NKULITCERAHTERASALEMBA,True,True,,True
+tb_0027.jpg,images/tb_0027.jpg,"BB 210026
+16:24 TF405141
+```markdown
+
+BB 210026
+16:24 TF405141
+```
+```
+```
+ZINC
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```",7.1115403175354,,bottom,unidentifiable,,,,,"BB 210026
+16:24 TF405141
+ZINC",,,,,0.0,0.0,,13576,"BB 210026
+16:24 TF405141
+ZINC",,,,,False
+tb_0028.jpg,images/tb_0028.jpg,"SIG 737 761
+5
+SIG
+5
+5
+SIG
+737 761
+5
+SIG
+5
+737 761
+5
+SIG
+5
+737 761
+5
+SIG
+5
+737 761
+5
+SIG
+5
+737 761
+5
+S",6.261928081512451,,bottom,unidentifiable,,,,,"SIG 737 761
+5
+SIG
+737 761
+S",,,,,0.0,0.0,,,"SIG 737 761
+5
+SIG
+737 761
+S",,,,,False
+tb_0029.jpg,images/tb_0029.jpg,"8 997016 370314
+
+Batch No.: MFP : 9H0Q
+Best Before: AUG27
+
+BPOM RI
+BPOM RI NKIT230000016
+
+Distributed by:
+PT Victoria Care Indonesia Tbk
+Puri Indah Financial Tower Lt. 10-11,
+Jl. Puri Lingkar Dalam Blok T-8, Kembangan,
+Jakarta - Indonesia
+
+Trademark Reg No. IDM000244079
+```markdown
+
+BPOM RI
+BPOM",5.284361839294434,,bottom,usable,MIRANDA,Hair Color Natural Black Mc-1.,,NA11151002171,"8 997016 370314
+Batch No.: MFP : 9H0Q
+Best Before: AUG27
+BPOM RI
+BPOM RI NKIT230000016
+Distributed by:
+PT Victoria Care Indonesia Tbk
+Puri Indah Financial Tower Lt. 10-11,
+Jl. Puri Lingkar Dalam Blok T-8, Kembangan,
+Jakarta - Indonesia
+Trademark Reg No. IDM000244079
+BPOM",MIRANDA,Hair Color MC-1 Natural Black 2.0,,NKIT230000016,100.134,77.416,bpom_exact,6761,"8 997016 370314
+Batch No.: MFP : 9H0Q
+Best Before: AUG27
+BPOM RI
+BPOM RI NKIT230000016
+Distributed by:
+PT Victoria Care Indonesia Tbk
+Puri Indah Financial Tower Lt. 10-11,
+Jl. Puri Lingkar Dalam Blok T-8, Kembangan,
+Jakarta - Indonesia
+Trademark Reg No. IDM000244079
+BPOM",NANCIALTOWERLT1011JLPU NKIT230000016 NKIT230000016DISTRIBUT NKIT230000016DISTRIBUTE NKIT230000016DISTRIBUTED,True,False,,True
+tb_0034.jpg,images/tb_0034.jpg,"NATURAL
+ANTI-BACTERIAL
+
+Anti Bacterial Mouthwash
+
+Total Care®
+
+NO ALCOHOL CPC TECH
+
+Sensitive Teeth
+
+DIGUNAKAN
+UNTUK GIGI
+SENSITIF
+
+LONG LASTING FRESHNESS
+
+Drink Smooth
+& Teq Ipsa Oil
+
+260 ml
+124.272",4.982308626174927,,front,usable,TOTAL CARE,Mouthwash,Sensitive Teeth,NA18211400061,"NATURAL
+ANTI-BACTERIAL
+Anti Bacterial Mouthwash
+Total Care®
+NO ALCOHOL CPC TECH
+Sensitive Teeth
+DIGUNAKAN
+UNTUK GIGI
+SENSITIF
+LONG LASTING FRESHNESS
+Drink Smooth
+& Teq Ipsa Oil
+260 ml
+124.272",,,,,46.281,0.012,product_cov_1.00,9547,"NATURAL
+ANTI-BACTERIAL
+Anti Bacterial Mouthwash
+Total Care®
+NO ALCOHOL CPC TECH
+Sensitive Teeth
+DIGUNAKAN
+UNTUK GIGI
+SENSITIF
+LONG LASTING FRESHNESS
+Drink Smooth
+& Teq Ipsa Oil
+260 ml
+124.272",ML124272 NAKANUNTUKGIGISENSITIF NATURALANTIBACTERIALAN NKSMOOTHTEQIPSAOIL260M,False,False,False,False
+tb_0035.jpg,images/tb_0035.jpg,"NIVEA
+
+Extra Bright
+10
+SUPER
+VITAMINS &
+SKIN FOODS
+SERUM
+
+NIACINAMIDE
+
+Super Vitamin
+100x*
+Mencerahkan Kulit & 
+Menyamarkan Flek Hitam 
+membandel dalam 7 Hari**
+
+SPF-15
+```markdown
+
+NIVEA
+
+Extra Bright
+10
+SUPER
+VITAMINS &
+SKIN FOODS
+SERUM
+
+NIACINAMIDE
+
+Super Vitamin
+100x*
+Mencerahkan Kulit",5.352180004119873,,front,usable,NIVEA,Body Serum Extra Bright 10 Super Vitamins & Skin Foods Youth Perfect SPF 15,,NA49240100067,"NIVEA
+Extra Bright
+10
+SUPER
+VITAMINS &
+SKIN FOODS
+SERUM
+NIACINAMIDE
+Super Vitamin
+100x*
+Mencerahkan Kulit &
+Menyamarkan Flek Hitam
+membandel dalam 7 Hari**
+SPF-15
+Mencerahkan Kulit",NIVEA,Extra Bright 10 Super Vitamins & Skin Foods Serum SPF 15,,NA18210107952,85.581,10.481,brand_phrase;product_cov_1.00,10232,"NIVEA
+Extra Bright
+10
+SUPER
+VITAMINS &
+SKIN FOODS
+SERUM
+NIACINAMIDE
+Super Vitamin
+100x*
+Mencerahkan Kulit &
+Menyamarkan Flek Hitam
+membandel dalam 7 Hari**
+SPF-15",NAMIDESUPERVITAMIN100X NKULITMENYAMARKANFLEKH,True,False,,True
+tb_0036.jpg,images/tb_0036.jpg,"Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya terlindungi:
+
+Mencerahkan kulit
+
+Melindungi kulit dari paparan blue light
+
+Membuat warna kulit tampak merata
+
+Menyamarkan bekas jerawat
+
+Menjaga kelembaban kulit
+
+BPOM RI
+
+8 993137 688628
+```markdown
+
+Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya ter",4.964178562164307,,side,usable,WARDAH,Lightening Day Cream Advanced Niacinamide,,NA18200101729,"Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya terlindungi:
+Mencerahkan kulit
+Melindungi kulit dari paparan blue light
+Membuat warna kulit tampak merata
+Menyamarkan bekas jerawat
+Menjaga kelembaban kulit
+BPOM RI
+8 993137 688628
+Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya ter",,,,,65.902,1.878,brand_phrase;product_cov_0.67,14046,"Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya terlindungi:
+Mencerahkan kulit
+Melindungi kulit dari paparan blue light
+Membuat warna kulit tampak merata
+Menyamarkan bekas jerawat
+Menjaga kelembaban kulit
+BPOM RI
+8 993137 688628
+Wardah Lightening dengan Advanced Niacinamide, berikan 5 manfaat untuk kulit cerah bercahaya ter",NADVANCEDNIACINAMIDEBE NAKULITTAMPAKMERATAMEN NKULITBPOMRI8993137688 NKULITMELINDUNGIKULITD,False,False,,False
+tb_0037.jpg,images/tb_0037.jpg,"With MossCellTec™ No.1
+Strengthen skin barrier against urban aggressors.
+
+Radiance
+And Spot Care
+
+Jeju Green Tea
+Water
+
+Lipo Amino
+Acids
+
+For Normal to Oily & Acne Prone Skin",5.378736257553101,,side,usable,AZARINE,Pure Radiance Barrier Moisturizer,,NA18230102264,"With MossCellTec™ No.1
+Strengthen skin barrier against urban aggressors.
+Radiance
+And Spot Care
+Jeju Green Tea
+Water
+Lipo Amino
+Acids
+For Normal to Oily & Acne Prone Skin",,,,,36.097,0.696,product_cov_0.75,884,"With MossCellTec™ No.1
+Strengthen skin barrier against urban aggressors.
+Radiance
+And Spot Care
+Jeju Green Tea
+Water
+Lipo Amino
+Acids
+For Normal to Oily & Acne Prone Skin",NAGGRESSORSRADIANCEAND,False,False,,False
+tb_0041.jpg,images/tb_0041.jpg,"NUTRITION INFORMATION
+
+Serving Size 27.6g (3 x 85kcal) per Pack
+Amount Per Serving Energy from Fat
+Lymek Total/Total Fat
+Lymek Trans/Trans Fat
+Lymek Cholesterol
+Lymek Sugars/Monounsaturated Fat
+Lymek Total/Sodium/Ganda/Polunsaturated Fat
+Lymek Sugars/Saturated Fat
+Protein
+Lymek Total/Carbohydrates
+Sarah Pangan/Dietary Fiber
+Gula / Sugars
+Garam (Natrium) Diatomium
+
+Per Satjan/Serving 130 kcal / kcal
+50 kcal / k",5.329963684082031,,back,usable,Oreo,Biskuit Sandwich Cokelat dengan Krim,Vanila (Double Stuf),MD 242839003900650,"NUTRITION INFORMATION
+Serving Size 27.6g (3 x 85kcal) per Pack
+Amount Per Serving Energy from Fat
+Lymek Total/Total Fat
+Lymek Trans/Trans Fat
+Lymek Cholesterol
+Lymek Sugars/Monounsaturated Fat
+Lymek Total/Sodium/Ganda/Polunsaturated Fat
+Lymek Sugars/Saturated Fat
+Protein
+Lymek Total/Carbohydrates
+Sarah Pangan/Dietary Fiber
+Gula / Sugars
+Garam (Natrium) Diatomium
+Per Satjan/Serving 130 kcal / kcal
+50 kcal / k",,,,,45.191,1.005,product_cov_1.00,6180,"NUTRITION INFORMATION
+Serving Size 27.6g (3 x 85kcal) per Pack
+Amount Per Serving Energy from Fat
+Lymek Total/Total Fat
+Lymek Trans/Trans Fat
+Lymek Cholesterol
+Lymek Sugars/Monounsaturated Fat
+Lymek Total/Sodium/Ganda/Polunsaturated Fat
+Lymek Sugars/Saturated Fat
+Protein
+Lymek Total/Carbohydrates
+Sarah Pangan/Dietary Fiber
+Gula / Sugars
+Garam (Natrium) Diatomium
+Per Satjan/Serving 130 kcal / kcal
+50 kcal / k",MDIATOMIUMPERSATJANSER NATRIUMDIATOMIUMPERSAT,False,False,False,False
+tb_0042.jpg,images/tb_0042.jpg,"Sakura dengan
+yahkan lama selembut
+kasih sayang Ibu
+
+Mood scent
+
+Penelitian telah membuktikan bahwa sentuhan kasih sayang orang tua dan arma, bisa mempengaruhi suasana hati dan perkembangan bayi.
+
+Tm ahli Cussons Baby telah merancang produk ini dengan teknologi Moodscent™ (LOVE), yang mampu membantu bayi merasakan lembutnya sentuhan kasih sayang Ibu.
+
+parents' loving touch and familiar scents can improve baby's moods
+Baby Powder with Moodscent™ (LOVE",5.263145446777344,,back,usable,CUSSONS BABY,Powder Soft & Smooth,,NA18250400253,"Sakura dengan
+yahkan lama selembut
+kasih sayang Ibu
+Mood scent
+Penelitian telah membuktikan bahwa sentuhan kasih sayang orang tua dan arma, bisa mempengaruhi suasana hati dan perkembangan bayi.
+Tm ahli Cussons Baby telah merancang produk ini dengan teknologi Moodscent™ (LOVE), yang mampu membantu bayi merasakan lembutnya sentuhan kasih sayang Ibu.
+parents' loving touch and familiar scents can improve baby's moods
+Baby Powder with Moodscent™ (LOVE",Cussons,Baby Powder,,,80.044,29.917,brand_phrase;product_cov_1.00,17172,"Sakura dengan
+yahkan lama selembut
+kasih sayang Ibu
+Mood scent
+Penelitian telah membuktikan bahwa sentuhan kasih sayang orang tua dan arma, bisa mempengaruhi suasana hati dan perkembangan bayi.
+Tm ahli Cussons Baby telah merancang produk ini dengan teknologi Moodscent™ (LOVE), yang mampu membantu bayi merasakan lembutnya sentuhan kasih sayang Ibu.
+parents' loving touch and familiar scents can improve baby's moods
+Baby Powder with Moodscent™ (LOVE",NAHATIDANPERKEMBANGANB NARMABISAMEMPENGARUHIS NKASIHSAYANGIBUPARENTS NKASIHSAYANGORANGTUADA,True,False,,True
+tb_0044.jpg,images/tb_0044.jpg,"BUKA DISINI
+MI INSTAN CUP
+POP MIE
+KOREAN RAMYEON
+한국면
+SOUP
+NOODLE
+국물라면
+saran panyajan",5.162526369094849,,back,usable,POP MIE,Mi Instan Cup Ramyeon Goreng,Ayam Pedas Ala Korea,MD 240935005500027,"BUKA DISINI
+MI INSTAN CUP
+POP MIE
+KOREAN RAMYEON
+한국면
+SOUP
+NOODLE
+국물라면
+saran panyajan",,,,,69.078,6.861,brand_phrase;product_cov_0.67,9750,"BUKA DISINI
+MI INSTAN CUP
+POP MIE
+KOREAN RAMYEON
+SOUP
+NOODLE
+saran panyajan",,False,False,False,False
+tb_0046.jpg,images/tb_0046.jpg,"Khasiat dan Kegunaan :
+Membantu meredakan gejala selesma seperti : hidung tersumbat, pilek, sakit kepala dan badan terasa pegal. Membantu memelihara daya tahan tubuh.
+Help relieve the symptoms of influenza such as nasal congestion, cold, headache and body aches. Help maintain immune system.
+Aturan Minum : Diminum 3 sachet setiap hari setelah makan.
+Anjuran : Istirahat cukup dan makan makanan bergizi.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di b",5.764139652252197,,side,unidentifiable,Tolak Angin Flu,TOLAK ANGIN FLU,,TR032622221,"Khasiat dan Kegunaan :
+Membantu meredakan gejala selesma seperti : hidung tersumbat, pilek, sakit kepala dan badan terasa pegal. Membantu memelihara daya tahan tubuh.
+Help relieve the symptoms of influenza such as nasal congestion, cold, headache and body aches. Help maintain immune system.
+Aturan Minum : Diminum 3 sachet setiap hari setelah makan.
+Anjuran : Istirahat cukup dan makan makanan bergizi.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di b",,,,,45.124,0.124,product_cov_1.00,4560,"Khasiat dan Kegunaan :
+Membantu meredakan gejala selesma seperti : hidung tersumbat, pilek, sakit kepala dan badan terasa pegal. Membantu memelihara daya tahan tubuh.
+Help relieve the symptoms of influenza such as nasal congestion, cold, headache and body aches. Help maintain immune system.
+Aturan Minum : Diminum 3 sachet setiap hari setelah makan.
+Anjuran : Istirahat cukup dan makan makanan bergizi.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di b",MDIMINUM3SACHETSETIAPH NAANMEMBANTUMEREDAKANG NANBERGIZISIMPANDITEMP NANJURANISTIRAHATCUKUP NARMATAHARILANGSUNGDIB NASALCONGESTIONCOLDHEA NKEGUNAANMEMBANTUMERED,False,False,,False
+tb_0048.jpg,images/tb_0048.jpg,"Best For
+
+Pots and Pans
+กระ:ก= กุ้อ
+กระทางปลับ=กิโนเตอร์
+Panci dan Wajan
+Nõi & Chào
+
+Cast Iron
+กระ:ก= กุ้อ
+กระทางปลับ=กิโนเตอร์
+Alat masak berbahan
+besi & besi stainless*
+Gang Thep
+
+Grates and
+Oven Radis
+กระ:กุ้อ
+Alat Pangga
+dan Rak O",5.009546279907227,,side,unidentifiable,,,,,"Best For
+Pots and Pans
+กระ:ก= กุ้อ
+กระทางปลับ=กิโนเตอร์
+Panci dan Wajan
+Nõi & Chào
+Cast Iron
+Alat masak berbahan
+besi & besi stainless*
+Gang Thep
+Grates and
+Oven Radis
+กระ:กุ้อ
+Alat Pangga
+dan Rak O",,,,,17.159,17.159,,279,"Best For
+Pots and Pans
+Panci dan Wajan
+Nõi & Chào
+Cast Iron
+Alat masak berbahan
+besi & besi stainless*
+Gang Thep
+Grates and
+Oven Radis
+Alat Pangga
+dan Rak O",NALATMASAKBERBAHANBESI,,,,False
+tb_0049.jpg,images/tb_0049.jpg,"MamaSuka
+MamaSuka GIM make your life more exciting!
+
+Imm coming Indonesia!
+Diracik Mama Indonesia untuk berikan rasa yang mendunia
+Uda gak perlu jauh-jauh lagi buat nikmatin enaknya GIM khas Korea
+Tetap jadi temen dalam setiap momen
+Gamsahamnida Indonesia, MamaSuka GIM selalu jadi pilihan keluarga
+
+Snack Gim-nya MamaSuka, selalu jadi idola dimanapun berada!
+마마수咖 좋아온 (Aku suka MamaSuka)
+
+Rumput Laut",6.251557111740112,,back,usable,Mamasuka,Rumput Laut Kering Panggang,Telur Asin,MD 272827016500004,"MamaSuka
+MamaSuka GIM make your life more exciting!
+Imm coming Indonesia!
+Diracik Mama Indonesia untuk berikan rasa yang mendunia
+Uda gak perlu jauh-jauh lagi buat nikmatin enaknya GIM khas Korea
+Tetap jadi temen dalam setiap momen
+Gamsahamnida Indonesia, MamaSuka GIM selalu jadi pilihan keluarga
+Snack Gim-nya MamaSuka, selalu jadi idola dimanapun berada!
+마마수咖 좋아온 (Aku suka MamaSuka)
+Rumput Laut",Mamasuka,Rumput Laut Panggang Gim,,MD 619228331066,69.184,11.051,brand_phrase;product_cov_0.75,7595,"MamaSuka
+MamaSuka GIM make your life more exciting!
+Imm coming Indonesia!
+Diracik Mama Indonesia untuk berikan rasa yang mendunia
+Uda gak perlu jauh-jauh lagi buat nikmatin enaknya GIM khas Korea
+Tetap jadi temen dalam setiap momen
+Gamsahamnida Indonesia, MamaSuka GIM selalu jadi pilihan keluarga
+Snack Gim-nya MamaSuka, selalu jadi idola dimanapun berada!
+마마수咖 좋아온 (Aku suka MamaSuka)
+Rumput Laut",NACKGIMNYAMAMASUKASELA NAKNYAGIMKHASKOREATETA NAPUNBERADAAKUSUKAMAMA NKELUARGASNACKGIMNYAMA,True,False,False,True
+tb_0054.jpg,images/tb_0054.jpg,"ellips
+VITAMIN
+HAIR MIST
+
+FRAGRANCE
+BOOSTER
+
+Wangl Tahan Lama dan
+Melembutkan Rambut
+Sepanjang Hari
+
+FRESH & SMOOTH
+
+Netto: 100 mL
+```markdown
+
+ellips
+VITAMIN
+HAIR MIST
+
+FRAGRANCE
+BOOSTER
+
+Wangl Tahan Lama dan
+Melembutkan Rambut
+Sepanjang Hari
+
+FRESH & SMOOTH
+```
+NETTO: 100 mL",4.84129524230957,,front,usable,ELLIPS,Vitamin Hair Mist Fresh & Smooth,,NA18250602583,"ellips
+VITAMIN
+HAIR MIST
+FRAGRANCE
+BOOSTER
+Wangl Tahan Lama dan
+Melembutkan Rambut
+Sepanjang Hari
+FRESH & SMOOTH
+Netto: 100 mL",,,,,47.484,0.0,product_cov_1.00,9438,"ellips
+VITAMIN
+HAIR MIST
+FRAGRANCE
+BOOSTER
+Wangl Tahan Lama dan
+Melembutkan Rambut
+Sepanjang Hari
+FRESH & SMOOTH
+Netto: 100 mL",,False,False,,False
+tb_0056.jpg,images/tb_0056.jpg,"SATISFACTION
+100%
+GUARANTEED
+
+Jaminan Mutu:
+Simpan bukti pembelian selama 30 hari.
+Apabila hasil tidak memuaskan,
+uang kembali. Untuk info lengkap harap
+hubungi hello@modiva.co
+
+Deorex DryMax Guide
+
+Gentle Original Extra
+
+STRENGTH ★☆☆ | ★★★ | ★★★
+
+SKIN COMFORT ★★★ | ★★★ | ★☆☆
+
+MODIVA",5.653513431549072,,side,usable,DEOREX,Drymax Gentle Clinical Antiperspirant,,NA18250901323,"SATISFACTION
+100%
+GUARANTEED
+Jaminan Mutu:
+Simpan bukti pembelian selama 30 hari.
+Apabila hasil tidak memuaskan,
+uang kembali. Untuk info lengkap harap
+hubungi hello@modiva.co
+Deorex DryMax Guide
+Gentle Original Extra
+STRENGTH ★☆☆ | ★★★ | ★★★
+SKIN COMFORT ★★★ | ★★★ | ★☆☆
+MODIVA",,,,,45.292,0.0,product_cov_1.00,9388,"SATISFACTION
+100%
+GUARANTEED
+Jaminan Mutu:
+Simpan bukti pembelian selama 30 hari.
+Apabila hasil tidak memuaskan,
+uang kembali. Untuk info lengkap harap
+hubungi hello@modiva.co
+Deorex DryMax Guide
+Gentle Original Extra
+STRENGTH ★☆☆ | ★★★ | ★★★
+SKIN COMFORT ★★★ | ★★★ | ★☆☆
+MODIVA",NALEXTRASTRENGTHSKINCO NANMUTUSIMPANBUKTIPEMB,False,False,,False
+tb_0057.jpg,images/tb_0057.jpg,"Sweetener
+CLASSIC
+
+Nikmati manisnya teh, kopi atau minuman favoritmu dengan Tropicana Slim Classic.
+Tropicana Slim Classic bantu cegal konsumsi gula beribai untuk jaga dan kontrol kadar gula darah.
+
+Enjoy the sweetness of your favorite tea, coffee or drink with Tropicana Slim Classic.
+Tropicana Slim Classic helps to hinder you from excessive sugar consumption to maintain and control your blood sugar level.
+
+1 sachet (2.5 g)
+Tropicana Slim Classic (5 kcal)
+2 sendok teh (10 g)
+gula pasir (40 kcal)
+One s",5.8219077587127686,,back,usable,Tropicana Slim,Minuman Serbuk,Manis (Classic Sweet),MD 167010098026,"Sweetener
+CLASSIC
+Nikmati manisnya teh, kopi atau minuman favoritmu dengan Tropicana Slim Classic.
+Tropicana Slim Classic bantu cegal konsumsi gula beribai untuk jaga dan kontrol kadar gula darah.
+Enjoy the sweetness of your favorite tea, coffee or drink with Tropicana Slim Classic.
+Tropicana Slim Classic helps to hinder you from excessive sugar consumption to maintain and control your blood sugar level.
+1 sachet (2.5 g)
+Tropicana Slim Classic (5 kcal)
+2 sendok teh (10 g)
+gula pasir (40 kcal)
+One s",,,,,65.079,0.0,brand_phrase;product_cov_0.67,8883,"Sweetener
+CLASSIC
+Nikmati manisnya teh, kopi atau minuman favoritmu dengan Tropicana Slim Classic.
+Tropicana Slim Classic bantu cegal konsumsi gula beribai untuk jaga dan kontrol kadar gula darah.
+Enjoy the sweetness of your favorite tea, coffee or drink with Tropicana Slim Classic.
+Tropicana Slim Classic helps to hinder you from excessive sugar consumption to maintain and control your blood sugar level.
+1 sachet (2.5 g)
+Tropicana Slim Classic (5 kcal)
+2 sendok teh (10 g)
+gula pasir (40 kcal)
+One s",NANDCONTROLYOURBLOODSU NASLIMCLASSIC5KCAL2SEN NASLIMCLASSICTROPICANA NKONTROLKADARGULADARAH NKWITHTROPICANASLIMCLA,False,False,False,False
+tb_0059.jpg,images/tb_0059.jpg,"Grilled Chicken with Garlic
+
+Behan bahan:
+0 gr
+buah
+
+Bumut Marinata:
+2 buah
+Sau Tuaam
+2 sdm
+Kecap Inggris
+1 sat
+Kecap Layu
+Layu
+Mengic Wigen
+4 ddt
+Garam
+
+Bumbu Kentang:
+Sawang Putih
+2 buah
+Lada
+3 sot
+Manggian. SarlVITIA
+1 sdm
+
+Cara membuat:
+
+1. Cuci ayam hingga bersih.
+2. Iris ayam hingga menjadi dua bagian. Pipiikan ayam dengan ulekan atau",6.021463394165039,,back,usable,FORVITA,Margarin,,MD 222819001400021,"Grilled Chicken with Garlic
+Behan bahan:
+0 gr
+buah
+Bumut Marinata:
+2 buah
+Sau Tuaam
+2 sdm
+Kecap Inggris
+1 sat
+Kecap Layu
+Layu
+Mengic Wigen
+4 ddt
+Garam
+Bumbu Kentang:
+Sawang Putih
+Lada
+3 sot
+Manggian. SarlVITIA
+1 sdm
+Cara membuat:
+1. Cuci ayam hingga bersih.
+2. Iris ayam hingga menjadi dua bagian. Pipiikan ayam dengan ulekan atau",,,,,45.059,0.0,product_cov_1.00,4821,"Grilled Chicken with Garlic
+Behan bahan:
+0 gr
+buah
+Bumut Marinata:
+2 buah
+Sau Tuaam
+2 sdm
+Kecap Inggris
+1 sat
+Kecap Layu
+Layu
+Mengic Wigen
+4 ddt
+Garam
+Bumbu Kentang:
+Sawang Putih
+Lada
+3 sot
+Manggian. SarlVITIA
+1 sdm
+Cara membuat:
+1. Cuci ayam hingga bersih.
+2. Iris ayam hingga menjadi dua bagian. Pipiikan ayam dengan ulekan atau",MDENGANULEKANATAU NATA2BUAHSAUTUAAM2SDMK NAYAMDENGANULEKANATAU,False,False,,False
+tb_0060.jpg,images/tb_0060.jpg,"N' NEW
+LOVOUR
+
+Makanan Ringan Ketupat
+Rasa Bistik Asap Panggang
+BPOM RI ML 24288506111111
+Berat Bersih: C
+Diiimpor dan didistribusikan oleh: PT. Nirwana Lestari
+Bekasi 17117, MDONGERA
+Baik digunakan selesai lihat pada bagian tambah
+
+NGLES
+
+POTATO
+CRISPS
+
+MOKEY
+ED STEAK
+LOVOUR
+
+HALAL
+
+Per sajikan (25 g)
+ENEBRI
+140 kcal
+LE",5.84511661529541,,back,usable,PRINGLES,Makanan Ringan Kentang,Bistik Asap Panggang (Smokey Grilled Steak),ML 240988003400246,"N' NEW
+LOVOUR
+Makanan Ringan Ketupat
+Rasa Bistik Asap Panggang
+BPOM RI ML 24288506111111
+Berat Bersih: C
+Diiimpor dan didistribusikan oleh: PT. Nirwana Lestari
+Bekasi 17117, MDONGERA
+Baik digunakan selesai lihat pada bagian tambah
+NGLES
+POTATO
+CRISPS
+MOKEY
+ED STEAK
+HALAL
+Per sajikan (25 g)
+ENEBRI
+140 kcal
+LE",,,,,39.655,0.651,brand_phrase,3966,"N' NEW
+LOVOUR
+Makanan Ringan Ketupat
+Rasa Bistik Asap Panggang
+BPOM RI ML 24288506111111
+Berat Bersih: C
+Diiimpor dan didistribusikan oleh: PT. Nirwana Lestari
+Bekasi 17117, MDONGERA
+Baik digunakan selesai lihat pada bagian tambah
+NGLES
+POTATO
+CRISPS
+MOKEY
+ED STEAK
+HALAL
+Per sajikan (25 g)
+ENEBRI
+140 kcal
+LE",MDONGERA MDONGERABAIKDIGUNAKANS ML24288506111111 ML24288506111111BERATB NAKANSELESAILIHATPADAB NALESTARIBEKASI17117MD NANRINGANKETUPATRASABI NKETUPATRASABISTIKASAP,False,False,False,False
+tb_0061.jpg,images/tb_0061.jpg,"BEST BEFORE: 28 AUG 2023
+BATCH NO : SF 100 370
+```markdown
+
+BEST BEFORE: 28 AUG 2023
+BATCH NO : SF 100 370
+```
+```
+BEST BEFORE: 28 AUG 2023
+BATCH NO : SF 100 370
+```
+```
+BEST BEFORE: 28 AUG 2023",5.3835248947143555,,partial,unidentifiable,,,,,"BEST BEFORE: 28 AUG 2023
+BATCH NO : SF 100 370",,,,,0.0,0.0,,2948,"BEST BEFORE: 28 AUG 2023
+BATCH NO : SF 100 370",,,,,False
+tb_0062.jpg,images/tb_0062.jpg,"Kocok dahulu sebelum diminum.
+Tersedia dalam bentuk serbuk dan tablet.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di bawah suhu 30°C.
+Perhatian : Tidak direkomendasikan bagi wanita hamil.
+Kedaluwarsa / No. Bets :
+
+ED.MAR 27/EA20252.02
+17:54
+```markdown
+
+Kocok dahulu sebelum diminum.
+T",5.676921129226685,,top,unidentifiable,,,,,"Kocok dahulu sebelum diminum.
+Tersedia dalam bentuk serbuk dan tablet.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di bawah suhu 30°C.
+Perhatian : Tidak direkomendasikan bagi wanita hamil.
+Kedaluwarsa / No. Bets :
+ED.MAR 27/EA20252.02
+17:54
+T",,,,,45.214,0.214,product_cov_1.00,4560,"Kocok dahulu sebelum diminum.
+Tersedia dalam bentuk serbuk dan tablet.
+Simpan di tempat kering terhindar dari sinar matahari langsung, di bawah suhu 30°C.
+Perhatian : Tidak direkomendasikan bagi wanita hamil.
+Kedaluwarsa / No. Bets :
+ED.MAR 27/EA20252.02
+17:54
+T",MDIMINUMTERSEDIADALAMB NARMATAHARILANGSUNGDIB,,,,False
+tb_0063.jpg,images/tb_0063.jpg,"50990227L5 17:44 VR
+APR. 2026 F3 PSR",5.863847732543945,,bottom,unidentifiable,,,,,"50990227L5 17:44 VR
+APR. 2026 F3 PSR",,,,,0.0,0.0,,,"50990227L5 17:44 VR
+APR. 2026 F3 PSR",,,,,False
+tb_0066.jpg,images/tb_0066.jpg,"27 MAR 26 B 19:42
+
+Komposisi :
+Ubi Madu, Minyak Kelapa Sawit (mengandung antifungal TBHQ), Gula, Bumbu Rasa Barbeque (mengandung pemangan rasa) (Mononatrium Glutamat, Dinatrium 5-Bromo-Butan), Bubuk Saus Kedelai, Bubuk Keju, Hidrolisat Pemangan (mengandung Kedelai), antioksidan Tokofol Carbamate, Pekat, pemanis alami Steviol Glikosida, Bubuk Dapat",6.058002948760986,,back,usable,KUSUKA,Keripik Ubi,Barbeque (Barbeque Sweet Potato Chips),MD 242888008400173,"27 MAR 26 B 19:42
+Komposisi :
+Ubi Madu, Minyak Kelapa Sawit (mengandung antifungal TBHQ), Gula, Bumbu Rasa Barbeque (mengandung pemangan rasa) (Mononatrium Glutamat, Dinatrium 5-Bromo-Butan), Bubuk Saus Kedelai, Bubuk Keju, Hidrolisat Pemangan (mengandung Kedelai), antioksidan Tokofol Carbamate, Pekat, pemanis alami Steviol Glikosida, Bubuk Dapat",,,,,45.116,0.116,product_cov_1.00,5860,"27 MAR 26 B 19:42
+Komposisi :
+Ubi Madu, Minyak Kelapa Sawit (mengandung antifungal TBHQ), Gula, Bumbu Rasa Barbeque (mengandung pemangan rasa) (Mononatrium Glutamat, Dinatrium 5-Bromo-Butan), Bubuk Saus Kedelai, Bubuk Keju, Hidrolisat Pemangan (mengandung Kedelai), antioksidan Tokofol Carbamate, Pekat, pemanis alami Steviol Glikosida, Bubuk Dapat",NATRIUMGLUTAMATDINATRI,False,False,False,False
+tb_0067.jpg,images/tb_0067.jpg,"Nutriwale Dessert Salad Mascang
+Masher Butter Wholegrain Oat (Cereal Bar)
+Ingredients: White Chocolate Compound (27.69%), Oats (22.47%),
+Caramel Syrup, Brown Ice Cream (17.68% (contain flour), Peanut
+Mince s54% (contain BHA and antioxidant), Choco Chips, Chopped
+Puffed Peanuts (22.48%), Cocoa Powder, Palm Sugar, Synthetic
+Furc: Tocopherol and Ascorbyl Palmitate Antioxidants,
+Mangifera Colea Compound Putih",5.172980308532715,,back,usable,Oatside,Bar Serealia Oat Selai Kacang,,MD 242835001700263,"Nutriwale Dessert Salad Mascang
+Masher Butter Wholegrain Oat (Cereal Bar)
+Ingredients: White Chocolate Compound (27.69%), Oats (22.47%),
+Caramel Syrup, Brown Ice Cream (17.68% (contain flour), Peanut
+Mince s54% (contain BHA and antioxidant), Choco Chips, Chopped
+Puffed Peanuts (22.48%), Cocoa Powder, Palm Sugar, Synthetic
+Furc: Tocopherol and Ascorbyl Palmitate Antioxidants,
+Mangifera Colea Compound Putih",,,,,45.147,0.0,product_cov_1.00,3506,"Nutriwale Dessert Salad Mascang
+Masher Butter Wholegrain Oat (Cereal Bar)
+Ingredients: White Chocolate Compound (27.69%), Oats (22.47%),
+Caramel Syrup, Brown Ice Cream (17.68% (contain flour), Peanut
+Mince s54% (contain BHA and antioxidant), Choco Chips, Chopped
+Puffed Peanuts (22.48%), Cocoa Powder, Palm Sugar, Synthetic
+Furc: Tocopherol and Ascorbyl Palmitate Antioxidants,
+Mangifera Colea Compound Putih",,False,False,,False
+tb_0070.jpg,images/tb_0070.jpg,"```text
+NA18200101729
+BATCH NO. & EXP.:
+
+DL26A
+EXP 260428
+```",4.743273496627808,,bottom,usable,WARDAH,Lightening Day Cream Advanced Niacinamide,,NA18200101729,"text
+NA18200101729
+BATCH NO. & EXP.:
+DL26A
+EXP 260428",WARDAH,Lightening Day Cream Advanced Niacinamide,,NA18200101729,102.292,102.292,bpom_exact,13110,"text
+NA18200101729
+BATCH NO. & EXP.:
+DL26A
+EXP 260428",NA18200101729 NA18200101729BATCHNOEX,True,True,,True
+tb_0072.jpg,images/tb_0072.jpg,"Richeese
+
+CONSUMER CARE:
+www.nabatisnack.co.id/contact-us/
+
+@siipsnack f Silk Snack
+
+BPOM PJMD 1
+242888700600232
+
+Komposisi : Jagung, Minyak Nabati (mengandung Padatan Susu, Padatan Keju Fo, Pewarna Alami Kukusan C1
+75300, Pewama Sintetik Kuning FCF CI 15985, Antioxidant Tokoferol Campuran Hesung C1
+Askorbil Palmitat), Whey Bubuk, Penguat R",5.830052375793457,,back,usable,RICHEESE SIIP,Makanan Ringan Ekstrudat,Keju,MD 273728062173,"Richeese
+CONSUMER CARE:
+www.nabatisnack.co.id/contact-us/
+@siipsnack f Silk Snack
+BPOM PJMD 1
+242888700600232
+Komposisi : Jagung, Minyak Nabati (mengandung Padatan Susu, Padatan Keju Fo, Pewarna Alami Kukusan C1
+75300, Pewama Sintetik Kuning FCF CI 15985, Antioxidant Tokoferol Campuran Hesung C1
+Askorbil Palmitat), Whey Bubuk, Penguat R",,,,,30.0,2.894,product_cov_0.67,17197,"Richeese
+CONSUMER CARE:
+www.nabatisnack.co.id/contact-us/
+@siipsnack f Silk Snack
+BPOM PJMD 1
+242888700600232
+Komposisi : Jagung, Minyak Nabati (mengandung Padatan Susu, Padatan Keju Fo, Pewarna Alami Kukusan C1
+75300, Pewama Sintetik Kuning FCF CI 15985, Antioxidant Tokoferol Campuran Hesung C1
+Askorbil Palmitat), Whey Bubuk, Penguat R",MD1242888700600232KOMP NAALAMIKUKUSANC175300P NABATIMENGANDUNGPADATA NABATISNACK NABATISNACKCOIDCONTACT NACKFSILKSNACKBPOMPJMD NKEJUFOPEWARNAALAMIKUK,False,False,False,False
+tb_0077.jpg,images/tb_0077.jpg,"Bak Digunakan Sebelum
+Kode Produk
+(That kemasan)
+130226
+Q 31/07:37
+
+DO NOT ACCEPT IF SEAL IS BROKEN
+```markdown
+
+Bak Digunakan Sebelum
+Kode Produk
+(That kemasan)
+130226
+Q 31/07:37
+
+DO NOT ACCEPT IF SEAL IS BROKEN
+```",6.794212818145752,,top,unidentifiable,,,,,"Bak Digunakan Sebelum
+Kode Produk
+(That kemasan)
+130226
+Q 31/07:37
+DO NOT ACCEPT IF SEAL IS BROKEN",,,,,17.742,0.114,,348,"Bak Digunakan Sebelum
+Kode Produk
+(That kemasan)
+130226
+Q 31/07:37
+DO NOT ACCEPT IF SEAL IS BROKEN",NAKANSEBELUMKODEPRODUK,,,,False
+tb_0079.jpg,images/tb_0079.jpg,"Sawadee khaen
+
+Baa ngon thii du ku te rue man dee
+Thiil dha lu pha go sok gee gee
+
+Bhu wat te man sara phan rho thi
+Mee nom na...
+
+Ichitan Thai Milk Green Tea
+
+INFORMAS NILAI GEO Nutrition Facts
+Bacca Sap / Drinking Sugar 250 mL
+Tapieng per Kelucona 100 ml
+Tapieng per container
+
+BALAN PER SAUNA AMOUNT PER SERVING
+Energy Total Calories 130 kcal
+Dietary Fiber Total Calories 64 kcal
+Saturated Fat Total Cal",4.880171298980713,,back,usable,Ichitan,Minuman Teh Hijau Susu Ala Thailand,,MD 223782001500052,"Sawadee khaen
+Baa ngon thii du ku te rue man dee
+Thiil dha lu pha go sok gee gee
+Bhu wat te man sara phan rho thi
+Mee nom na...
+Ichitan Thai Milk Green Tea
+INFORMAS NILAI GEO Nutrition Facts
+Bacca Sap / Drinking Sugar 250 mL
+Tapieng per Kelucona 100 ml
+Tapieng per container
+BALAN PER SAUNA AMOUNT PER SERVING
+Energy Total Calories 130 kcal
+Dietary Fiber Total Calories 64 kcal
+Saturated Fat Total Cal",,,,,50.0,0.0,brand_phrase,4186,"Sawadee khaen
+Baa ngon thii du ku te rue man dee
+Thiil dha lu pha go sok gee gee
+Bhu wat te man sara phan rho thi
+Mee nom na...
+Ichitan Thai Milk Green Tea
+INFORMAS NILAI GEO Nutrition Facts
+Bacca Sap / Drinking Sugar 250 mL
+Tapieng per Kelucona 100 ml
+Tapieng per container
+BALAN PER SAUNA AMOUNT PER SERVING
+Energy Total Calories 130 kcal
+Dietary Fiber Total Calories 64 kcal
+Saturated Fat Total Cal",MLTAPIENG MLTAPIENGPERCONTAINERB MLTAPIENGPERKELUCONA10 NA100MLTAPIENGPERCONTA NAAMOUNTPERSERVINGENER NAICHITAN NAICHITANTHAIMILKGREEN NKINGSUGAR250MLTAPIENG NKINGSUGAR250MLTAPIENGP,False,False,,False
+tb_0080.jpg,images/tb_0080.jpg,"Fancy
+GROUND
+TE PEPPER
+BUTIH BUBUK
+& Natural
+
+netto :
+berat bersih :
+70 g
+
+BPOM RI MK
+HALAL
+INDONESIA
+ID 3521000000750843
+
+Kode Produksi:
+Batch no:
+Baik digunakan saat
+Best before:
+
+Diproduksi Oleh
+CV, LA FANCY PRI
+GRESIK 61151-
+CUSTOMER SERVICE
+(+62181 19131)
+www.lafancy.com
+
+8 99721",4.980981349945068,,back,usable,La Fancy,Merica Putih Bubuk / White Pepper (Ground),,MD 023771014000261,"Fancy
+GROUND
+TE PEPPER
+BUTIH BUBUK
+& Natural
+netto :
+berat bersih :
+70 g
+BPOM RI MK
+HALAL
+INDONESIA
+ID 3521000000750843
+Kode Produksi:
+Batch no:
+Baik digunakan saat
+Best before:
+Diproduksi Oleh
+CV, LA FANCY PRI
+GRESIK 61151-
+CUSTOMER SERVICE
+(+62181 19131)
+www.lafancy.com
+8 99721",,,,,22.638,0.138,product_cov_0.50,9552,"Fancy
+GROUND
+TE PEPPER
+BUTIH BUBUK
+& Natural
+netto :
+berat bersih :
+70 g
+BPOM RI MK
+HALAL
+INDONESIA
+ID 3521000000750843
+Kode Produksi:
+Batch no:
+Baik digunakan saat
+Best before:
+Diproduksi Oleh
+CV, LA FANCY PRI
+GRESIK 61151-
+CUSTOMER SERVICE
+(+62181 19131)
+www.lafancy.com
+8 99721",NAKANSAATBESTBEFOREDIP NATURALNETTOBERATBERSI,False,False,,False
+tb_0081.jpg,images/tb_0081.jpg,"AIR MAWAR
+
+Penyegar yang mengandung Ekstrak Bunga
+Mawar untuk menyejukkan dan menyegarkan
+kulit, sekaligus memberikan
+sensasi kelembutan aroma mawar.
+
+Gunakan Viva Air Mawar sebagai
+campuran lulus atau masker.
+
+Toner contains Rose Extract to soothe and refresh
+skin, while providing softness sensation of rose
+aroma.
+
+Use Viva Air Mawar as a mixture for body or face
+mask.
+
+Ingredients: Aqua, Ethanol, Methylparaben, Rose
+Extract, Propylene Glycol, Perfume, PEG",5.157452821731567,,back,usable,VIVA,Air Mawar,,NA18121202046,"AIR MAWAR
+Penyegar yang mengandung Ekstrak Bunga
+Mawar untuk menyejukkan dan menyegarkan
+kulit, sekaligus memberikan
+sensasi kelembutan aroma mawar.
+Gunakan Viva Air Mawar sebagai
+campuran lulus atau masker.
+Toner contains Rose Extract to soothe and refresh
+skin, while providing softness sensation of rose
+aroma.
+Use Viva Air Mawar as a mixture for body or face
+mask.
+Ingredients: Aqua, Ethanol, Methylparaben, Rose
+Extract, Propylene Glycol, Perfume, PEG",,,,,53.207,0.0,brand_phrase,298,"AIR MAWAR
+Penyegar yang mengandung Ekstrak Bunga
+Mawar untuk menyejukkan dan menyegarkan
+kulit, sekaligus memberikan
+sensasi kelembutan aroma mawar.
+Gunakan Viva Air Mawar sebagai
+campuran lulus atau masker.
+Toner contains Rose Extract to soothe and refresh
+skin, while providing softness sensation of rose
+aroma.
+Use Viva Air Mawar as a mixture for body or face
+mask.
+Ingredients: Aqua, Ethanol, Methylparaben, Rose
+Extract, Propylene Glycol, Perfume, PEG",NAROMAMAWARGUNAKANVIVA NKULITSEKALIGUSMEMBERI,False,False,,False
+tb_0082.jpg,images/tb_0082.jpg,"Suplemen Kesehatan
+
+Membantu memelihara kesehatan tulang dan gigi
+
+IMBOOST®
+
+BONE EFFERVESCENT
+Kalsium, Mg, Vit K2, Vit C, Vit D3, Vit B6, Zinc
+
+SIMPAN DI BAWAH SUHU 30°C
+TERLINDUNG DARI CAHAYA
+JAUHKAN DARI JANGKAUAN ANAK-ANAK
+TUTUPLAH TUBE DENGAN RAPAT
+SETIAP KALI SETELAH DIGUNAKAN
+
+Zinc
+Vit C
+Vit B6
+Vit D3
+Calcium
+Vit K",5.16658353805542,,back,usable,IMBOOST,Bone Effervescent,,SD225002821,"Suplemen Kesehatan
+Membantu memelihara kesehatan tulang dan gigi
+IMBOOST®
+BONE EFFERVESCENT
+Kalsium, Mg, Vit K2, Vit C, Vit D3, Vit B6, Zinc
+SIMPAN DI BAWAH SUHU 30°C
+TERLINDUNG DARI CAHAYA
+JAUHKAN DARI JANGKAUAN ANAK-ANAK
+TUTUPLAH TUBE DENGAN RAPAT
+SETIAP KALI SETELAH DIGUNAKAN
+Zinc
+Vit C
+Vit B6
+Vit D3
+Calcium
+Vit K",,,,,22.801,0.179,product_cov_0.50,9578,"Suplemen Kesehatan
+Membantu memelihara kesehatan tulang dan gigi
+IMBOOST®
+BONE EFFERVESCENT
+Kalsium, Mg, Vit K2, Vit C, Vit D3, Vit B6, Zinc
+SIMPAN DI BAWAH SUHU 30°C
+TERLINDUNG DARI CAHAYA
+JAUHKAN DARI JANGKAUAN ANAK-ANAK
+TUTUPLAH TUBE DENGAN RAPAT
+SETIAP KALI SETELAH DIGUNAKAN
+Zinc
+Vit C
+Vit B6
+Vit D3
+Calcium
+Vit K",NAKANZINCVITCVITB6VITD NANAKANAKTUTUPLAHTUBED NKESEHATANMEMBANTUMEME,False,False,,False
+tb_0083.jpg,images/tb_0083.jpg,"SHINZU'I
+しんずい
+
+HERBA MATSU OIL™
+ハーブマツオイル™ジャパンは、
+肌を明るくし、潤いを与え、
+より新鮮で輝きのある肌に仕上げます。
+
+Herba Matsu Oil™ Japan gently brightens and hydrates, leaving the skin looking fresh and radiant.
+
+Herba Matsu Oil™ Japan membantu mencerahkan, menghidrasi, dan menjadikan kulit tampak lebih segar dan bercahaya.
+
+使用方法：しずい石鹸を濡れた肌にごすりつけ、マイルドな香りをお楽しみください",5.179323434829712,,side,usable,SHINZU'I,Skin Lightening Soap,Matsu With Sakura Extract,NA18130500040,"SHINZU'I
+しんずい
+HERBA MATSU OIL™
+ハーブマツオイル™ジャパンは、
+肌を明るくし、潤いを与え、
+より新鮮で輝きのある肌に仕上げます。
+Herba Matsu Oil™ Japan gently brightens and hydrates, leaving the skin looking fresh and radiant.
+Herba Matsu Oil™ Japan membantu mencerahkan, menghidrasi, dan menjadikan kulit tampak lebih segar dan bercahaya.
+使用方法：しずい石鹸を濡れた肌にごすりつけ、マイルドな香りをお楽しみください",,,,,45.233,0.0,product_cov_1.00,9438,"SHINZU'I
+HERBA MATSU OIL™
+Herba Matsu Oil™ Japan gently brightens and hydrates, leaving the skin looking fresh and radiant.
+Herba Matsu Oil™ Japan membantu mencerahkan, menghidrasi, dan menjadikan kulit tampak lebih segar dan bercahaya.",NKULITTAMPAKLEBIHSEGAR,False,False,False,False
+tb_0084.jpg,images/tb_0084.jpg,"ED 21 09 25
+14:23
+```
+ED 21 09 25
+14:23
+```
+```
+ED 21 09 25
+14:23
+```
+```
+ED 21 09 25
+14:23
+```
+ED 21 09 25
+14:23
+```
+ED 21 09 25",7.16305947303772,,top,unidentifiable,,,,,"ED 21 09 25
+14:23",,,,,0.0,0.0,,,"ED 21 09 25
+14:23",,,,,False
+tb_0087.jpg,images/tb_0087.jpg,"BISKUIT
+
+Vitamin B1, B2, B6, B12
+
+Always Slai O'lai
+@Always_SlaiOlai
+
+Kepadaist! Tepung Torigu, Minyak Huluit (mengandung Antboksidan BHA), Gula, Glukosa,
+Ulesin, Fruktosa, Puree Nanas (2.65%), Susu Bubuk, Garam, Pengemusi Lestin Kedelai,
+Pengatur Keasaman, Pengembang, Penstabil Nabati, Kalsium Karbonat, Pensa Sintetik, Pewarna
+Sintet",4.9794392585754395,,back,good,SLAI O LAI,Biskuit Sandwich,Susu dan Selai Rasa Nanas,MD 243139001000348,"BISKUIT
+Vitamin B1, B2, B6, B12
+Always Slai O'lai
+@Always_SlaiOlai
+Kepadaist! Tepung Torigu, Minyak Huluit (mengandung Antboksidan BHA), Gula, Glukosa,
+Ulesin, Fruktosa, Puree Nanas (2.65%), Susu Bubuk, Garam, Pengemusi Lestin Kedelai,
+Pengatur Keasaman, Pengembang, Penstabil Nabati, Kalsium Karbonat, Pensa Sintetik, Pewarna
+Sintet",,,,,45.302,0.0,product_cov_1.00,7088,"BISKUIT
+Vitamin B1, B2, B6, B12
+Always Slai O'lai
+@Always_SlaiOlai
+Kepadaist! Tepung Torigu, Minyak Huluit (mengandung Antboksidan BHA), Gula, Glukosa,
+Ulesin, Fruktosa, Puree Nanas (2.65%), Susu Bubuk, Garam, Pengemusi Lestin Kedelai,
+Pengatur Keasaman, Pengembang, Penstabil Nabati, Kalsium Karbonat, Pensa Sintetik, Pewarna
+Sintet",NABATIKALSIUMKARBONATP NANAS265SUSUBUBUKGARAM NASINTET NKEDELAIPENGATURKEASAM,False,False,False,False
+tb_0096.jpg,images/tb_0096.jpg,"Soffell 13 Lt
+
+Soffell repelen berbentuk lotion
+dengan wangi bunga geranium,
+melindungi Anda dari gigitan
+nyamuk Aedes aegypti* dan Culex
+quinquefasciatus, selama 8 jam.
+
+PETUNJUK PENGGUNAAN :
+Usapkan secara merata pada bagian tubuh
+yang perlu dilindungi dari Nyamuk.
+
+PETUNJUK KEAMANAN :
+Jangan kena mata atau selaput lendir lainnya
+dan mulut. Hindari penggunaan pada kulit
+yang lu",5.178100347518921,,back,usable,Soffell,Lotion Anti Nyamuk,Diethyltoluamide 13%,PKD 30702900117,"Soffell 13 Lt
+Soffell repelen berbentuk lotion
+dengan wangi bunga geranium,
+melindungi Anda dari gigitan
+nyamuk Aedes aegypti* dan Culex
+quinquefasciatus, selama 8 jam.
+PETUNJUK PENGGUNAAN :
+Usapkan secara merata pada bagian tubuh
+yang perlu dilindungi dari Nyamuk.
+PETUNJUK KEAMANAN :
+Jangan kena mata atau selaput lendir lainnya
+dan mulut. Hindari penggunaan pada kulit
+yang lu",,,,,22.857,0.062,product_cov_0.50,9375,"Soffell 13 Lt
+Soffell repelen berbentuk lotion
+dengan wangi bunga geranium,
+melindungi Anda dari gigitan
+nyamuk Aedes aegypti* dan Culex
+quinquefasciatus, selama 8 jam.
+PETUNJUK PENGGUNAAN :
+Usapkan secara merata pada bagian tubuh
+yang perlu dilindungi dari Nyamuk.
+PETUNJUK KEAMANAN :
+Jangan kena mata atau selaput lendir lainnya
+dan mulut. Hindari penggunaan pada kulit
+yang lu",NAANPADAKULITYANGLU NAANUSAPKANSECARAMERAT NANJANGANKENAMATAATAUS NKENAMATAATAUSELAPUTLE,False,False,False,False
+tb_0097.jpg,images/tb_0097.jpg,"Nestlé
+BEAR BRAND
+
+BEAR BRAND MILK
+BEAR BRAND terbuat dari 100% susu sapi steril
+murni. Susu steril dianjurkan untuk setiap
+kegunaan yang membutuhkan susu dan dapat
+dikonsumsi setiap hari sesuai kebutuhan
+
+Petunjuk Penggunaan:
+Langsung dapat dikonsumsi, hangat atau dingin.
+Jangan dimasak hingga mendidih. Hangatkan
+tanpa melebihi 37°C
+
+Perhatikan!
+Tidak untuk menggant",5.453389644622803,,back,usable,NESTLE BEAR BRAND,Susu Lemak Penuh Plain Cair (Susu Steril),,MD 253711008900051,"Nestlé
+BEAR BRAND
+BEAR BRAND MILK
+BEAR BRAND terbuat dari 100% susu sapi steril
+murni. Susu steril dianjurkan untuk setiap
+kegunaan yang membutuhkan susu dan dapat
+dikonsumsi setiap hari sesuai kebutuhan
+Petunjuk Penggunaan:
+Langsung dapat dikonsumsi, hangat atau dingin.
+Jangan dimasak hingga mendidih. Hangatkan
+tanpa melebihi 37°C
+Perhatikan!
+Tidak untuk menggant",,,,,45.258,0.0,product_cov_1.00,670,"Nestlé
+BEAR BRAND
+BEAR BRAND MILK
+BEAR BRAND terbuat dari 100% susu sapi steril
+murni. Susu steril dianjurkan untuk setiap
+kegunaan yang membutuhkan susu dan dapat
+dikonsumsi setiap hari sesuai kebutuhan
+Petunjuk Penggunaan:
+Langsung dapat dikonsumsi, hangat atau dingin.
+Jangan dimasak hingga mendidih. Hangatkan
+tanpa melebihi 37°C
+Perhatikan!
+Tidak untuk menggant",NAANLANGSUNGDAPATDIKON NAANYANGMEMBUTUHKANSUS,False,False,,False
+tb_0098.jpg,images/tb_0098.jpg,"TEKNOLOGI HEAT LOCK
+
+KOYO HANGAT
+
+Hansaplast
+
+Hansaplast Koyo adalah Koyo modern bagi Anda yang aktif. Dikemas dengan Teknologi Heat Lock yang menjaga agar sensasi hangat dan aromanya tetap prima. Diciptakan dengan bahan plester yang tipis dan sewarna dengan kulit, membuat Anda tetan nyaman beraktivitas saat menggunakan Hansaplast Koyo.
+
+Kegunaan:
+• Meringankan rasa nyeri akibat sakit gigi dan kepala
+• Meredakan nyeri ot",5.927403688430786,,back,usable,Hansaplast,Koyo Hangat,,QL071800021,"TEKNOLOGI HEAT LOCK
+KOYO HANGAT
+Hansaplast
+Hansaplast Koyo adalah Koyo modern bagi Anda yang aktif. Dikemas dengan Teknologi Heat Lock yang menjaga agar sensasi hangat dan aromanya tetap prima. Diciptakan dengan bahan plester yang tipis dan sewarna dengan kulit, membuat Anda tetan nyaman beraktivitas saat menggunakan Hansaplast Koyo.
+Kegunaan:
+• Meringankan rasa nyeri akibat sakit gigi dan kepala
+• Meredakan nyeri ot",,,,,50.046,5.046,brand_phrase,10374,"TEKNOLOGI HEAT LOCK
+KOYO HANGAT
+Hansaplast
+Hansaplast Koyo adalah Koyo modern bagi Anda yang aktif. Dikemas dengan Teknologi Heat Lock yang menjaga agar sensasi hangat dan aromanya tetap prima. Diciptakan dengan bahan plester yang tipis dan sewarna dengan kulit, membuat Anda tetan nyaman beraktivitas saat menggunakan Hansaplast Koyo.
+Kegunaan:
+• Meringankan rasa nyeri akibat sakit gigi dan kepala
+• Meredakan nyeri ot",NAANMERINGANKANRASANYE NADENGANKULITMEMBUATAN NAKANHANSAPLASTKOYOKEG NAROMANYATETAPPRIMADIC NKANRASANYERIAKIBATSAK NKEPALAMEREDAKANNYERIO NKULITMEMBUATANDATETAN,False,False,,False
+tb_0099.jpg,images/tb_0099.jpg,"Hentikan pemakaian dan tanyakan dokter, jika
+■ kondisi memburuk. ■ gejala tidak membaik selama lebih dari 7 hari atau membaik tetapi kambuh lagi dalam beberapa hari.
+■ muncul reaksi kulit seperti kemerahan, gatal, iritas berlebih, sensasi terbakar, bengkak atau melepuh.
+Jauhkan dari jangkauan anak-anak. Kemasan dapat membahayakan anak. Jika tertelan, segera minta pertolongan medis.
+
+Aturan pakai",4.949142932891846,,back,unidentifiable,,,,,"Hentikan pemakaian dan tanyakan dokter, jika
+■ kondisi memburuk. ■ gejala tidak membaik selama lebih dari 7 hari atau membaik tetapi kambuh lagi dalam beberapa hari.
+■ muncul reaksi kulit seperti kemerahan, gatal, iritas berlebih, sensasi terbakar, bengkak atau melepuh.
+Jauhkan dari jangkauan anak-anak. Kemasan dapat membahayakan anak. Jika tertelan, segera minta pertolongan medis.
+Aturan pakai",,,,,22.551,0.001,product_cov_0.50,9575,"Hentikan pemakaian dan tanyakan dokter, jika
+■ kondisi memburuk. ■ gejala tidak membaik selama lebih dari 7 hari atau membaik tetapi kambuh lagi dalam beberapa hari.
+■ muncul reaksi kulit seperti kemerahan, gatal, iritas berlebih, sensasi terbakar, bengkak atau melepuh.
+Jauhkan dari jangkauan anak-anak. Kemasan dapat membahayakan anak. Jika tertelan, segera minta pertolongan medis.
+Aturan pakai",NANAKANAKKEMASANDAPATM NANAKJIKATERTELANSEGER,,,,False
+tb_0100.jpg,images/tb_0100.jpg,"SCARLETT
+
+238398298
+
+SCARLETT
+```
+SCARLETT
+```",5.586668252944946,,top,usable,SCARLETT,Aqua Reset & Barrier Gel Moisturizer,Glow Bright,NA18241901946,"SCARLETT
+238398298",,,,,48.821,8.943,brand_phrase,16623,"SCARLETT
+238398298",,False,False,False,False
+tb_0101.jpg,images/tb_0101.jpg,"BN: B227141J24
+EXP: OCT 27
+20:11",5.819058418273926,,bottom,unidentifiable,,,,,"BN: B227141J24
+EXP: OCT 27
+20:11",,,,,0.0,0.0,,,"BN: B227141J24
+EXP: OCT 27
+20:11",,,,,False
+tb_0102.jpg,images/tb_0102.jpg,"Maximum bite
+
+Wafer • Caramel • Crispy • Chocolate
+
+Wafer dengan Sereal Bersalut Cokelat
+Berat bersih/Net weight: 32 g
+BPOM RI MD 236131022071
+
+HALAL
+INDONESIA
+0 0000011000000
+0 0000011000000
+0 0000011000000
+0 0000011",4.796163082122803,,back,usable,BENG-BENG MAXX,Wafer Dengan Sereal Bersalut Cokelat,,MD 236131022071,"Maximum bite
+Wafer • Caramel • Crispy • Chocolate
+Wafer dengan Sereal Bersalut Cokelat
+Berat bersih/Net weight: 32 g
+BPOM RI MD 236131022071
+HALAL
+INDONESIA
+0 0000011000000
+0 0000011",BENG-BENG MAXX,Wafer Dengan Sereal Bersalut Cokelat,,MD 236131022071,148.54,99.92,bpom_exact;product_cov_1.00,795,"Maximum bite
+Wafer • Caramel • Crispy • Chocolate
+Wafer dengan Sereal Bersalut Cokelat
+Berat bersih/Net weight: 32 g
+BPOM RI MD 236131022071
+HALAL
+INDONESIA
+0 0000011000000
+0 0000011",MD236131022071 MD236131022071HALALIND,True,True,,True
+tb_0103.jpg,images/tb_0103.jpg,"8 886015 203115
+
+SIMPAN DI TEMPAT YANG SEJUK
+DAN KERING
+STORE IN A COOL AND DRY PLACE
+JANGAN DIBELI JIKA KEMASAN
+RUSAK ATAU TERBUKA
+DO NOT PURCHASE IF BAG IS
+OPEN OR TORN
+
+BPOM RI
+
+KODE PRODUKSI / PRODUCTION C
+BAIK DIGUNAKAN SEBELUM /
+BEST BEFORE DATE: (DDMMYY)
+(Lihat pada Kemasan / See on Pack)
+
+Informasi Nilai Gizi
+
+INFORMASI NILAI G",5.325546979904175,,back,unidentifiable,,,,,"8 886015 203115
+SIMPAN DI TEMPAT YANG SEJUK
+DAN KERING
+STORE IN A COOL AND DRY PLACE
+JANGAN DIBELI JIKA KEMASAN
+RUSAK ATAU TERBUKA
+DO NOT PURCHASE IF BAG IS
+OPEN OR TORN
+BPOM RI
+KODE PRODUKSI / PRODUCTION C
+BAIK DIGUNAKAN SEBELUM /
+BEST BEFORE DATE: (DDMMYY)
+(Lihat pada Kemasan / See on Pack)
+Informasi Nilai Gizi
+INFORMASI NILAI G",,,,,45.171,0.171,product_cov_1.00,4560,"8 886015 203115
+SIMPAN DI TEMPAT YANG SEJUK
+DAN KERING
+STORE IN A COOL AND DRY PLACE
+JANGAN DIBELI JIKA KEMASAN
+RUSAK ATAU TERBUKA
+DO NOT PURCHASE IF BAG IS
+OPEN OR TORN
+BPOM RI
+KODE PRODUKSI / PRODUCTION C
+BAIK DIGUNAKAN SEBELUM /
+BEST BEFORE DATE: (DDMMYY)
+(Lihat pada Kemasan / See on Pack)
+Informasi Nilai Gizi
+INFORMASI NILAI G",NACOOLANDDRYPLACEJANGA NAKANSEBELUMBESTBEFORE NKERINGSTOREINACOOLAND,,,,False
+tb_0106.jpg,images/tb_0106.jpg,"Healthy Skin Collagen+Vitamin C
+
+Collagen 500 mg + Vitamin C (Ascorbic Acid) 100 mg
+
+KOMPOSISI
+Takaran saji: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+
+Tiap tablet effervescent mengandung: % AKG
+
+Collagen (Fish) 500 mg
+
+Vitamin C (Ascorbic Acid) 100 mg 110%
+
+PERINGATAN
+• Produk ini mengandung pemanis buatan Acesulfame Potassium dan Sucralose.
+• Jangan melebihi aturan",5.012894868850708,,back,usable,COOL-VITA,Healthy Skin Collagen + Vitamin C,,SI225071321,"Healthy Skin Collagen+Vitamin C
+Collagen 500 mg + Vitamin C (Ascorbic Acid) 100 mg
+KOMPOSISI
+Takaran saji: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+Tiap tablet effervescent mengandung: % AKG
+Collagen (Fish) 500 mg
+Vitamin C (Ascorbic Acid) 100 mg 110%
+PERINGATAN
+• Produk ini mengandung pemanis buatan Acesulfame Potassium dan Sucralose.
+• Jangan melebihi aturan",,,,,22.554,0.0,product_cov_0.50,16402,"Healthy Skin Collagen+Vitamin C
+Collagen 500 mg + Vitamin C (Ascorbic Acid) 100 mg
+KOMPOSISI
+Takaran saji: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+Tiap tablet effervescent mengandung: % AKG
+Collagen (Fish) 500 mg
+Vitamin C (Ascorbic Acid) 100 mg 110%
+PERINGATAN
+• Produk ini mengandung pemanis buatan Acesulfame Potassium dan Sucralose.
+• Jangan melebihi aturan",MDANSUCRALOSEJANGANMEL MLAHSAJIANPERKEMASAN10 NACESULFAMEPOTASSIUMDA,False,False,,False
+tb_0107.jpg,images/tb_0107.jpg,"Packaging by
+SIG
+
+UJ
+ULTRAJAYA
+
+Ultra
+SARI
+ASEM
+ASLI®
+
+Tamarind Drink
+
+INFORMASI NILAI GIZI
+(NUTRITION FACTS)
+
+Takaran Saji 1 Kotak (250 ml)
+Serving Size 1 Pack (250 ml/8.45 fl.oz)
+1 Sajian per Kemasan
+1 Serving per Container
+
+JUMLAH PER SAJIAN (AMOUNT PER SERVING)
+
+Energi Total 140 kcal
+Energi dari Lemak 0 kcal
+Total Energy 140 kcal
+Energy From fat 0",4.937544107437134,,back,usable,Ultrajaya,Sari Asem Asli,,MD 466610010129,"Packaging by
+SIG
+UJ
+ULTRAJAYA
+Ultra
+SARI
+ASEM
+ASLI®
+Tamarind Drink
+INFORMASI NILAI GIZI
+(NUTRITION FACTS)
+Takaran Saji 1 Kotak (250 ml)
+Serving Size 1 Pack (250 ml/8.45 fl.oz)
+1 Sajian per Kemasan
+1 Serving per Container
+JUMLAH PER SAJIAN (AMOUNT PER SERVING)
+Energi Total 140 kcal
+Energi dari Lemak 0 kcal
+Total Energy 140 kcal
+Energy From fat 0",,,,,46.467,0.0,brand_phrase,5847,"Packaging by
+SIG
+UJ
+ULTRAJAYA
+Ultra
+SARI
+ASEM
+ASLI®
+Tamarind Drink
+INFORMASI NILAI GIZI
+(NUTRITION FACTS)
+Takaran Saji 1 Kotak (250 ml)
+Serving Size 1 Pack (250 ml/8.45 fl.oz)
+1 Sajian per Kemasan
+1 Serving per Container
+JUMLAH PER SAJIAN (AMOUNT PER SERVING)
+Energi Total 140 kcal
+Energi dari Lemak 0 kcal
+Total Energy 140 kcal
+Energy From fat 0",MLAHPERSAJIANAMOUNTPER MLSERVING MLSERVINGSIZE1PACK250M NAMOUNTPERSERVINGENERG NKINFORMASINILAIGIZINU NKINFORMASINILAIGIZINUT,False,False,,False
+tb_0112.jpg,images/tb_0112.jpg,"{""text"": ""masi Nilai Gizi:\n110 kkal\n60 kkal\n10 kkal\n% AKG*\n6 g 9%\n1 g 5%\n1 g 1%\n12 g 4%\n16 g\n15 mg 1%\n10%\20%\8%\10%\10%\15%\10%\12%\6%\10%\4%\6%\8%\*Persen AKG berdasarkan kebutuhan energi 2150 kkal.\nKebutuhan energi anda mung",6.032717227935791,,back,usable,Ovaltine,Crunchy Cream,,ML 123909168639,"{""text"": ""masi Nilai Gizi:\n110 kkal\n60 kkal\n10 kkal\n% AKG*\n6 g 9%\n1 g 5%\n1 g 1%\n12 g 4%\n16 g\n15 mg 1%\n10%\20%\8%\10%\10%\15%\10%\12%\6%\10%\4%\6%\8%\*Persen AKG berdasarkan kebutuhan energi 2150 kkal.\nKebutuhan energi anda mung",,,,,0.0,0.0,,12736,"{""text"": ""masi Nilai Gizi:\n110 kkal\n60 kkal\n10 kkal\n% AKG*\n6 g 9%\n1 g 5%\n1 g 1%\n12 g 4%\n16 g\n15 mg 1%\n10%\20%\8%\10%\10%\15%\10%\12%\6%\10%\4%\6%\8%\*Persen AKG berdasarkan kebutuhan energi 2150 kkal.\nKebutuhan energi anda mung",NAKGBERDASARKANKEBUTUH NAKGN6G9N1G5N1G1N12G4N NKEBUTUHANENERGI2150KK NKEBUTUHANENERGIANDAMU,False,False,,False
+tb_0113.jpg,images/tb_0113.jpg,"INDOMILK®
+
+KiDS
+
+Layanan Konsumen Untuk Produk Dairy Indofood
+Telepon bebas puka
+0 800 170 8888
+Email Layanan.konsumen@indomilk.com
+Website www.indomilk.com
+Join our conversation @indomilk
+
+8 992702 005976
+
+""Kode produksi"" dan ""Baik digunakan sebelum tanggal""
+fercantum pada sisi botol
+""Best before 'and 'Production code' read on the bottle""
+
+NKV
+UPS-321fe023-037
+
+Cint",5.548506736755371,,back,usable,Indomilk,Minuman Susu Steril,Rasa Stroberi,MD 200809030116,"INDOMILK®
+KiDS
+Layanan Konsumen Untuk Produk Dairy Indofood
+Telepon bebas puka
+0 800 170 8888
+Email Layanan.konsumen@indomilk.com
+Website www.indomilk.com
+Join our conversation @indomilk
+8 992702 005976
+""Kode produksi"" dan ""Baik digunakan sebelum tanggal""
+fercantum pada sisi botol
+""Best before 'and 'Production code' read on the bottle""
+NKV
+UPS-321fe023-037
+Cint",,,,,45.0,9.231,product_cov_1.00,8532,"INDOMILK®
+KiDS
+Layanan Konsumen Untuk Produk Dairy Indofood
+Telepon bebas puka
+0 800 170 8888
+Email Layanan.konsumen@indomilk.com
+Website www.indomilk.com
+Join our conversation @indomilk
+8 992702 005976
+""Kode produksi"" dan ""Baik digunakan sebelum tanggal""
+fercantum pada sisi botol
+""Best before 'and 'Production code' read on the bottle""
+NKV
+UPS-321fe023-037
+Cint",NAKANSEBELUMTANGGALFER NANKONSUMENINDOMILKCOM NANKONSUMENUNTUKPRODUK NKONSUMENINDOMILKCOMWE NKONSUMENUNTUKPRODUKDA NKVUPS321FE023037CINT,False,False,False,False
+tb_0118.jpg,images/tb_0118.jpg,"CRUNCHY
+corn tornado
+
+TORNADO EDITION
+CRUNCHY CORN
+WITH UNIQUE
+TORNADO SHAPE
+
+Customer Service
+Email: garudafood.com
+Website: www.garudafood.com
+Phone: 0817-1200-5000
+
+Social Media
+garuda snack
+garuda snack
+garudasnack
+
+BANGGA BUATAN
+INDONESIA
+
+Kode Produksi / Production Code:
+Baik Digunakan Sebelum / Best Before:
+PTI 30 084A 150726 11:29
+
+CRUNCHY
+corn tornado",6.065446853637695,,back,usable,Garuda,Makanan Ringan Jagung,Sea Salt,MD 241188002700138,"CRUNCHY
+corn tornado
+TORNADO EDITION
+CRUNCHY CORN
+WITH UNIQUE
+TORNADO SHAPE
+Customer Service
+Email: garudafood.com
+Website: www.garudafood.com
+Phone: 0817-1200-5000
+Social Media
+garuda snack
+garudasnack
+BANGGA BUATAN
+INDONESIA
+Kode Produksi / Production Code:
+Baik Digunakan Sebelum / Best Before:
+PTI 30 084A 150726 11:29",,,,,35.277,0.048,brand_phrase,17115,"CRUNCHY
+corn tornado
+TORNADO EDITION
+CRUNCHY CORN
+WITH UNIQUE
+TORNADO SHAPE
+Customer Service
+Email: garudafood.com
+Website: www.garudafood.com
+Phone: 0817-1200-5000
+Social Media
+garuda snack
+garudasnack
+BANGGA BUATAN
+INDONESIA
+Kode Produksi / Production Code:
+Baik Digunakan Sebelum / Best Before:
+PTI 30 084A 150726 11:29",NACKGARUDASNACKBANGGAB NADOSHAPECUSTOMERSERVI NADOTORNADOEDITIONCRUN NAKANSEBELUMBESTBEFORE,False,False,False,False
+tb_0119.jpg,images/tb_0119.jpg,"8 993176 190014
+```markdown
+
+8 993176 190014
+```
+```
+8 993176 190014
+```
+```
+8 993176 190014
+```
+```
+8 993176 190014
+```
+8 993176 190014
+```
+8 993176 19",5.439126014709473,,bottom,usable,,NORIT CARTIV,,TR263010951,"8 993176 190014
+8 993176 19",,,,,0.0,0.0,,,"8 993176 190014
+8 993176 19",,,False,,False
+tb_0120.jpg,images/tb_0120.jpg,"BPOM RI
+
+PANTENE
+
+PANTENE Miracles Biotin Strength
+Supplement Kondisioner
+
+PRO-V + BIOTIN
+
+Supplement Kondisioner untuk membantu memperkuat dan mengegah rambut rontok karena patah. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, termutrisi, dan kuat*
+
+*terhadap patah vs shampo P&P non-kondisioner
+
+Aturan Pakai: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai",4.929389238357544,,back,usable,PANTENE,Miracles Biotin Strength Supplement Conditioner,,NA18251003388,"BPOM RI
+PANTENE
+PANTENE Miracles Biotin Strength
+Supplement Kondisioner
+PRO-V + BIOTIN
+Supplement Kondisioner untuk membantu memperkuat dan mengegah rambut rontok karena patah. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, termutrisi, dan kuat*
+*terhadap patah vs shampo P&P non-kondisioner
+Aturan Pakai: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai",PANTENE,Miracles Biotin Strength Supplement Conditioner Pro-V,,NA18211000645,74.861,1.947,brand_phrase;product_cov_0.83,9275,"BPOM RI
+PANTENE
+PANTENE Miracles Biotin Strength
+Supplement Kondisioner
+PRO-V + BIOTIN
+Supplement Kondisioner untuk membantu memperkuat dan mengegah rambut rontok karena patah. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, termutrisi, dan kuat*
+*terhadap patah vs shampo P&P non-kondisioner
+Aturan Pakai: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai",NAPATAHGUNAKANSETIAPKA NKERINGMENJADITAMPAKLE NKONDISIONERATURANPAKA NKUATTERHADAPPATAHVSSH,True,True,,True
+tb_0122.jpg,images/tb_0122.jpg,"PANTENE
+MIRACLES
+
+COLLAGEN
+REPAIR
+
+SUPPLEMENT
+CONDITIONER
+
+PRO-V
+```markdown
+
+PANTENE
+MIRACLES
+
+COLLAGEN
+REPAIR
+
+SUPPLEMENT
+CONDITIONER
+
+PRO-V
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```",4.986103296279907,,front,usable,PANTENE,Miracles Collagen Repair Supplement Conditioner,,NA18251003387,"PANTENE
+MIRACLES
+COLLAGEN
+REPAIR
+SUPPLEMENT
+CONDITIONER
+PRO-V",PANTENE,Miracles Collagen Repair Supplement Conditioner Pro-V,,NA18211000646,90.0,0.517,brand_phrase;product_cov_1.00,9277,"PANTENE
+MIRACLES
+COLLAGEN
+REPAIR
+SUPPLEMENT
+CONDITIONER
+PRO-V",,True,True,,True
+tb_0124.jpg,images/tb_0124.jpg,"Tangan
+adalah perantara sumber
+kuman* yang menyebabkan berbagai penyakit menular dan penyakit lainnya.
+Oleh sebab itu, gunakan ANTIS sebelum makan dan setelah memegang benda kotor agar terhindar dari kuman penyebab penyakit.
+
+Petunjuk Penggunaan:
+Semprot 8 kali ANTIS pada tiap tangan. Usap/gosok sampai kering.
+
+Bahan Aktif:
+Alcohol 70% w/w
+
+Perhatian:
+Jika kena mata, cuci segera dengan air bers",5.0104124546051025,,back,usable,Antis,Hand Sanitizer,,,"Tangan
+adalah perantara sumber
+kuman* yang menyebabkan berbagai penyakit menular dan penyakit lainnya.
+Oleh sebab itu, gunakan ANTIS sebelum makan dan setelah memegang benda kotor agar terhindar dari kuman penyebab penyakit.
+Petunjuk Penggunaan:
+Semprot 8 kali ANTIS pada tiap tangan. Usap/gosok sampai kering.
+Bahan Aktif:
+Alcohol 70% w/w
+Perhatian:
+Jika kena mata, cuci segera dengan air bers",Antis,Pembersih Tangan,,,57.5,12.403,brand_phrase;product_cov_0.50,17196,"Tangan
+adalah perantara sumber
+kuman* yang menyebabkan berbagai penyakit menular dan penyakit lainnya.
+Oleh sebab itu, gunakan ANTIS sebelum makan dan setelah memegang benda kotor agar terhindar dari kuman penyebab penyakit.
+Petunjuk Penggunaan:
+Semprot 8 kali ANTIS pada tiap tangan. Usap/gosok sampai kering.
+Bahan Aktif:
+Alcohol 70% w/w
+Perhatian:
+Jika kena mata, cuci segera dengan air bers",NAANSEMPROT8KALIANTISP NADALAHPERANTARASUMBER NAKANANTISSEBELUMMAKAN NAKTIFALCOHOL70WWPERHA NAMATACUCISEGERADENGAN,True,False,,True
+tb_0129.jpg,images/tb_0129.jpg,"PANTENE
+PRO-VITAMIN CONDITIONER
+
+PERAWATAN
+RAMBUT
+RONTOK
+
+PRO-V
+
+KONDISIONER
+RAMBUT TAMPAK SEHAT
+HINGGA 10X RONTOK
+BERKURANG^
+
+20136416
+```markdown
+
+PANTENE
+PRO-VITAMIN CONDITIONER
+
+PERAWATAN
+RAMBUT
+RONTOK
+
+PRO-V
+
+KONDISIONER
+RAMBUT TAMPAK SEHAT
+HINGGA 10X RONTOK",5.128073215484619,,front,usable,PANTENE,Pro-Vitamin Conditioner Perawatan Rambut Rontok,,NA18231000672,"PANTENE
+PRO-VITAMIN CONDITIONER
+PERAWATAN
+RAMBUT
+RONTOK
+PRO-V
+KONDISIONER
+RAMBUT TAMPAK SEHAT
+HINGGA 10X RONTOK
+BERKURANG^
+20136416",PANTENE,PRO-VITAMIN CONDITIONER PERAWATAN RAMBUT RONTOK PRO-V KONDISIONER,,NA18251003129,87.192,0.39,brand_phrase;product_cov_1.00,9101,"PANTENE
+PRO-VITAMIN CONDITIONER
+PERAWATAN
+RAMBUT
+RONTOK
+PRO-V
+KONDISIONER
+RAMBUT TAMPAK SEHAT
+HINGGA 10X RONTOK
+BERKURANG^
+20136416",,True,True,,True
+tb_0133.jpg,images/tb_0133.jpg,"KOMPOSISI
+Takaran sajl: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+
+Tiap tablet effervescent mengandung: % AKG
+
+Collagen (Fish) 500 mg
+
+Vitamin C (Ascorbic Acid) 100 mg 110%
+
+Persen AKG berdasarkan kebutuhan energi 2150 kkal
+
+BAHAN TAMBAHAN
+Citric acid, Sodium carbonate, Peach powder, Sorbitol, Red beet juice powder, Sucralose, Acesulfame potassium, Peach flavor.
+
+KEG",4.980007648468018,,back,usable,COOL-VITA,Healthy Skin Collagen + Vitamin C,,SI225071321,"KOMPOSISI
+Takaran sajl: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+Tiap tablet effervescent mengandung: % AKG
+Collagen (Fish) 500 mg
+Vitamin C (Ascorbic Acid) 100 mg 110%
+Persen AKG berdasarkan kebutuhan energi 2150 kkal
+BAHAN TAMBAHAN
+Citric acid, Sodium carbonate, Peach powder, Sorbitol, Red beet juice powder, Sucralose, Acesulfame potassium, Peach flavor.
+KEG",,,,,45.426,1.017,product_cov_1.00,6472,"KOMPOSISI
+Takaran sajl: 1 tablet effervescent
+Jumlah sajian per kemasan: 10
+Tiap tablet effervescent mengandung: % AKG
+Collagen (Fish) 500 mg
+Vitamin C (Ascorbic Acid) 100 mg 110%
+Persen AKG berdasarkan kebutuhan energi 2150 kkal
+BAHAN TAMBAHAN
+Citric acid, Sodium carbonate, Peach powder, Sorbitol, Red beet juice powder, Sucralose, Acesulfame potassium, Peach flavor.
+KEG",MLAHSAJIANPERKEMASAN10 NAKGBERDASARKANKEBUTUH NATEPEACHPOWDERSORBITO NKEBUTUHANENERGI2150KK,False,False,,False
+tb_0139.jpg,images/tb_0139.jpg,"Warisan Budaya Leluhur
+Cap Lang selalu konsisten menjaga warisan budaya leluhur Indonesia dan terus berinovasi mengembangkan produk-produk yang berkualitas untuk konsumennya seperti kasih ibu yang selalu ingin memberikan yang terbaik bagi bayinya.
+
+Indikasi
+Baik digunakan untuk menghindari gigitan nyamuk hingga 10 jam, menghangatkan tubuh bayi, melembapkan kulit bayi, menghindari masuk angin, membantu meredakan perut kembung. Gunakan TELON LANG PLUS unt",5.1365885734558105,,back,usable,Cap Lang,Minyak Telon Lang Plus,,TR132670861,"Warisan Budaya Leluhur
+Cap Lang selalu konsisten menjaga warisan budaya leluhur Indonesia dan terus berinovasi mengembangkan produk-produk yang berkualitas untuk konsumennya seperti kasih ibu yang selalu ingin memberikan yang terbaik bagi bayinya.
+Indikasi
+Baik digunakan untuk menghindari gigitan nyamuk hingga 10 jam, menghangatkan tubuh bayi, melembapkan kulit bayi, menghindari masuk angin, membantu meredakan perut kembung. Gunakan TELON LANG PLUS unt",,,,,30.385,3.303,product_cov_0.67,1191,"Warisan Budaya Leluhur
+Cap Lang selalu konsisten menjaga warisan budaya leluhur Indonesia dan terus berinovasi mengembangkan produk-produk yang berkualitas untuk konsumennya seperti kasih ibu yang selalu ingin memberikan yang terbaik bagi bayinya.
+Indikasi
+Baik digunakan untuk menghindari gigitan nyamuk hingga 10 jam, menghangatkan tubuh bayi, melembapkan kulit bayi, menghindari masuk angin, membantu meredakan perut kembung. Gunakan TELON LANG PLUS unt",NAKANTELONLANGPLUSUNT NAKANUNTUKMENGHINDARIG NKULITBAYIMENGHINDARIM,False,False,,False
+tb_0143.jpg,images/tb_0143.jpg,"Roasted
+Chickpeas
+
+Kacang Arab Panggang
+
+SUMBER
+PROTEIN | SUMBER
+SERAT PANGAN | SUMBER
+ZAT BESI
+
+Kebaikan Kacang Arab hadir di tengah kita, Kacang Arab merupakan suatu tradisi turun temurun dari Timur Tengah yang dikenal sebagai sumber protein nabati dengan serat pangan dan mineral (Magnesium, Zat besi, Zink).
+
+Rasa yangnikmatdanlembut,menjadikanKacangArabcocok menjadicamilanpillhankeluarga diberbagaikesempatan.
+
+INFORM",5.377579689025879,,back,usable,,Roasted Chickpeas,Jagung Bakar,,"Roasted
+Chickpeas
+Kacang Arab Panggang
+SUMBER
+PROTEIN | SUMBER
+SERAT PANGAN | SUMBER
+ZAT BESI
+Kebaikan Kacang Arab hadir di tengah kita, Kacang Arab merupakan suatu tradisi turun temurun dari Timur Tengah yang dikenal sebagai sumber protein nabati dengan serat pangan dan mineral (Magnesium, Zat besi, Zink).
+Rasa yangnikmatdanlembut,menjadikanKacangArabcocok menjadicamilanpillhankeluarga diberbagaikesempatan.
+INFORM",,,,,46.342,0.0,brand_phrase,17,"Roasted
+Chickpeas
+Kacang Arab Panggang
+SUMBER
+PROTEIN | SUMBER
+SERAT PANGAN | SUMBER
+ZAT BESI
+Kebaikan Kacang Arab hadir di tengah kita, Kacang Arab merupakan suatu tradisi turun temurun dari Timur Tengah yang dikenal sebagai sumber protein nabati dengan serat pangan dan mineral (Magnesium, Zat besi, Zink).
+Rasa yangnikmatdanlembut,menjadikanKacangArabcocok menjadicamilanpillhankeluarga diberbagaikesempatan.
+INFORM",NABATIDENGANSERATPANGA NALSEBAGAISUMBERPROTEI NKACANGARABCOCOKMENJAD NKACANGARABHADIRDITENG NKELUARGADIBERBAGAIKES NKRASAYANGNIKMATDANLEM,,False,False,False
+tb_0144.jpg,images/tb_0144.jpg,"8 992745 140559
+
+Diproduksi Oleh / Produced By:
+PT Godrej Consumer Products Indonesia
+Godrej Group Company
+Gunung Putri, Bogor - Indonesia.
+
+HIT is a registered trademark of PT Godrej Consumer Products Indonesia.
+Good Knight is registered trademark of Godrej Consumer Products Limited.",6.381573438644409,,bottom,usable,HIT,Non Stop Refill,Fresh,PKD 30701210295,"8 992745 140559
+Diproduksi Oleh / Produced By:
+PT Godrej Consumer Products Indonesia
+Godrej Group Company
+Gunung Putri, Bogor - Indonesia.
+HIT is a registered trademark of PT Godrej Consumer Products Indonesia.
+Good Knight is registered trademark of Godrej Consumer Products Limited.",,,,,35.198,12.43,brand_phrase,17170,"8 992745 140559
+Diproduksi Oleh / Produced By:
+PT Godrej Consumer Products Indonesia
+Godrej Group Company
+Gunung Putri, Bogor - Indonesia.
+HIT is a registered trademark of PT Godrej Consumer Products Indonesia.
+Good Knight is registered trademark of Godrej Consumer Products Limited.",,False,False,False,False
+tb_0145.jpg,images/tb_0145.jpg,"Del Monte Quality
+
+PANOAN LATTE CHEWY BOBA
+
+INFORMASI NILAI GIZI
+Takaran saji 240 mL
+1 Sajian per Kemasan
+
+JUMLAH PER SAJIAN
+Energi total 160 kkal
+Energi dari lemak 40 kkal
+Energi dari lemak jenuh 35 kkal
+
+%AKG*
+Lemak total 4.5 g 7%
+Kolesterol 0 mg 0%
+Lemak trans 0 g
+Lemak jenuh 4 g 20%
+Protein 2 g 3%
+Karboh",5.199488162994385,,back,usable,Del Monte,Pandan Latte Chewy Boba,,,"Del Monte Quality
+PANOAN LATTE CHEWY BOBA
+INFORMASI NILAI GIZI
+Takaran saji 240 mL
+1 Sajian per Kemasan
+JUMLAH PER SAJIAN
+Energi total 160 kkal
+Energi dari lemak 40 kkal
+Energi dari lemak jenuh 35 kkal
+%AKG*
+Lemak total 4.5 g 7%
+Kolesterol 0 mg 0%
+Lemak trans 0 g
+Lemak jenuh 4 g 20%
+Protein 2 g 3%
+Karboh",,,,,61.389,2.432,brand_phrase;product_cov_0.56,2053,"Del Monte Quality
+PANOAN LATTE CHEWY BOBA
+INFORMASI NILAI GIZI
+Takaran saji 240 mL
+1 Sajian per Kemasan
+JUMLAH PER SAJIAN
+Energi total 160 kkal
+Energi dari lemak 40 kkal
+Energi dari lemak jenuh 35 kkal
+%AKG*
+Lemak total 4.5 g 7%
+Kolesterol 0 mg 0%
+Lemak trans 0 g
+Lemak jenuh 4 g 20%
+Protein 2 g 3%
+Karboh",ML1SAJIANPERKEMASANJUM,False,False,,False
+tb_0146.jpg,images/tb_0146.jpg,"BPOM RI
+
+PANTENE
+
+PANTENE Miracles Collagen Repair
+Supplement Kondisioner
+
+PRO-V + COLLAGEN
+
+Supplement Kondisioner untuk membantu memperbaiki rambut rusak. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, ternutrisi, dan kuat^
+*terhadap patah vs shampo P&G non-kondisioner
+Aturan Pakal: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai bersih. Disarankan unt",5.036617994308472,,back,usable,PANTENE,Miracles Collagen Repair Supplement Conditioner,,NA18251003387,"BPOM RI
+PANTENE
+PANTENE Miracles Collagen Repair
+Supplement Kondisioner
+PRO-V + COLLAGEN
+Supplement Kondisioner untuk membantu memperbaiki rambut rusak. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, ternutrisi, dan kuat^
+*terhadap patah vs shampo P&G non-kondisioner
+Aturan Pakal: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai bersih. Disarankan unt",PANTENE,Miracles Collagen Repair Supplement Conditioner Pro-V,,NA18211000646,74.569,1.56,brand_phrase;product_cov_0.83,9277,"BPOM RI
+PANTENE
+PANTENE Miracles Collagen Repair
+Supplement Kondisioner
+PRO-V + COLLAGEN
+Supplement Kondisioner untuk membantu memperbaiki rambut rusak. Gunakan setiap kali keramas agar rambut rusak dan kering menjadi tampak lembut, ternutrisi, dan kuat^
+*terhadap patah vs shampo P&G non-kondisioner
+Aturan Pakal: Setelah keramas dengan shampo, usapkan pada rambut yang lembap. Bilas sampai bersih. Disarankan unt",NAKANSETIAPKALIKERAMAS NKERINGMENJADITAMPAKLE NKONDISIONERATURANPAKA NKUATTERHADAPPATAHVSSH,True,True,,True
+tb_0150.jpg,images/tb_0150.jpg,"HEROCYN®
+
+Balsam Peruv., Zinc Oxide, Sulfur, Salicylic Acid, Camphor, Menthol
+
+MEDICATED SKIN POWDER
+
+USAGE :
+- Help to ease prickly heat and itchiness on skin.
+- Help to reduce body and foot odor
+
+POM QD. 151213441
+
+BPOM RI
+
+8 996200 900092
+
+DIPRODUKSI OLEH :
+PT Coronet Crown
+PHARMACEUTICAL INDUSTRIES
+SIDOARJO - INDONESIA",5.444714784622192,,back,usable,Herocyn,Medicated Skin Powder,,QD151213441,"HEROCYN®
+Balsam Peruv., Zinc Oxide, Sulfur, Salicylic Acid, Camphor, Menthol
+MEDICATED SKIN POWDER
+USAGE :
+- Help to ease prickly heat and itchiness on skin.
+- Help to reduce body and foot odor
+POM QD. 151213441
+BPOM RI
+8 996200 900092
+DIPRODUKSI OLEH :
+PT Coronet Crown
+PHARMACEUTICAL INDUSTRIES
+SIDOARJO - INDONESIA",,,,,45.125,22.125,product_cov_1.00,6472,"HEROCYN®
+Balsam Peruv., Zinc Oxide, Sulfur, Salicylic Acid, Camphor, Menthol
+MEDICATED SKIN POWDER
+USAGE :
+- Help to ease prickly heat and itchiness on skin.
+- Help to reduce body and foot odor
+POM QD. 151213441
+BPOM RI
+8 996200 900092
+DIPRODUKSI OLEH :
+PT Coronet Crown
+PHARMACEUTICAL INDUSTRIES
+SIDOARJO - INDONESIA",,False,False,,False
+tb_0151.jpg,images/tb_0151.jpg,"CASABLANCA
+
+Homme
+Body Mist
+Cologne
+
+Long Lasting
+Fragrance
+
+Aqua
+```text
+CASABLANCA
+Homme
+Body Mist
+Cologne
+Long Lasting
+Fragrance
+Aqua
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```",4.891257047653198,,front,usable,Casablanca,Body Mist,Aqua,NA18140601877,"CASABLANCA
+Homme
+Body Mist
+Cologne
+Long Lasting
+Fragrance
+Aqua
+text",CASABLANCA,Homme Body Mist Cologne Aqua,,NA18140601877,87.358,9.069,brand_phrase;product_cov_1.00,1011,"CASABLANCA
+Homme
+Body Mist
+Cologne
+Long Lasting
+Fragrance
+Aqua
+text",,True,True,False,True
+tb_0156.jpg,images/tb_0156.jpg,"ABC Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas. Saijikan nasi goreng, mie goreng, Pedas untuk ekstra rasa dan aroma spezial. Gunakan Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas.
+
+BPOM RI
+
+Resep Ayut
+• Marmas asen menggunakan dalam garang hiasan mengurang goreng hiasan mengurang lapisan mengurang lapisan mengurang lapisan mengurang lapisan mengur",4.950607776641846,,back,usable,ABC,Kecap Manis Pedas,Pedas,MD 222871007500373,"ABC Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas. Saijikan nasi goreng, mie goreng, Pedas untuk ekstra rasa dan aroma spezial. Gunakan Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas.
+BPOM RI
+Resep Ayut
+• Marmas asen menggunakan dalam garang hiasan mengurang goreng hiasan mengurang lapisan mengurang lapisan mengurang lapisan mengurang lapisan mengur",ABC,Kecap Manis Pedas,,MD 222871007500373,80.968,0.242,brand_phrase;product_cov_1.00,4,"ABC Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas. Saijikan nasi goreng, mie goreng, Pedas untuk ekstra rasa dan aroma spezial. Gunakan Kecap Manis Pedas menugakan kedalai hitam berkuahitas untuk aroma dan rasa petas.
+BPOM RI
+Resep Ayut
+• Marmas asen menggunakan dalam garang hiasan mengurang goreng hiasan mengurang lapisan mengurang lapisan mengurang lapisan mengurang lapisan mengur",NAKANDALAMGARANGHIASAN NAROMASPEZIALGUNAKANKE NASIGORENGMIEGORENGPED NKECAPMANISPEDASMENUGA NKEDALAIHITAMBERKUAHIT,True,True,False,True
+tb_0161.jpg,images/tb_0161.jpg,"Selection® FACIAL COTTON
+
+UNTUK PERAWATAN 50 g
+
+• Untuk perawatan dan membersihkan kotoran wajah, lembut dan tidak melukai kulit wajah.
+
+• Untuk digunakan meratakan air pembersih dan cleansing milk serta nyaman dipakai.
+
+• Dapat digunakan sebagai puff, bersih dan higienis.
+
+• Dapat dibubuhkan baby oil dan bedak, serta baik untuk menjaga kulit bayi yang lembut.
+
+• Bebas bahan berbahaya ( MERCURY ).
+• Cara penggunaan: usapkan kapas pada bag",5.916469097137451,,back,usable,Roma Sari Gandum,Biskuit Sandwich,Susu dan Cokelat,MD 243139003100213,"Selection® FACIAL COTTON
+UNTUK PERAWATAN 50 g
+• Untuk perawatan dan membersihkan kotoran wajah, lembut dan tidak melukai kulit wajah.
+• Untuk digunakan meratakan air pembersih dan cleansing milk serta nyaman dipakai.
+• Dapat digunakan sebagai puff, bersih dan higienis.
+• Dapat dibubuhkan baby oil dan bedak, serta baik untuk menjaga kulit bayi yang lembut.
+• Bebas bahan berbahaya ( MERCURY ).
+• Cara penggunaan: usapkan kapas pada bag",,,,,45.653,0.606,product_cov_1.00,17210,"Selection® FACIAL COTTON
+UNTUK PERAWATAN 50 g
+• Untuk perawatan dan membersihkan kotoran wajah, lembut dan tidak melukai kulit wajah.
+• Untuk digunakan meratakan air pembersih dan cleansing milk serta nyaman dipakai.
+• Dapat digunakan sebagai puff, bersih dan higienis.
+• Dapat dibubuhkan baby oil dan bedak, serta baik untuk menjaga kulit bayi yang lembut.
+• Bebas bahan berbahaya ( MERCURY ).
+• Cara penggunaan: usapkan kapas pada bag",NAANUSAPKANKAPASPADABA NAKANMERATAKANAIRPEMBE NAKANSEBAGAIPUFFBERSIH NKAPASPADABAG NKOTORANWAJAHLEMBUTDAN,False,False,False,False
+tb_0165.jpg,images/tb_0165.jpg,"Boncabe Sambal Tabur dibuat dengan cabai kering
+pilihan, dengan rasa pedas yang mantap. Praktis
+dibawa saat bepergian. Taburkan Boncabe Sambal
+Tabur diatas nasi hangat, bakso, mie instant, sup
+atau hidangan favorit anda lainnya. Rasa pedas yang
+mantap akan membuatanda ketagihan.
+
+Komposisi :
+Cabai Kering (54.73%), Bawang Merah Goreng,
+Garam, Gula Kastor, Penguat Rasa (Mononatrium
+L-Glutamat, Din",5.2441511154174805,,back,usable,KOBE BonCabe,Sambal Tabur,Rasa Bawang Goreng Level,MD 256331063021,"Boncabe Sambal Tabur dibuat dengan cabai kering
+pilihan, dengan rasa pedas yang mantap. Praktis
+dibawa saat bepergian. Taburkan Boncabe Sambal
+Tabur diatas nasi hangat, bakso, mie instant, sup
+atau hidangan favorit anda lainnya. Rasa pedas yang
+mantap akan membuatanda ketagihan.
+Komposisi :
+Cabai Kering (54.73%), Bawang Merah Goreng,
+Garam, Gula Kastor, Penguat Rasa (Mononatrium
+L-Glutamat, Din",,,,,62.58,0.0,brand_phrase;product_cov_0.60,997,"Boncabe Sambal Tabur dibuat dengan cabai kering
+pilihan, dengan rasa pedas yang mantap. Praktis
+dibawa saat bepergian. Taburkan Boncabe Sambal
+Tabur diatas nasi hangat, bakso, mie instant, sup
+atau hidangan favorit anda lainnya. Rasa pedas yang
+mantap akan membuatanda ketagihan.
+Komposisi :
+Cabai Kering (54.73%), Bawang Merah Goreng,
+Garam, Gula Kastor, Penguat Rasa (Mononatrium
+L-Glutamat, Din",MLGLUTAMATDIN NASIHANGATBAKSOMIEINST NATRIUMLGLUTAMATDIN NKOMPOSISICABAIKERING5,False,False,False,False
+tb_0166.jpg,images/tb_0166.jpg,"La Fonte
+Spaghetti with Chicken Sauce
+pronto
+
+La Fonte Spaghetti dengan Saus Rasa Ayam.
+Spaghetti praktis mudah disajikan hanya dalam 4 menit.
+Spaghetti La Fonte terbuat dari semolina gandum durum pilihan, dilengkapi dengan saus kaya cita rasa dan daging ayam.
+Nikmati La Fonte Spaghetti dengan berbagai aneka saus.
+
+La Fonte Spaghetti with Chicken Sauce Flavour.
+Easy to serve, just 4 minutes. La Fonte Spaghetti made from semolina durum wheat,",5.794557094573975,,back,usable,LA FONTE,SPAGHETTI DENGAN SAUS,Rasa Ayam,MD 070935002100207,"La Fonte
+Spaghetti with Chicken Sauce
+pronto
+La Fonte Spaghetti dengan Saus Rasa Ayam.
+Spaghetti praktis mudah disajikan hanya dalam 4 menit.
+Spaghetti La Fonte terbuat dari semolina gandum durum pilihan, dilengkapi dengan saus kaya cita rasa dan daging ayam.
+Nikmati La Fonte Spaghetti dengan berbagai aneka saus.
+La Fonte Spaghetti with Chicken Sauce Flavour.
+Easy to serve, just 4 minutes. La Fonte Spaghetti made from semolina durum wheat,",LA FONTE,SPAGHETTI DENGAN SAUS RASA AYAM,,MD 070935002100207,81.688,1.292,brand_phrase;product_cov_1.00,5556,"La Fonte
+Spaghetti with Chicken Sauce
+pronto
+La Fonte Spaghetti dengan Saus Rasa Ayam.
+Spaghetti praktis mudah disajikan hanya dalam 4 menit.
+Spaghetti La Fonte terbuat dari semolina gandum durum pilihan, dilengkapi dengan saus kaya cita rasa dan daging ayam.
+Nikmati La Fonte Spaghetti dengan berbagai aneka saus.
+La Fonte Spaghetti with Chicken Sauce Flavour.
+Easy to serve, just 4 minutes. La Fonte Spaghetti made from semolina durum wheat,",MDURUMPILIHANDILENGKAP NADURUMWHEAT NAGANDUMDURUMPILIHANDI,True,True,False,True
+tb_0168.jpg,images/tb_0168.jpg,"• Rebus mi dalam 500 cc (2 1/2 gelas) air mendidih selama 3 menit sambil diaduk.
+• Sementara mi dimasak, campurkan bumbu, minyak bumbu, kecap manis dan cabe bubuk ke dalam piring.
+• Tiriskan mi kemudian campurkan mi ke dalam campuran bumbu dipiring, diaduk hingga merata.
+• Taburkan bahan pelengkap dan mi lezat siap disajikan.
+
+CARA PENYAJIAN DENGAN MICROWAVE :
+• Siapkan mangkok tahan panas (microwave",6.630942344665527,,back,usable,Indomie,Mi Goreng,Rasa Rendang,MD 242835014600044,"• Rebus mi dalam 500 cc (2 1/2 gelas) air mendidih selama 3 menit sambil diaduk.
+• Sementara mi dimasak, campurkan bumbu, minyak bumbu, kecap manis dan cabe bubuk ke dalam piring.
+• Tiriskan mi kemudian campurkan mi ke dalam campuran bumbu dipiring, diaduk hingga merata.
+• Taburkan bahan pelengkap dan mi lezat siap disajikan.
+CARA PENYAJIAN DENGAN MICROWAVE :
+• Siapkan mangkok tahan panas (microwave",Masa,Kecap Manis,,MD 222871001500674,80.0,0.0,brand_phrase;product_cov_1.00,8551,"• Rebus mi dalam 500 cc (2 1/2 gelas) air mendidih selama 3 menit sambil diaduk.
+• Sementara mi dimasak, campurkan bumbu, minyak bumbu, kecap manis dan cabe bubuk ke dalam piring.
+• Tiriskan mi kemudian campurkan mi ke dalam campuran bumbu dipiring, diaduk hingga merata.
+• Taburkan bahan pelengkap dan mi lezat siap disajikan.
+CARA PENYAJIAN DENGAN MICROWAVE :
+• Siapkan mangkok tahan panas (microwave",NASMICROWAVE,False,False,False,False
+tb_0169.jpg,images/tb_0169.jpg,"INFORMASI NILAI GIZI / NUTRITION FACTS
+
+Tokkan Soil / Serving Size 240 ml
+1 Sakat Per Kemasan / 1 Serving Per Package
+
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energia Total / Total Calories 170kcal / kcal
+Energia dari Lemak / Calories from Fat 40kcal / kcal
+Energia dari Lemak Jenuh / Calories from 25kcal / kcal
+Saturated Fat
+
+%AKG / %OV*
+Lemak Total / Total Fat 4.5g 7%
+Lemak Trans / Trans Fat",5.116214036941528,,back,usable,Greenfields,Yogurt Drink,Stroberi,MD 243711007900020,"INFORMASI NILAI GIZI / NUTRITION FACTS
+Tokkan Soil / Serving Size 240 ml
+1 Sakat Per Kemasan / 1 Serving Per Package
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energia Total / Total Calories 170kcal / kcal
+Energia dari Lemak / Calories from Fat 40kcal / kcal
+Energia dari Lemak Jenuh / Calories from 25kcal / kcal
+Saturated Fat
+%AKG / %OV*
+Lemak Total / Total Fat 4.5g 7%
+Lemak Trans / Trans Fat",,,,,45.212,22.402,product_cov_1.00,6180,"INFORMASI NILAI GIZI / NUTRITION FACTS
+Tokkan Soil / Serving Size 240 ml
+1 Sakat Per Kemasan / 1 Serving Per Package
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energia Total / Total Calories 170kcal / kcal
+Energia dari Lemak / Calories from Fat 40kcal / kcal
+Energia dari Lemak Jenuh / Calories from 25kcal / kcal
+Saturated Fat
+%AKG / %OV*
+Lemak Total / Total Fat 4.5g 7%
+Lemak Trans / Trans Fat",ML1SAKATPERKEMASAN1SER MLAHPERSAJIANAMOUNTPER NAMOUNTPERSERVINGENERG,False,False,False,False
+tb_0171.jpg,images/tb_0171.jpg,"CARA PENYAJIAN
+
+1 Buka sebagian tutupnya, masukkan bumbu & minyak bumbu.
+
+2 Tuangkan air panas sampai batas air ± 350 cc, Rapatkan kembali tutupnya dan biarkan ± 3 menit.
+
+3 Aduk perlahan-lahan hingga bumbu tercampur merata dan Pop Mie siap dihidangkan.
+1
+2
+3",5.773218870162964,,back,usable,Pop Mie,Mi Instan,Korean Ramen Fiery Chikin,MD 240935005500027,"CARA PENYAJIAN
+1 Buka sebagian tutupnya, masukkan bumbu & minyak bumbu.
+2 Tuangkan air panas sampai batas air ± 350 cc, Rapatkan kembali tutupnya dan biarkan ± 3 menit.
+3 Aduk perlahan-lahan hingga bumbu tercampur merata dan Pop Mie siap dihidangkan.
+1
+2
+3",,,,,40.692,5.104,brand_phrase,4688,"CARA PENYAJIAN
+1 Buka sebagian tutupnya, masukkan bumbu & minyak bumbu.
+2 Tuangkan air panas sampai batas air ± 350 cc, Rapatkan kembali tutupnya dan biarkan ± 3 menit.
+3 Aduk perlahan-lahan hingga bumbu tercampur merata dan Pop Mie siap dihidangkan.
+1
+2
+3",NAIRPANASSAMPAIBATASAI NKEMBALITUTUPNYADANBIA,False,False,False,False
+tb_0174.jpg,images/tb_0174.jpg,"Perlindungan
+72 jam anti-perspirant
+yang memberikan
+perlindungan dan perawatan untuk
+kulit ketiakmu. Peringatan: Jangan
+digunakan pada kulit yang teriritasi atau luka.
+
+4654448
+XP : 10/2027
+
+Beiersdorf AG
+D-20245 Hamburg
+50ml e KOMPOSISI
+DI DALAM
+
+8 999777 010973 > BUKA
+```text
+Perlindung",5.158686399459839,,back,usable,NIVEA,Hijab Soft Deodorant Roll On,Bright & Fresh,NA18210900252,"Perlindungan
+72 jam anti-perspirant
+yang memberikan
+perlindungan dan perawatan untuk
+kulit ketiakmu. Peringatan: Jangan
+digunakan pada kulit yang teriritasi atau luka.
+4654448
+XP : 10/2027
+Beiersdorf AG
+D-20245 Hamburg
+50ml e KOMPOSISI
+DI DALAM
+8 999777 010973 > BUKA
+text
+Perlindung",,,,,30.325,0.194,product_cov_0.67,13111,"Perlindungan
+72 jam anti-perspirant
+yang memberikan
+perlindungan dan perawatan untuk
+kulit ketiakmu. Peringatan: Jangan
+digunakan pada kulit yang teriritasi atau luka.
+4654448
+XP : 10/2027
+Beiersdorf AG
+D-20245 Hamburg
+50ml e KOMPOSISI
+DI DALAM
+8 999777 010973 > BUKA
+text
+Perlindung",MLEKOMPOSISIDIDALAM899 NAKANPADAKULITYANGTERI,False,False,False,False
+tb_0175.jpg,images/tb_0175.jpg,"123456 89101112
+
+Tetra Pak®
+Tetra Prisma® Aseptic",5.7168869972229,,bottom,usable,Hydro Coco,Minuman Air Kelapa,,MD 242882034000015,"123456 89101112
+Tetra Pak®
+Tetra Prisma® Aseptic",,,,,0.0,0.0,,5645,"123456 89101112
+Tetra Pak®
+Tetra Prisma® Aseptic",,False,False,,False
+tb_0176.jpg,images/tb_0176.jpg,"MAKARIZO
+hair
+energy
+
+SCENTSATIONS
+morning dew
+
+Hair & Body
+Fragrance
+
+ScenTech-F
+UV Protection
+JK13 03139
+EXP1127
+```markdown
+
+MAKARIZO
+hair
+energy
+
+SCENTSATIONS
+morning dew
+
+Hair & Body
+Fragrance
+
+ScenTech-F
+UV Protection
+```
+```
+```
+MAKARIZO
+hair
+energy
+
+SCENTSATIONS",5.192621469497681,,front,usable,Makarizo,Hair & Body Fragrance,Morning Dew,NA18220601105,"MAKARIZO
+hair
+energy
+SCENTSATIONS
+morning dew
+Hair & Body
+Fragrance
+ScenTech-F
+UV Protection
+JK13 03139
+EXP1127",,,,,33.022,0.08,product_cov_0.67,16797,"MAKARIZO
+hair
+energy
+SCENTSATIONS
+morning dew
+Hair & Body
+Fragrance
+ScenTech-F
+UV Protection
+JK13 03139
+EXP1127",,False,False,False,False
+tb_0177.jpg,images/tb_0177.jpg,"INFORMASI NILAI GIZI
+(NUTRITIONAL FACTS)
+
+Takaran Saji: 330 ml
+Serving Size: 330 ml
+1 Sajan per Kemasan
+1 Serving per Container
+
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 80 kcal / kcal
+
+%AKG*/96DV*
+Lemak Total / Total Fat 0 g 0%
+Kolesterol / Cholesterol 0 mg 0%
+Lemak Jeruhu / Saturated Fat 0 g 0%
+Protein / Protein 0 g 0%
+Karbohidrat Total",5.371760845184326,,back,usable,Hydro Coco,Minuman Air Kelapa,,MD 242882034000015,"INFORMASI NILAI GIZI
+(NUTRITIONAL FACTS)
+Takaran Saji: 330 ml
+Serving Size: 330 ml
+1 Sajan per Kemasan
+1 Serving per Container
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 80 kcal / kcal
+%AKG*/96DV*
+Lemak Total / Total Fat 0 g 0%
+Kolesterol / Cholesterol 0 mg 0%
+Lemak Jeruhu / Saturated Fat 0 g 0%
+Protein / Protein 0 g 0%
+Karbohidrat Total",,,,,46.304,0.0,brand_phrase,5847,"INFORMASI NILAI GIZI
+(NUTRITIONAL FACTS)
+Takaran Saji: 330 ml
+Serving Size: 330 ml
+1 Sajan per Kemasan
+1 Serving per Container
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 80 kcal / kcal
+%AKG*/96DV*
+Lemak Total / Total Fat 0 g 0%
+Kolesterol / Cholesterol 0 mg 0%
+Lemak Jeruhu / Saturated Fat 0 g 0%
+Protein / Protein 0 g 0%
+Karbohidrat Total",MLAHPERSAJIANAMOUNTPER MLSERVING MLSERVINGSIZE330ML1SAJ NALFACTSTAKARANSAJI330 NAMOUNTPERSERVINGENERG,False,False,,False
+tb_0180.jpg,images/tb_0180.jpg,"PT. USH
+SURABAYA
+
+8 995179 100298
+
+KEGUNAAN : Untuk merawat dan Mewujudkan kutikula kuku.
+CARA PEMAKAIAN : Kapas dibasahi dengan Aseton ini dan diusapkan pada kuku untuk membersihkan/menghapus cat kuku.
+PERINGATAN : Dautkan dari jangkauan anak-anak.
+KODE PRODUKSI:
+Balk digunakan sebelum:
+
+NA 18181500675
+N",5.020770072937012,,back,usable,Cap Gajah,Aceton,,NA18181500675,"PT. USH
+SURABAYA
+8 995179 100298
+KEGUNAAN : Untuk merawat dan Mewujudkan kutikula kuku.
+CARA PEMAKAIAN : Kapas dibasahi dengan Aseton ini dan diusapkan pada kuku untuk membersihkan/menghapus cat kuku.
+PERINGATAN : Dautkan dari jangkauan anak-anak.
+KODE PRODUKSI:
+Balk digunakan sebelum:
+NA 18181500675
+N",CAP GAJAH,Aceton,,NA18181500675,100.326,77.633,bpom_exact,4551,"PT. USH
+SURABAYA
+8 995179 100298
+KEGUNAAN : Untuk merawat dan Mewujudkan kutikula kuku.
+CARA PEMAKAIAN : Kapas dibasahi dengan Aseton ini dan diusapkan pada kuku untuk membersihkan/menghapus cat kuku.
+PERINGATAN : Dautkan dari jangkauan anak-anak.
+KODE PRODUKSI:
+Balk digunakan sebelum:
+NA 18181500675
+N",NA18181500675 NAANUNTUKMERAWATDANMEW NAKANSEBELUMNA18181500 NANAKANAKKODEPRODUKSIB NASETONINIDANDIUSAPKAN NKAPASDIBASAHIDENGANAS NKUTIKULAKUKUCARAPEMAK,True,True,,True
+tb_0183.jpg,images/tb_0183.jpg,"Dapurasa
+Ala Chef
+
+Sejatinga Rempah,
+bikin rasa mengandung Tasam
+
+Cara Pemakaian
+How To Use
+
+1. Panaskan 2-3 sendok majan minyak.
+Heat 2-3 tablespoons of oil.
+
+3. Taburkan 20 g Bumbu Nasi Cabe Merah, aduk hingga mi Add 20 g of Red Chili Fried Instant Spices, mix well.
+
+2. Masukkan 3-4 porsi (± 400 g) nasi putih.
+Add 3-4 portions (± 400 g) of rice.
+
+4. Angkat dan sajikan",6.473525285720825,,back,usable,Dapurasa,Bumbu Nasi Goreng,Cabe Merah,MD 255611817011,"Dapurasa
+Ala Chef
+Sejatinga Rempah,
+bikin rasa mengandung Tasam
+Cara Pemakaian
+How To Use
+1. Panaskan 2-3 sendok majan minyak.
+Heat 2-3 tablespoons of oil.
+3. Taburkan 20 g Bumbu Nasi Cabe Merah, aduk hingga mi Add 20 g of Red Chili Fried Instant Spices, mix well.
+2. Masukkan 3-4 porsi (± 400 g) nasi putih.
+Add 3-4 portions (± 400 g) of rice.
+4. Angkat dan sajikan",,,,,30.054,0.001,product_cov_0.67,10979,"Dapurasa
+Ala Chef
+Sejatinga Rempah,
+bikin rasa mengandung Tasam
+Cara Pemakaian
+How To Use
+1. Panaskan 2-3 sendok majan minyak.
+Heat 2-3 tablespoons of oil.
+3. Taburkan 20 g Bumbu Nasi Cabe Merah, aduk hingga mi Add 20 g of Red Chili Fried Instant Spices, mix well.
+2. Masukkan 3-4 porsi (± 400 g) nasi putih.
+Add 3-4 portions (± 400 g) of rice.
+4. Angkat dan sajikan",NASICABEMERAHADUKHINGG NASIPUTIHADD34PORTIONS NASKAN23SENDOKMAJANMIN,False,False,False,False
+tb_0186.jpg,images/tb_0186.jpg,"Tetra Pak®
+Tetra Prisma®Aseptic
+
+474
+1 3456789101
+```markdown
+
+```
+Tetra Pak®
+Tetra Prisma®Aseptic
+1 3456789101
+```",6.411605596542358,,bottom,usable,OATSIDE,Minuman Oat,Barista Blend,MD 466628070223,"Tetra Pak®
+Tetra Prisma®Aseptic
+474
+1 3456789101",,,,,0.0,0.0,,5645,"Tetra Pak®
+Tetra Prisma®Aseptic
+474
+1 3456789101",,False,False,False,False
+tb_0188.jpg,images/tb_0188.jpg,"sunsilk
+
+Halus
+& Lembut
+SOFT & smooth
+
+SHAMPOO
+
+Rambut 5x lebih
+lembut* dan halus!
+
+activ-infusion
+
+ARGAN OIL, SOY MILK PROTEIN & VIT E
+```markdown
+
+sunsilk
+
+Halus
+& Lembut
+SOFT & smooth
+
+SHAMPOO
+
+Rambut 5x lebih
+lembut* dan halus!
+
+activ-infusion
+
+ARGAN OIL, SOY MILK PROTEIN & VIT E
+```
+```",5.138485431671143,,front,usable,SUNSILK,Soft & Shampoo,Smooth,NA18231000363,"sunsilk
+Halus
+& Lembut
+SOFT & smooth
+SHAMPOO
+Rambut 5x lebih
+lembut* dan halus!
+activ-infusion
+ARGAN OIL, SOY MILK PROTEIN & VIT E",SUNSILK,Soft & Smooth Shampoo,,NA18231000363,83.649,0.0,brand_phrase;product_cov_1.00,11704,"sunsilk
+Halus
+& Lembut
+SOFT & smooth
+SHAMPOO
+Rambut 5x lebih
+lembut* dan halus!
+activ-infusion
+ARGAN OIL, SOY MILK PROTEIN & VIT E",NARGANOILSOYMILKPROTEI,True,False,False,True
+tb_0189.jpg,images/tb_0189.jpg,"INFORMASI NILAI GIZI/NUTRITION INFORMATION
+Takaran Saji/Serving Size: 15g
+133 Jumlah Sajian Per Kemasan/Serving Per Pack
+
+JUMLAH PER SAJIAN/AMOUNT PER SERVING
+Energi Total/Total Energy 45 kcal/kcal
+Energi dari Lemak/Energy from Fat 25 kcal/kcal
+
+% AKG*
+Lemak Total/Total Fat 3g 4%
+Lemak Jenuh/Saturated Fat 1.5g 7%
+Protein/Protein 1g 1%
+Karbohidrat Total/Total Carbohydrate",5.64251446723938,,back,usable,MEG,MEG Cheese,Serbaguna,,"INFORMASI NILAI GIZI/NUTRITION INFORMATION
+Takaran Saji/Serving Size: 15g
+133 Jumlah Sajian Per Kemasan/Serving Per Pack
+JUMLAH PER SAJIAN/AMOUNT PER SERVING
+Energi Total/Total Energy 45 kcal/kcal
+Energi dari Lemak/Energy from Fat 25 kcal/kcal
+% AKG*
+Lemak Total/Total Fat 3g 4%
+Lemak Jenuh/Saturated Fat 1.5g 7%
+Protein/Protein 1g 1%
+Karbohidrat Total/Total Carbohydrate",,,,,46.301,0.0,brand_phrase,5847,"INFORMASI NILAI GIZI/NUTRITION INFORMATION
+Takaran Saji/Serving Size: 15g
+133 Jumlah Sajian Per Kemasan/Serving Per Pack
+JUMLAH PER SAJIAN/AMOUNT PER SERVING
+Energi Total/Total Energy 45 kcal/kcal
+Energi dari Lemak/Energy from Fat 25 kcal/kcal
+% AKG*
+Lemak Total/Total Fat 3g 4%
+Lemak Jenuh/Saturated Fat 1.5g 7%
+Protein/Protein 1g 1%
+Karbohidrat Total/Total Carbohydrate",MLAHPERSAJIANAMOUNTPER MLAHSAJIANPERKEMASANSE NAMOUNTPERSERVINGENERG,False,False,False,False
+tb_0192.jpg,images/tb_0192.jpg,"Baik digunakan sebelum :
+Kode Produksi:
+
+5FA 04 01 26
+23:07 05 CBI
+
+Kemasan kembung jangan dikonsumsi.
+Kocok dahulu
+sebelum dibuka.
+Segera habiskan
+setelah dibuka.
+
+Chocolate Mint",5.368634223937988,,top,unidentifiable,,,,,"Baik digunakan sebelum :
+Kode Produksi:
+5FA 04 01 26
+23:07 05 CBI
+Kemasan kembung jangan dikonsumsi.
+Kocok dahulu
+sebelum dibuka.
+Segera habiskan
+setelah dibuka.
+Chocolate Mint",,,,,23.985,0.0,product_cov_0.50,15443,"Baik digunakan sebelum :
+Kode Produksi:
+5FA 04 01 26
+23:07 05 CBI
+Kemasan kembung jangan dikonsumsi.
+Kocok dahulu
+sebelum dibuka.
+Segera habiskan
+setelah dibuka.
+Chocolate Mint",MDIBUKASEGERAHABISKANS NAKANSEBELUMKODEPRODUK NKEMBUNGJANGANDIKONSUM,,,,False
+tb_0196.jpg,images/tb_0196.jpg,"Prochiz Gold Slices Processed Cheddar Cheese
+
+PENYIMIDAKAN:
+Simpan di suhu ruang. Bila komasan sudah dibuka, simpan di lemari pendingin.
+
+STORAGE:
+Keep at room temperature. Keep refrigerated after opening.
+
+INFORMASI NILAI GIZI / NUTRITION FACT
+Takaran Saji / Serving Size : 13 g
+12 Sajian Per Kemasan / Serving (e) Per Package
+
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 45 kkal
+Energi dari Lemak / Energy From Fat 30",6.84089207649231,,back,usable,Prochiz Gold,Keju Cheddar Olahan,Slice,MD 204010026080,"Prochiz Gold Slices Processed Cheddar Cheese
+PENYIMIDAKAN:
+Simpan di suhu ruang. Bila komasan sudah dibuka, simpan di lemari pendingin.
+STORAGE:
+Keep at room temperature. Keep refrigerated after opening.
+INFORMASI NILAI GIZI / NUTRITION FACT
+Takaran Saji / Serving Size : 13 g
+12 Sajian Per Kemasan / Serving (e) Per Package
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 45 kkal
+Energi dari Lemak / Energy From Fat 30",,,,,53.524,3.117,brand_phrase,9877,"Prochiz Gold Slices Processed Cheddar Cheese
+PENYIMIDAKAN:
+Simpan di suhu ruang. Bila komasan sudah dibuka, simpan di lemari pendingin.
+STORAGE:
+Keep at room temperature. Keep refrigerated after opening.
+INFORMASI NILAI GIZI / NUTRITION FACT
+Takaran Saji / Serving Size : 13 g
+12 Sajian Per Kemasan / Serving (e) Per Package
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 45 kkal
+Energi dari Lemak / Energy From Fat 30",MLAHPERSAJIANAMOUNTPER NAMOUNTPERSERVINGENERG,False,False,False,False
+tb_0197.jpg,images/tb_0197.jpg,"Wangi Sakura dengan Mood scent
+
+Extra 30g
+100g + 30g
+
+Cussons
+baby
+
+Powder
+Soft & Smooth
+
+✓ Teruji Klinis ✓ Lemub di Kulit
+```markdown
+
+Wangi Sakura dengan Mood scent
+
+Extra 30g
+100g + 30g
+
+Cussons
+baby
+
+Powder
+Soft & Smooth
+
+✓ Teruji Klinis ✓ Lemub di Kulit
+```",5.265200853347778,,front,usable,CUSSONS BABY,Powder Soft & Smooth,,NA18250400253,"Wangi Sakura dengan Mood scent
+Extra 30g
+100g + 30g
+Cussons
+baby
+Powder
+Soft & Smooth
+✓ Teruji Klinis ✓ Lemub di Kulit",CUSSONS BABY,Powder Soft & Smooth,,NA18250400253,84.397,0.0,brand_phrase;product_cov_1.00,1851,"Wangi Sakura dengan Mood scent
+Extra 30g
+100g + 30g
+Cussons
+baby
+Powder
+Soft & Smooth
+✓ Teruji Klinis ✓ Lemub di Kulit",,True,True,,True
+tb_0203.jpg,images/tb_0203.jpg,"Komposisi:
+Tenunu Terigu, Gula, Minyak Nabati
+
+Ingredients:
+Wheat Flour, Sugar, Vegetable Oil (contain
+
+配料:
+小麦粉
+
+INFORMASI NILAI GIZI / NUTRITION FACTS
+Tekanan Said / Serving Size: 30g / 1.5 Joules
+Nutrient per Kcal / Serving per Tackle: 4
+
+JUMLAH PER SAJI
+AMOUNT PER SERVING
+per sqft % Daily Value* per 100g
+Lemak Total / Total Fat 8 g 20 g
+Lemak Jerahat / S",5.1052587032318115,,back,usable,Unibis,Mega Ring,Coklat,MD 240239001600127,"Komposisi:
+Tenunu Terigu, Gula, Minyak Nabati
+Ingredients:
+Wheat Flour, Sugar, Vegetable Oil (contain
+配料:
+小麦粉
+INFORMASI NILAI GIZI / NUTRITION FACTS
+Tekanan Said / Serving Size: 30g / 1.5 Joules
+Nutrient per Kcal / Serving per Tackle: 4
+JUMLAH PER SAJI
+AMOUNT PER SERVING
+per sqft % Daily Value* per 100g
+Lemak Total / Total Fat 8 g 20 g
+Lemak Jerahat / S",,,,,45.353,1.239,product_cov_1.00,6180,"Komposisi:
+Tenunu Terigu, Gula, Minyak Nabati
+Ingredients:
+Wheat Flour, Sugar, Vegetable Oil (contain
+INFORMASI NILAI GIZI / NUTRITION FACTS
+Tekanan Said / Serving Size: 30g / 1.5 Joules
+Nutrient per Kcal / Serving per Tackle: 4
+JUMLAH PER SAJI
+AMOUNT PER SERVING
+per sqft % Daily Value* per 100g
+Lemak Total / Total Fat 8 g 20 g
+Lemak Jerahat / S",MLAHPERSAJIAMOUNTPERSE NABATIINGREDIENTSWHEAT NANSAIDSERVINGSIZE30G1,False,False,False,False
+tb_0204.jpg,images/tb_0204.jpg,"Mondo®
+SERENA
+EGG ROLLS
+ORIGINAL
+FLAVOUR
+
+INFORMASI NILAI GIZI / NUTRITION FACTS
+
+Takaran Saji 14 g
+Serving Size
+12 Jumlah Sajian per Kemasan
+12 Servings per Container
+
+JUMLAH PERSAJIAN /Amount per Serving
+Energi Total / Total Energy 80 kcal / kcal
+Energi dari Lemak / Energy from Fat 45 kcal / kcal
+
+% AKG* / % Daily Value*
+
+Lemak Total 5 g 7%
+Total Fat
+Lemak Trans 0 g",5.27786660194397,,back,usable,Monde,Egg Rolls,Original,MD 536209085010,"Mondo®
+SERENA
+EGG ROLLS
+ORIGINAL
+FLAVOUR
+INFORMASI NILAI GIZI / NUTRITION FACTS
+Takaran Saji 14 g
+Serving Size
+12 Jumlah Sajian per Kemasan
+12 Servings per Container
+JUMLAH PERSAJIAN /Amount per Serving
+Energi Total / Total Energy 80 kcal / kcal
+Energi dari Lemak / Energy from Fat 45 kcal / kcal
+% AKG* / % Daily Value*
+Lemak Total 5 g 7%
+Total Fat
+Lemak Trans 0 g",,,,,46.41,0.0,brand_phrase,5847,"Mondo®
+SERENA
+EGG ROLLS
+ORIGINAL
+FLAVOUR
+INFORMASI NILAI GIZI / NUTRITION FACTS
+Takaran Saji 14 g
+Serving Size
+12 Jumlah Sajian per Kemasan
+12 Servings per Container
+JUMLAH PERSAJIAN /Amount per Serving
+Energi Total / Total Energy 80 kcal / kcal
+Energi dari Lemak / Energy from Fat 45 kcal / kcal
+% AKG* / % Daily Value*
+Lemak Total 5 g 7%
+Total Fat
+Lemak Trans 0 g",MLAHPERSAJIANAMOUNTPER MLAHSAJIANPERKEMASAN12 NAEGGROLLSORIGINALFLAV NAMOUNTPERSERVINGENERG,False,False,False,False
+tb_0207.jpg,images/tb_0207.jpg,"Royale
+BY So Klin
+Premium Series
+100425 E102
+SCENT BOOSTER
+
+SPRING BLOSSOM
+Royale by So Klin Premium Series dengan parfum yang terbuat daripine, Fragrance, Parfum, Scent, Booster, menjadikan wangi parfumnya intense dan tahan lama sepanjang hari.
+*Berdasarkan hasil di laboratorium selama 30 hari*
+
+CUCI DENGAN TANGAN:
+1. Peras busa asia detergen
+2. Bila bisa blasan pertama tuangkan satu getengah untuk bot",5.542543411254883,,back,usable,Royale,Detergent,Spring Blossom,,"Royale
+BY So Klin
+Premium Series
+100425 E102
+SCENT BOOSTER
+SPRING BLOSSOM
+Royale by So Klin Premium Series dengan parfum yang terbuat daripine, Fragrance, Parfum, Scent, Booster, menjadikan wangi parfumnya intense dan tahan lama sepanjang hari.
+*Berdasarkan hasil di laboratorium selama 30 hari*
+CUCI DENGAN TANGAN:
+1. Peras busa asia detergen
+2. Bila bisa blasan pertama tuangkan satu getengah untuk bot",,,,,45.567,10.518,product_cov_1.00,17179,"Royale
+BY So Klin
+Premium Series
+100425 E102
+SCENT BOOSTER
+SPRING BLOSSOM
+Royale by So Klin Premium Series dengan parfum yang terbuat daripine, Fragrance, Parfum, Scent, Booster, menjadikan wangi parfumnya intense dan tahan lama sepanjang hari.
+*Berdasarkan hasil di laboratorium selama 30 hari*
+CUCI DENGAN TANGAN:
+1. Peras busa asia detergen
+2. Bila bisa blasan pertama tuangkan satu getengah untuk bot",,False,False,False,False
+tb_0209.jpg,images/tb_0209.jpg,"ENJOY A JELLY MIX
+THAT COMES FROM THE SEA.
+WITH FRUIT FLAVOURED FILLING.
+DISCOVER COLORFUL AND FUNNY CREATURES
+FROM THE DEPTHS OF THE OCEAN
+AND WAVE LOTS OF FUN WITH
+THESE FUN-SHAPED ANIMALS!
+
+KOMPOSISI: SIRUP GLUKOSA, GULA, PENGENSIA
+(NABATI, GELATIN SAPI), SIRUP MALTOSA, PENGA JUR
+KEASAMAN, SARI BUAH 0.45% (LECI, NANAS, APEL,",5.646811485290527,,back,usable,Chupa Chups,Jeli,Panda Bears,,"ENJOY A JELLY MIX
+THAT COMES FROM THE SEA.
+WITH FRUIT FLAVOURED FILLING.
+DISCOVER COLORFUL AND FUNNY CREATURES
+FROM THE DEPTHS OF THE OCEAN
+AND WAVE LOTS OF FUN WITH
+THESE FUN-SHAPED ANIMALS!
+KOMPOSISI: SIRUP GLUKOSA, GULA, PENGENSIA
+(NABATI, GELATIN SAPI), SIRUP MALTOSA, PENGA JUR
+KEASAMAN, SARI BUAH 0.45% (LECI, NANAS, APEL,",,,,,45.06,14.999,product_cov_1.00,4236,"ENJOY A JELLY MIX
+THAT COMES FROM THE SEA.
+WITH FRUIT FLAVOURED FILLING.
+DISCOVER COLORFUL AND FUNNY CREATURES
+FROM THE DEPTHS OF THE OCEAN
+AND WAVE LOTS OF FUN WITH
+THESE FUN-SHAPED ANIMALS!
+KOMPOSISI: SIRUP GLUKOSA, GULA, PENGENSIA
+(NABATI, GELATIN SAPI), SIRUP MALTOSA, PENGA JUR
+KEASAMAN, SARI BUAH 0.45% (LECI, NANAS, APEL,",NABATIGELATINSAPISIRUP NANASAPEL NANDWAVELOTSOFFUNWITHT,False,False,False,False
+tb_0210.jpg,images/tb_0210.jpg,"INFORMASI NILAI GIZI
+
+Takaran Saji: 220 ml (1kaleng)
+Sajian per Kemasan: 1
+
+JUMLAH PER SAJIAN
+Energi Total 130 kcal
+
+Energi dari lemak 35 Kcal
+
+% AKG*
+Lemak Total
+4 g
+6%
+Lemak Jenuh
+3.5 g
+19%
+Protein
+2 g
+3%
+Karbohidrat Total
+20 g
+6%
+Gula Total
+14 g
+Laktosa
+2 g
+Garam (Natrium)
+105 mg
+7%
+
+*Persen AKG berdasark",5.204139471054077,,back,usable,GOOD DAY,Minuman Kopi,Rasa Cappuccino,MD 221182001100112,"INFORMASI NILAI GIZI
+Takaran Saji: 220 ml (1kaleng)
+Sajian per Kemasan: 1
+JUMLAH PER SAJIAN
+Energi Total 130 kcal
+Energi dari lemak 35 Kcal
+% AKG*
+Lemak Total
+4 g
+6%
+Lemak Jenuh
+3.5 g
+19%
+Protein
+2 g
+3%
+Karbohidrat Total
+20 g
+Gula Total
+14 g
+Laktosa
+Garam (Natrium)
+105 mg
+7%
+*Persen AKG berdasark",,,,,46.377,0.0,brand_phrase,5847,"INFORMASI NILAI GIZI
+Takaran Saji: 220 ml (1kaleng)
+Sajian per Kemasan: 1
+JUMLAH PER SAJIAN
+Energi Total 130 kcal
+Energi dari lemak 35 Kcal
+% AKG*
+Lemak Total
+4 g
+6%
+Lemak Jenuh
+3.5 g
+19%
+Protein
+2 g
+3%
+Karbohidrat Total
+20 g
+Gula Total
+14 g
+Laktosa
+Garam (Natrium)
+105 mg
+7%
+*Persen AKG berdasark",ML1KALENG ML1KALENGSAJIANPERKEMA MLAHPERSAJIANENERGITOT NATRIUM105MG7PERSENAKG,False,False,False,False
+tb_0212.jpg,images/tb_0212.jpg,"INFORMASI NILAI GIZI / NUTRITION FACTS
+
+Takaran Sail | Sendok Teh / Serving Size | Teaspoon
+33 Sajian p. Kemasan / Servings per Container (3 g)
+
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 15 kcal Energi dari Lemak / Energy from Fat 10 kcal
+
+%KAKS (Daily Value*)
+Lemak Total / Total Fat 1g 1%
+Lemak Jenuh / Saturated Fat 1g 5%
+Lemak Trans / Trans Fat 0g
+Kolesterol / Cholesterol 0 mg",6.161478757858276,,back,usable,Ellenka,FiberCreme,,MD 802313004107,"INFORMASI NILAI GIZI / NUTRITION FACTS
+Takaran Sail | Sendok Teh / Serving Size | Teaspoon
+33 Sajian p. Kemasan / Servings per Container (3 g)
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 15 kcal Energi dari Lemak / Energy from Fat 10 kcal
+%KAKS (Daily Value*)
+Lemak Total / Total Fat 1g 1%
+Lemak Jenuh / Saturated Fat 1g 5%
+Lemak Trans / Trans Fat 0g
+Kolesterol / Cholesterol 0 mg",,,,,53.394,0.0,brand_phrase,8906,"INFORMASI NILAI GIZI / NUTRITION FACTS
+Takaran Sail | Sendok Teh / Serving Size | Teaspoon
+33 Sajian p. Kemasan / Servings per Container (3 g)
+JUMLAH PER SAJIAN / AMOUNT PER SERVING
+Energi Total / Total Energy 15 kcal Energi dari Lemak / Energy from Fat 10 kcal
+%KAKS (Daily Value*)
+Lemak Total / Total Fat 1g 1%
+Lemak Jenuh / Saturated Fat 1g 5%
+Lemak Trans / Trans Fat 0g
+Kolesterol / Cholesterol 0 mg",MLAHPERSAJIANAMOUNTPER NAMOUNTPERSERVINGENERG,False,False,,False
+tb_0213.jpg,images/tb_0213.jpg,"22 JUN 26 H 11:30
+
+Komposisi :
+Singkong, Minyak Keiapa Sawit (mengandung antioksidan Tartar)
+Bumbu Rasa Ayam Lada Hitam (mengandung Bubuk Lada Hitam
+0.76%, penguit rasa Mononatrium Glutamat, Dinatrium Glutamat
+Hidrolisat Protein Nabati (mengandung, kedelai), Bubuk Ayam
+0.02% (mengandung antioksidan TBHQ), pemanis alang fillet
+Steviol, Gluten, Susu), G",6.221629858016968,,back,usable,Kusuka,Keripik Singkong,Rasa Ayam Lada Hitam,MD 242888015400173,"22 JUN 26 H 11:30
+Komposisi :
+Singkong, Minyak Keiapa Sawit (mengandung antioksidan Tartar)
+Bumbu Rasa Ayam Lada Hitam (mengandung Bubuk Lada Hitam
+0.76%, penguit rasa Mononatrium Glutamat, Dinatrium Glutamat
+Hidrolisat Protein Nabati (mengandung, kedelai), Bubuk Ayam
+0.02% (mengandung antioksidan TBHQ), pemanis alang fillet
+Steviol, Gluten, Susu), G",,,,,45.966,0.966,product_cov_1.00,10979,"22 JUN 26 H 11:30
+Komposisi :
+Singkong, Minyak Keiapa Sawit (mengandung antioksidan Tartar)
+Bumbu Rasa Ayam Lada Hitam (mengandung Bubuk Lada Hitam
+0.76%, penguit rasa Mononatrium Glutamat, Dinatrium Glutamat
+Hidrolisat Protein Nabati (mengandung, kedelai), Bubuk Ayam
+0.02% (mengandung antioksidan TBHQ), pemanis alang fillet
+Steviol, Gluten, Susu), G",MLADAHITAMMENGANDUNGBU NABATIMENGANDUNGKEDELA NATRIUMGLUTAMATDINATRI,False,False,False,False
+tb_0215.jpg,images/tb_0215.jpg,"KIREI
+
+SKIN LIGHTENING SOAP
+スキンライトニングソープ
+HERBA MATSU OIL™ - JAPAN
+
+8 992946 512285
+
+Ingredients: Palm (Elaeis Guineensis) Oil, Palm Acid, Palm (Elaeis Guineensis) Kernel Oil,
+Sodium Hydroxide, Aqua, Parfum, Sodium Lactate, Sodium PCA, Glycerin, Dextrin, Cl
+778g1, Tricholoma Matsutake Extract, Tetrasodium Etidronate, Prunus Lannesiana
+Flower Extract, T",5.264587879180908,,side,usable,Shinzu'i,Skin Lightening Bar Soap,Kirei,NA18150500135,"KIREI
+SKIN LIGHTENING SOAP
+スキンライトニングソープ
+HERBA MATSU OIL™ - JAPAN
+8 992946 512285
+Ingredients: Palm (Elaeis Guineensis) Oil, Palm Acid, Palm (Elaeis Guineensis) Kernel Oil,
+Sodium Hydroxide, Aqua, Parfum, Sodium Lactate, Sodium PCA, Glycerin, Dextrin, Cl
+778g1, Tricholoma Matsutake Extract, Tetrasodium Etidronate, Prunus Lannesiana
+Flower Extract, T",,,,,35.408,0.014,brand_phrase,348,"KIREI
+SKIN LIGHTENING SOAP
+HERBA MATSU OIL™ - JAPAN
+8 992946 512285
+Ingredients: Palm (Elaeis Guineensis) Oil, Palm Acid, Palm (Elaeis Guineensis) Kernel Oil,
+Sodium Hydroxide, Aqua, Parfum, Sodium Lactate, Sodium PCA, Glycerin, Dextrin, Cl
+778g1, Tricholoma Matsutake Extract, Tetrasodium Etidronate, Prunus Lannesiana
+Flower Extract, T",MLACTATESODIUMPCAGLYCE NATEPRUNUSLANNESIANAFL,False,False,False,False
+tb_0218.jpg,images/tb_0218.jpg,"Sasa
+TBPUNG BUMBU
+KENTUCKY
+AYAM KRISPI
+CORN CHICKEN SEASONING FLOUR
+
+04 08 26 C 12:33
+
+LEBIH KRISPI LEBIH BERBUMBU'
+
+Sasa Tepung Bumbu ala Kentucky
+terbuat dari kombinasi rempah-rempah piihan yang menghasilkan gorengan yang kaya rusa, krispi, dan khas aroma bumbunya.
+
+Sasa Tepung Bumbu ala Kentucky praktis digunakan, cocok agunakan untuk aneka bahan: ay",6.612238645553589,,back,usable,Sasa,Tepung Bumbu Ala Kentucky Ayam Krispi,,MD 242835003000396,"Sasa
+TBPUNG BUMBU
+KENTUCKY
+AYAM KRISPI
+CORN CHICKEN SEASONING FLOUR
+04 08 26 C 12:33
+LEBIH KRISPI LEBIH BERBUMBU'
+Sasa Tepung Bumbu ala Kentucky
+terbuat dari kombinasi rempah-rempah piihan yang menghasilkan gorengan yang kaya rusa, krispi, dan khas aroma bumbunya.
+Sasa Tepung Bumbu ala Kentucky praktis digunakan, cocok agunakan untuk aneka bahan: ay",SASA,Tepung Bumbu,,MD 231813005062,80.331,0.021,brand_phrase;product_cov_1.00,11533,"Sasa
+TBPUNG BUMBU
+KENTUCKY
+AYAM KRISPI
+CORN CHICKEN SEASONING FLOUR
+04 08 26 C 12:33
+LEBIH KRISPI LEBIH BERBUMBU'
+Sasa Tepung Bumbu ala Kentucky
+terbuat dari kombinasi rempah-rempah piihan yang menghasilkan gorengan yang kaya rusa, krispi, dan khas aroma bumbunya.
+Sasa Tepung Bumbu ala Kentucky praktis digunakan, cocok agunakan untuk aneka bahan: ay",NAKANCOCOKAGUNAKANUNTU NASIREMPAHREMPAHPIIHAN NKHASAROMABUMBUNYASASA,True,True,,True
+tb_0219.jpg,images/tb_0219.jpg,"LOT 6005
+
+EXP. 11.2028
+```markdown
+
+LOT 6005
+
+EXP. 11.2028
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```
+```",6.278126239776611,,bottom,unidentifiable,,,,,"LOT 6005
+EXP. 11.2028",,,,,0.0,0.0,,,"LOT 6005
+EXP. 11.2028",,,,,False
+tb_0220.jpg,images/tb_0220.jpg,"Multi Sari
+MADU MURNI TERNAKAN
+
+Madu murni ternakan adalah madu yang dihasilkan melalui
+ternak lebah di lokasi perkebunan Indonesia dengan cara
+berpindah-pindah mengikuti musim bunga.
+
+Komposisi: Madu Murni Ternakan
+
+INFORMASI NILAI GIZI
+
+Takaran Saji: 10 g
+25 Jumlah Sajian Per Kemasan
+
+JUMLAH PER SAJIAN*
+Energi Total 35 kcal
+Energi Dari Lemak 0 kcal
+
+% AKG *
+Lem",5.569293737411499,,back,usable,MULTI SARI,MADU MURNI TERNAKAN,Madu,MD 023167000100289,"Multi Sari
+MADU MURNI TERNAKAN
+Madu murni ternakan adalah madu yang dihasilkan melalui
+ternak lebah di lokasi perkebunan Indonesia dengan cara
+berpindah-pindah mengikuti musim bunga.
+Komposisi: Madu Murni Ternakan
+INFORMASI NILAI GIZI
+Takaran Saji: 10 g
+25 Jumlah Sajian Per Kemasan
+JUMLAH PER SAJIAN*
+Energi Total 35 kcal
+Energi Dari Lemak 0 kcal
+% AKG *
+Lem",MULTI SARI,MADU MURNI TERNAKAN,,MD 023167000100289,81.575,0.721,brand_phrase;product_cov_1.00,8521,"Multi Sari
+MADU MURNI TERNAKAN
+Madu murni ternakan adalah madu yang dihasilkan melalui
+ternak lebah di lokasi perkebunan Indonesia dengan cara
+berpindah-pindah mengikuti musim bunga.
+Komposisi: Madu Murni Ternakan
+INFORMASI NILAI GIZI
+Takaran Saji: 10 g
+25 Jumlah Sajian Per Kemasan
+JUMLAH PER SAJIAN*
+Energi Total 35 kcal
+Energi Dari Lemak 0 kcal
+% AKG *
+Lem",MLAHPERSAJIANENERGITOT MLAHSAJIANPERKEMASANJU NAKANINFORMASINILAIGIZ NAKANMADUMURNITERNAKAN NAKLEBAHDILOKASIPERKEB NANINDONESIADENGANCARA,True,True,False,True
+tb_0221.jpg,images/tb_0221.jpg,"Ultra SARI ASEM ASLI
+
+Sentuh
+Tradisi Indonesia
+
+Ultra Sari Asem
+memadukan resep national
+untuk menjag
+kebaikan sari as
+Nikmati kelezat
+Ultra Sari Asem
+dengan segala manhwa.
+```markdown
+
+Ultra SARI ASEM ASLI
+
+Sentuh
+Tradisi Indonesia
+
+Ultra Sari Asem
+memadukan resep national
+untuk menjag
+kebaikan sari as
+Nikmati kelezat
+Ultra",5.275820016860962,,back,usable,Ultrajaya,Sari Asem Asli,,MD 466610010129,"Ultra SARI ASEM ASLI
+Sentuh
+Tradisi Indonesia
+Ultra Sari Asem
+memadukan resep national
+untuk menjag
+kebaikan sari as
+Nikmati kelezat
+dengan segala manhwa.
+Ultra",,,,,24.258,0.615,product_cov_0.50,16269,"Ultra SARI ASEM ASLI
+Sentuh
+Tradisi Indonesia
+Ultra Sari Asem
+memadukan resep national
+untuk menjag
+kebaikan sari as
+Nikmati kelezat
+dengan segala manhwa.
+Ultra",NATIONAL NATIONALUNTUKMENJAGKEB,False,False,,False
+tb_0222.jpg,images/tb_0222.jpg,"Komposisi:
+Air, Gula, Daun Teh Hitam (0.4%), 
+Pengatur Keasaman Asam Sitrat dan 
+Natrium Sitrat, Pewarna Alami Karamel 
+Kelas I, Perisa Sintetik, Antioksidan 
+Asam Askorbat, Apel Bubuk (0.03%).
+
+Perubahan warna dan endapan dapat 
+terjadi karena produk ini menggunakan 
+bahan pilihan dan tidak mempengaruhi 
+kualitas.
+
+INFORMASI NILAI GIZI
+Takaran Saji 250ml
+1 Sajian per Kemasan
+
+JUML",4.9668824672698975,,back,usable,Indomaret,Teh Apel,,,"Komposisi:
+Air, Gula, Daun Teh Hitam (0.4%),
+Pengatur Keasaman Asam Sitrat dan
+Natrium Sitrat, Pewarna Alami Karamel
+Kelas I, Perisa Sintetik, Antioksidan
+Asam Askorbat, Apel Bubuk (0.03%).
+Perubahan warna dan endapan dapat
+terjadi karena produk ini menggunakan
+bahan pilihan dan tidak mempengaruhi
+kualitas.
+INFORMASI NILAI GIZI
+Takaran Saji 250ml
+1 Sajian per Kemasan
+JUML",,,,,50.052,0.0,brand_phrase,5958,"Komposisi:
+Air, Gula, Daun Teh Hitam (0.4%),
+Pengatur Keasaman Asam Sitrat dan
+Natrium Sitrat, Pewarna Alami Karamel
+Kelas I, Perisa Sintetik, Antioksidan
+Asam Askorbat, Apel Bubuk (0.03%).
+Perubahan warna dan endapan dapat
+terjadi karena produk ini menggunakan
+bahan pilihan dan tidak mempengaruhi
+kualitas.
+INFORMASI NILAI GIZI
+Takaran Saji 250ml
+1 Sajian per Kemasan
+JUML",ML1SAJIANPERKEMASANJUM NAALAMIKARAMELKELASIPE NADANENDAPANDAPATTERJA NAPRODUKINIMENGGUNAKAN NASAMASKORBATAPELBUBUK NASAMSITRATDANNATRIUMS,False,False,,False
+tb_0224.jpg,images/tb_0224.jpg,"Good Day
+Coffee Freeze
+
+Saran Penyallian / Serving Suggestion:
+1 5 es batu / ice cubes
+2 BPOM RI
+100 ml air dingin / cold water
+*175 ml air dingin (tanpa es batu) / cold water (without ice cube)
+
+Temukan indalnya dunia Good Day di www.hidupbanyakrasa.com
+
+Kapal Api Group
+
+Layanan Konsumen
+0800-1-726867 (SANTOS)
+Senin s/d jumat 09.00 - 17.00 WIB
+E-mail : santos@kapalapi",6.0572943687438965,,back,usable,Good Day,Minuman Serbuk Kopi,Freeze Mocafrio,MD 267013011005,"Good Day
+Coffee Freeze
+Saran Penyallian / Serving Suggestion:
+1 5 es batu / ice cubes
+2 BPOM RI
+100 ml air dingin / cold water
+*175 ml air dingin (tanpa es batu) / cold water (without ice cube)
+Temukan indalnya dunia Good Day di www.hidupbanyakrasa.com
+Kapal Api Group
+Layanan Konsumen
+0800-1-726867 (SANTOS)
+Senin s/d jumat 09.00 - 17.00 WIB
+E-mail : santos@kapalapi",,,,,42.171,0.0,brand_phrase,3588,"Good Day
+Coffee Freeze
+Saran Penyallian / Serving Suggestion:
+1 5 es batu / ice cubes
+2 BPOM RI
+100 ml air dingin / cold water
+*175 ml air dingin (tanpa es batu) / cold water (without ice cube)
+Temukan indalnya dunia Good Day di www.hidupbanyakrasa.com
+Kapal Api Group
+Layanan Konsumen
+0800-1-726867 (SANTOS)
+Senin s/d jumat 09.00 - 17.00 WIB
+E-mail : santos@kapalapi",MLAIRDINGINCOLDWATER17 MLAIRDINGINTANPAESBATU NANKONSUMEN08001726867 NKONSUMEN08001726867SA,False,False,False,False
+tb_0227.jpg,images/tb_0227.jpg,"RECYCLE ME
+
+PRODUCT OF THE Coca-Cola FAMILY
+
+KOMPOSISI:
+AIK, GULA TEH HJAJU (0.1%), PERISA SINTETIK,
+MADU (0.02%) PENGATUR KEASAMAN (ASAM
+FOSAFIT), PEMAIN BUAATAN (ASKESULFAM K),
+EXSTRAK MINT (0.8002%)
+
+TAHPA PENGAWET!
+
+MENGANDUNG PEMANIS BUATAN, DISARAWAN
+TIDAK DIKONSJUASI OLEH AMAK DI BAWAH 5
+(LIMA",5.19326639175415,,back,usable,FRESTEA,Minuman Teh Hijau,Madu dengan Mint,MD 222882000600395,"RECYCLE ME
+PRODUCT OF THE Coca-Cola FAMILY
+KOMPOSISI:
+AIK, GULA TEH HJAJU (0.1%), PERISA SINTETIK,
+MADU (0.02%) PENGATUR KEASAMAN (ASAM
+FOSAFIT), PEMAIN BUAATAN (ASKESULFAM K),
+EXSTRAK MINT (0.8002%)
+TAHPA PENGAWET!
+MENGANDUNG PEMANIS BUATAN, DISARAWAN
+TIDAK DIKONSJUASI OLEH AMAK DI BAWAH 5
+(LIMA",,,,,45.139,0.139,product_cov_1.00,8859,"RECYCLE ME
+PRODUCT OF THE Coca-Cola FAMILY
+KOMPOSISI:
+AIK, GULA TEH HJAJU (0.1%), PERISA SINTETIK,
+MADU (0.02%) PENGATUR KEASAMAN (ASAM
+FOSAFIT), PEMAIN BUAATAN (ASKESULFAM K),
+EXSTRAK MINT (0.8002%)
+TAHPA PENGAWET!
+MENGANDUNG PEMANIS BUATAN, DISARAWAN
+TIDAK DIKONSJUASI OLEH AMAK DI BAWAH 5
+(LIMA",NASAMFOSAFITPEMAINBUAA NASKESULFAMKEXSTRAKMIN,False,False,False,False
+tb_0228.jpg,images/tb_0228.jpg,"DIPRODUKSI OLEH.
+PT. USFI
+Surabaya + Indonesia
+
+304002711
+
+SRP II
+POM OD T
+
+Cap G
+Uuh on Mulu
+DIPRODUKSI OLEH.
+PT. USFI
+Surabaya + Indonesia
+
+304002711
+
+SRP II
+POM OD T
+
+Cap G
+Uuh on Mulu
+DIPRODUKSI OLEH.
+PT. USFI
+Surabaya + Indonesia
+
+304002711
+
+SRP",4.694472789764404,,back,usable,Cap Gajah,Sirup Indra,,QD172615021,"DIPRODUKSI OLEH.
+PT. USFI
+Surabaya + Indonesia
+304002711
+SRP II
+POM OD T
+Cap G
+Uuh on Mulu
+SRP",,,,,24.885,8.39,product_cov_0.50,17213,"DIPRODUKSI OLEH.
+PT. USFI
+Surabaya + Indonesia
+304002711
+SRP II
+POM OD T
+Cap G
+Uuh on Mulu
+SRP",,False,False,,False
+tb_0230.jpg,images/tb_0230.jpg,"MFD 281124 91
+EXP 281127
+```markdown
+
+MFD 281124 91
+EXP 281127
+```
+```
+```
+MFD 281124 91
+EXP 281127
+```
+```
+MFD 281124 91
+EXP 281127
+```",7.320997714996338,,bottom,unidentifiable,,,,,"MFD 281124 91
+EXP 281127",,,,,0.0,0.0,,,"MFD 281124 91
+EXP 281127",,,,,False

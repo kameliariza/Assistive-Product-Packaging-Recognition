@@ -1,0 +1,18 @@
+ollama:
+  endpoint: http://127.0.0.1:11434/api/generate
+  text_model: qwen2.5:3b
+  vision_model: qwen2.5vl:3b
+  text_timeout_seconds: 90
+  vision_timeout_seconds: 180
+  temperature: 0.0
+  num_predict: 192
+
+image:
+  max_side: 640
+  jpeg_quality: 75
+
+routing:
+  mode: deep
+  qwen_accept_confidence: 0.75
+  call_vlm_for_empty_variant: true
+

@@ -1,0 +1,7 @@
+route,split,n_total,eligible_n,correct_n,accuracy_pct,accuracy_ci95_low_pct,accuracy_ci95_high_pct,median_total_latency_s
+FAST,all,349,325,114,35.08,29.89,40.54,3.523
+DEEP,all,349,325,168,51.69,46.11,57.24,21.701
+FAST,development,244,226,80,35.4,29.17,42.01,3.522
+DEEP,development,244,226,116,51.33,44.61,58.01,21.822
+FAST,retrospective_test,105,99,34,34.34,25.09,44.56,3.54
+DEEP,retrospective_test,105,99,52,52.53,42.24,62.66,21.647

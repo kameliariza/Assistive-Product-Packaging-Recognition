@@ -1,0 +1,2 @@
+﻿n_total,eligible_n,spoken_n,coverage_pct,request_new_view_n,request_new_view_pct,spoken_correct_n,spoken_precision_pct,wrong_spoken_n,wrong_spoken_pct_of_eligible,fast_chosen_n,deep_chosen_n,median_total_latency_s,median_total_latency_s_spoken
+349,325,20,6.15,305,93.85,20,100.0,0,0.0,339,10,3.573,6.384

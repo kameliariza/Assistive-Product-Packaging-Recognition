@@ -1,0 +1,7 @@
+policy,split,n_total,eligible_n,spoken_n,coverage_pct,request_new_view_n,spoken_correct_n,wrong_spoken_n,wrong_spoken_pct_of_eligible,spoken_precision_pct,precision_ci95_low_pct,precision_ci95_high_pct,fast_chosen_n,deep_chosen_n,median_total_latency_s,median_total_latency_s_spoken
+BSP / SMART-GATED V5,all,349,325,38,11.69,287,32,6,1.85,84.21,68.75,93.98,334,15,3.578,5.156
+SSP / SMART-GATED V6,all,349,325,20,6.15,305,20,0,0.0,100.0,83.16,100.0,339,10,3.573,6.384
+BSP / SMART-GATED V5,development,244,226,29,12.83,197,24,5,2.21,82.76,64.23,94.15,233,11,3.567,5.21
+SSP / SMART-GATED V6,development,244,226,14,6.19,212,14,0,0.0,100.0,76.84,100.0,237,7,3.555,6.384
+BSP / SMART-GATED V5,retrospective_test,105,99,9,9.09,90,8,1,1.01,88.89,51.75,99.72,101,4,3.625,4.905
+SSP / SMART-GATED V6,retrospective_test,105,99,6,6.06,93,6,0,0.0,100.0,54.07,100.0,102,3,3.625,15.143

@@ -1,0 +1,2 @@
+﻿n_total,eligible_n,predicted_n,coverage_pct,brand_correct,brand_denom,product_correct,product_denom,bop_correct,bop_accuracy_pct,median_glm_ocr_latency_s,bpom_detected_n
+100,85,21,24.71,20,83,14,85,20,23.53,5.36,74

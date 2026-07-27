@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "journal1-fixed26"
+version = "1.0.0"
+description = "Clean reproducibility core for the FIXED26 FAST and DEEP product-packaging routes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+  "Pillow>=10.0,<13",
+  "PyYAML>=6.0,<7",
+  "requests>=2.31,<3",
+]
+
+[project.scripts]
+fixed26 = "fixed26.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fixed26 = ["templates/*.txt"]
+

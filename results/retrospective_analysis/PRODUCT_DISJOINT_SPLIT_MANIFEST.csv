@@ -1,0 +1,350 @@
+image_name,split,product_group_key,product_id,gt_brand,gt_product_name,gt_variant,gt_bpom,gt_view,gt_quality,kb_status,kb_seen_exact_id,kb_seen_exact_label,kb_seen_any
+tb_0001.jpg,development,label:gpu|minyak urut|,,GPU,Minyak Urut,,POM QD 132 611 981,side,usable,unseen_exact_sku,False,False,False
+tb_0002.jpg,development,label:tropical|minyak goreng sawit|,MD_120919001100010,TROPICAL,Minyak Goreng Sawit,,MD 120919001100010,mixed,usable,unseen_exact_sku,False,False,False
+tb_0003.jpg,development,label:del monte|pasta tomat|tomato paste,ML_519910036078,Del Monte,Pasta Tomat,Tomato Paste,ML 519910036078,back,usable,seen_exact_id,True,False,True
+tb_0004.jpg,development,label:frisian flag|susu uht|coconut delight,MD_400809165172,Frisian Flag,Susu UHT,Coconut Delight,MD 400809165172,side,usable,unseen_exact_sku,False,False,False
+tb_0005.jpg,development,label:|norit cartiv|,TR_263010951,,NORIT CARTIV,,TR263010951,side,usable,seen_exact_id,True,False,True
+tb_0006.jpg,development,label:kobe|bumbu nasi uduk|ayam,MD_655631033021,KOBE,Bumbu Nasi Uduk,Ayam,MD 655631033021,back,usable,seen_exact_id,True,False,True
+tb_0007.jpg,development,label:wow|spaghetti|sosis gurih bolognese,MD_243135001500232,WOW,Spaghetti,Sosis Gurih / Bolognese,MD 243135001500232,front,usable,unseen_exact_sku,False,False,False
+tb_0008.jpg,development,label:le minerale|air minum dalam kemasan air mineral|,MD_123782000200043,LE MINERALE,Air Minum Dalam Kemasan (Air Mineral),,MD 123782000200043,front,usable,unseen_exact_sku,False,False,False
+tb_0009.jpg,development,label:roma|biskuit kelapa|,MD_243139006100213,ROMA,Biskuit Kelapa,,MD 243139006100213,front,usable,seen_exact_id,True,True,True
+tb_0010.jpg,development,label:la fonte|saus spaghetti bolognese|sapi,MD_240971009500207,La Fonte,Saus Spaghetti Bolognese,Sapi,MD 240971009500207,front,usable,seen_exact_id,True,False,True
+tb_0011.jpg,development,label:|herocyn|,QD_151213441,,HEROCYN,,QD151213441,side,usable,unseen_exact_sku,False,False,False
+tb_0012.jpg,development,label:heavenly blush yoguruto|minuman yogurt|blackcurrant,MD_242811002000016,Heavenly Blush - Yoguruto,Minuman Yogurt,Blackcurrant,MD 242811002000016,top,usable,seen_exact_id,True,False,True
+tb_0013.jpg,development,label:nestle koko krunch|sereal sarapan dengan gandum utuh|cokelat,MD_272835002500566,NESTLE KOKO KRUNCH,Sereal Sarapan dengan Gandum Utuh,Cokelat,MD 272835002500566,side,usable,seen_exact_id,True,False,True
+tb_0014.jpg,development,image:tb 0014 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0015.jpg,retrospective_test,label:del monte|minuman teh susu rasa taro dengan popping boba|taro,MD_252882001300812,Del Monte,Minuman Teh Susu Rasa Taro dengan Popping Boba,Taro,MD 252882001300812,mixed,usable,seen_exact_id,True,False,True
+tb_0016.jpg,development,label:meg|keju cheddar olahan|keju serbaguna,MD_272811000700460,MEG,Keju Cheddar Olahan,Keju Serbaguna,MD 272811000700460,side,usable,unseen_exact_sku,False,False,False
+tb_0017.jpg,development,label:buavita|minuman sari buah campuran jambu dan pir|,MD_466610273024,BUAVITA,Minuman Sari Buah Campuran Jambu dan Pir,,MD 466610273024,front,usable,unseen_exact_sku,False,False,False
+tb_0018.jpg,retrospective_test,label:cetaphil|gentle skin cleanser|,NA_18250702388,CETAPHIL,Gentle Skin Cleanser,,NA18250702388,front,usable,unseen_exact_sku,False,False,False
+tb_0019.jpg,retrospective_test,label:ufo|mi instan|kari pedas,MD_242835005900349,UFO,Mi Instan,Kari Pedas,MD 242835005900349,top,usable,unseen_exact_sku,False,False,False
+tb_0020.jpg,development,label:heavenly blush|minuman yogurt|stroberi,MD_242811002100016,Heavenly Blush,Minuman Yogurt,Stroberi,MD 242811002100016,side,usable,seen_exact_id,True,False,True
+tb_0021.jpg,development,label:abc|minuman sari buah jambu|,MD_242882008500373,ABC,Minuman Sari Buah Jambu,,MD 242882008500373,side,usable,unseen_exact_sku,False,False,False
+tb_0022.jpg,retrospective_test,label:kraft|keju cheddar olahan|,MD_272811001000020,KRAFT,Keju Cheddar Olahan,,MD 272811001000020,side,usable,seen_exact_id,True,True,True
+tb_0023.jpg,retrospective_test,label:vaseline|healthy bright uv extra brightening lotion|,NA_18240118418,VASELINE,Healthy Bright UV Extra Brightening (Lotion),,NA18240118418,front,usable,seen_exact_id,True,True,True
+tb_0024.jpg,development,label:larutan penyegar cap badak rasa anggur|larutan penyegar cap badak|anggur,TR_082676871,Larutan Penyegar Cap Badak Rasa Anggur,LARUTAN PENYEGAR CAP BADAK,ANGGUR,TR082676871,mixed,usable,unseen_exact_sku,False,False,False
+tb_0025.jpg,retrospective_test,label:tolak angin anak madu|tolak angin anak madu|,TR_092600071,Tolak angin anak + Madu,TOLAK ANGIN ANAK + MADU,,TR092600071,front,usable,seen_exact_id,True,True,True
+tb_0026.jpg,retrospective_test,label:brio go|biskuit kentang original|,MD_235613201024,BRIO GO,Biskuit Kentang Original,,MD 235613201024,front,usable,unseen_exact_sku,False,False,False
+tb_0027.jpg,retrospective_test,image:tb 0027 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0028.jpg,development,image:tb 0028 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0029.jpg,retrospective_test,label:miranda|hair color natural black mc 1|,NA_11151002171,MIRANDA,Hair Color Natural Black Mc-1.,,NA11151002171,bottom,usable,seen_exact_id,True,True,True
+tb_0030.jpg,retrospective_test,label:nextar|brownies|,MD_836210294042,Nextar,Brownies,,MD 836210294042,side,usable,seen_exact_id,True,True,True
+tb_0031.jpg,development,label:pop mie|mi instan cup ramen kuah|ayam pedas tori mecha kara,MD_240935009900027,POP MIE,Mi Instan Cup Ramen Kuah,Ayam Pedas (Tori Mecha Kara),MD 240935009900027,mixed,usable,seen_exact_id,True,False,True
+tb_0032.jpg,retrospective_test,label:|sakatonik abc antariksa|tutti frutti,SD_131544371,,SAKATONIK ABC ANTARIKSA,TUTTI FRUTTI,SD131544371,top,usable,seen_exact_id,True,False,True
+tb_0033.jpg,development,label:milku|susu uht|original,MD_222811000500438,MILKU,Susu UHT,Original,MD 222811000500438,front,usable,seen_exact_id,True,False,True
+tb_0034.jpg,retrospective_test,label:total care|mouthwash|sensitive teeth,NA_18211400061,TOTAL CARE,Mouthwash,Sensitive Teeth,NA18211400061,front,usable,unseen_exact_sku,False,False,False
+tb_0035.jpg,retrospective_test,label:nivea|body serum extra bright 10 super vitamins skin foods youth perfect spf 15|,NA_49240100067,NIVEA,Body Serum Extra Bright 10 Super Vitamins & Skin Foods Youth Perfect SPF 15,,NA49240100067,front,usable,seen_exact_id,True,True,True
+tb_0036.jpg,development,label:wardah|lightening day cream advanced niacinamide|,NA_18200101729,WARDAH,Lightening Day Cream Advanced Niacinamide,,NA18200101729,side,usable,seen_exact_id,True,True,True
+tb_0037.jpg,development,label:azarine|pure radiance barrier moisturizer|,NA_18230102264,AZARINE,Pure Radiance Barrier Moisturizer,,NA18230102264,side,usable,seen_exact_id,True,True,True
+tb_0038.jpg,development,label:nestle bear brand gold|susu steril dengan sari teh putih|,ML_500809001696,NESTLE BEAR BRAND GOLD,Susu Steril dengan Sari Teh Putih,,ML 500809001696,mixed,usable,seen_exact_id,True,True,True
+tb_0039.jpg,retrospective_test,label:nestle milo|sereal sarapan dengan gandum utuh|cokelat dan malt,MD_272835002100566,NESTLE MILO,Sereal Sarapan dengan Gandum Utuh,Cokelat dan Malt,MD 272835002100566,side,usable,seen_exact_id,True,False,True
+tb_0040.jpg,development,label:|gpu liniment oil|,QD_132611981E,,GPU LINIMENT OIL,,QD132611981E,side,usable,seen_exact_id,True,False,True
+tb_0041.jpg,development,label:oreo|biskuit sandwich cokelat dengan krim|vanila double stuf,MD_242839003900650,Oreo,Biskuit Sandwich Cokelat dengan Krim,Vanila (Double Stuf),MD 242839003900650,back,usable,seen_exact_id,True,False,True
+tb_0042.jpg,development,label:cussons baby|powder soft smooth|,NA_18250400253,CUSSONS BABY,Powder Soft & Smooth,,NA18250400253,back,usable,seen_exact_id,True,True,True
+tb_0043.jpg,development,label:golda|minuman kopi susu|,MD_268810008062,Golda,Minuman Kopi Susu,,MD 268810008062,front,usable,unseen_exact_sku,False,False,False
+tb_0044.jpg,retrospective_test,label:pop mie|mi instan cup ramyeon goreng|ayam pedas ala korea,MD_240935005500027,POP MIE,Mi Instan Cup Ramyeon Goreng,Ayam Pedas Ala Korea,MD 240935005500027,back,usable,seen_exact_id,True,False,True
+tb_0045.jpg,development,label:counterpain|counterpain|,QD_111709511,Counterpain,COUNTERPAIN,,QD111709511,side,usable,seen_exact_id,True,True,True
+tb_0046.jpg,retrospective_test,label:tolak angin flu|tolak angin flu|,TR_032622221,Tolak Angin Flu,TOLAK ANGIN FLU,,TR032622221,side,unidentifiable,seen_exact_id,True,True,True
+tb_0047.jpg,retrospective_test,label:wonhae|minuman sari buah lemon dan persik|,MD_242882005100505,Wonhae,Minuman Sari Buah Lemon dan Persik,,MD 242882005100505,front,usable,unseen_exact_sku,False,False,False
+tb_0048.jpg,development,image:tb 0048 jpg,,,,,,side,unidentifiable,unseen_exact_sku,False,False,False
+tb_0049.jpg,development,label:mamasuka|rumput laut kering panggang|telur asin,MD_272827016500004,Mamasuka,Rumput Laut Kering Panggang,Telur Asin,MD 272827016500004,back,usable,seen_exact_id,True,False,True
+tb_0050.jpg,development,label:indomilk|susu|madu lemak penuh,MD_250911003500327,INDOMILK,Susu,Madu Lemak Penuh,MD 250911003500327,mixed,usable,seen_exact_id,True,False,True
+tb_0051.jpg,development,label:salonpas cream|salonpas cream|,QL_041700341,Salonpas Cream,SALONPAS CREAM,,QL041700341,side,usable,seen_exact_id,True,True,True
+tb_0052.jpg,development,label:heavenly blush|minuman yogurt|stroberi,MD_242811002100016,Heavenly Blush,Minuman Yogurt,Stroberi,MD 242811002100016,top,usable,seen_exact_id,True,False,True
+tb_0053.jpg,development,label:|laserin|,TR_192636251,,LASERIN,,POM TR192636251,side,usable,unseen_exact_sku,False,False,False
+tb_0054.jpg,development,label:ellips|vitamin hair mist fresh smooth|,NA_18250602583,ELLIPS,Vitamin Hair Mist Fresh & Smooth,,NA18250602583,front,usable,unseen_exact_sku,False,False,False
+tb_0055.jpg,retrospective_test,label:qtela|keripik singkong|balado,MD_241188000200421,QTELA,Keripik Singkong,Balado,MD 241188000200421,partial,usable,seen_exact_id,True,False,True
+tb_0056.jpg,development,label:deorex|drymax gentle clinical antiperspirant|,NA_18250901323,DEOREX,Drymax Gentle Clinical Antiperspirant,,NA18250901323,side,usable,unseen_exact_sku,False,False,False
+tb_0057.jpg,development,label:tropicana slim|minuman serbuk|manis classic sweet,MD_167010098026,Tropicana Slim,Minuman Serbuk,Manis (Classic Sweet),MD 167010098026,back,usable,unseen_exact_sku,False,False,False
+tb_0058.jpg,development,label:tropicana slim|minuman serbuk|manis classic sweet,MD_167010098026,Tropicana Slim,Minuman Serbuk,Manis (Classic Sweet),MD 167010098026,front,usable,unseen_exact_sku,False,False,False
+tb_0059.jpg,development,label:forvita|margarin|,MD_222819001400021,FORVITA,Margarin,,MD 222819001400021,back,usable,seen_exact_id,True,True,True
+tb_0060.jpg,development,label:pringles|makanan ringan kentang|bistik asap panggang smokey grilled steak,ML_240988003400246,PRINGLES,Makanan Ringan Kentang,Bistik Asap Panggang (Smokey Grilled Steak),ML 240988003400246,back,usable,seen_exact_id,True,False,True
+tb_0061.jpg,development,image:tb 0061 jpg,,,,,,partial,unidentifiable,unseen_exact_sku,False,False,False
+tb_0062.jpg,retrospective_test,image:tb 0062 jpg,,,,,,top,unidentifiable,unseen_exact_sku,False,False,False
+tb_0063.jpg,retrospective_test,image:tb 0063 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0064.jpg,development,label:freshcare strong|freshcare strong|,QD_212633761,Freshcare Strong,FRESHCARE STRONG,,QD212633761,front,usable,seen_exact_id,True,True,True
+tb_0065.jpg,retrospective_test,label:la fonte|makaroni dengan saus bolognese|,MD_070935010000207,LA FONTE,MAKARONI DENGAN SAUS BOLOGNESE,,MD 070935010000207,front,usable,seen_exact_id,True,True,True
+tb_0066.jpg,development,label:kusuka|keripik ubi|barbeque barbeque sweet potato chips,MD_242888008400173,KUSUKA,Keripik Ubi,Barbeque (Barbeque Sweet Potato Chips),MD 242888008400173,back,usable,seen_exact_id,True,False,True
+tb_0067.jpg,development,label:oatside|bar serealia oat selai kacang|,MD_242835001700263,Oatside,Bar Serealia Oat Selai Kacang,,MD 242835001700263,back,usable,seen_exact_id,True,True,True
+tb_0068.jpg,development,label:good day mocafrio|minuman serbuk kopi moka|,MD_267013011005,GOOD DAY MOCAFRIO,Minuman Serbuk Kopi Moka,,MD 267013011005,front,usable,seen_exact_id,True,True,True
+tb_0069.jpg,development,label:cimory|minuman yogurt|leci,MD_222811002900710,Cimory,Minuman Yogurt,Leci,MD 222811002900710,front,usable,seen_exact_id,True,False,True
+tb_0070.jpg,development,label:wardah|lightening day cream advanced niacinamide|,,WARDAH,Lightening Day Cream Advanced Niacinamide,,NA18200101729,bottom,usable,seen_exact_id,True,True,True
+tb_0071.jpg,retrospective_test,label:sariwangi sarimurni|teh hitam celup|,MD_867910293024,SARIWANGI SARIMURNI,Teh Hitam Celup,,MD 867910293024,side,usable,unseen_exact_sku,False,False,False
+tb_0072.jpg,development,label:richeese siip|makanan ringan ekstrudat|keju,MD_273728062173,RICHEESE SIIP,Makanan Ringan Ekstrudat,Keju,MD 273728062173,back,usable,unseen_exact_sku,False,False,False
+tb_0073.jpg,development,label:greenfields|minuman yogurt|bluberi,MD_201113051621,Greenfields,Minuman Yogurt,Bluberi,MD 201113051621,front,usable,seen_exact_id,True,False,True
+tb_0074.jpg,development,label:freshcare strong|freshcare strong|,QD_212633761,Freshcare Strong,FRESHCARE STRONG,,QD212633761,top,usable,seen_exact_id,True,True,True
+tb_0075.jpg,development,label:|obh combi batuk berdahak|jahe,DBL_0804130437A1,,OBH COMBI BATUK BERDAHAK,JAHE,DBL0804130437A1,side,usable,unseen_exact_sku,False,False,False
+tb_0076.jpg,development,label:indomaret|kunyit bubuk|,PD_180107011331223,INDOMARET,Kunyit Bubuk,,PD 180107011331223,side,usable,unseen_exact_sku,False,False,False
+tb_0077.jpg,retrospective_test,image:tb 0077 jpg,,,,,,top,unidentifiable,unseen_exact_sku,False,False,False
+tb_0078.jpg,development,label:buavita|minuman sari buah campuran leci apel dan pir lychee|,MD_242882006400298,BUAVITA,"Minuman Sari Buah Campuran Leci, Apel dan Pir (LYCHEE)",,MD 242882006400298,front,usable,unseen_exact_sku,False,False,False
+tb_0079.jpg,development,label:ichitan|minuman teh hijau susu ala thailand|,MD_223782001500052,Ichitan,Minuman Teh Hijau Susu Ala Thailand,,MD 223782001500052,back,usable,seen_exact_id,True,True,True
+tb_0080.jpg,development,label:la fancy|merica putih bubuk white pepper ground|,MD_023771014000261,La Fancy,Merica Putih Bubuk / White Pepper (Ground),,MD 023771014000261,back,usable,unseen_exact_sku,False,False,False
+tb_0081.jpg,development,label:viva|air mawar|,NA_18121202046,VIVA,Air Mawar,,NA18121202046,back,usable,unseen_exact_sku,False,False,False
+tb_0082.jpg,development,label:imboost|bone effervescent|,SD_225002821,IMBOOST,Bone Effervescent,,SD225002821,back,usable,unseen_exact_sku,False,False,False
+tb_0083.jpg,development,label:shinzu i|skin lightening soap|matsu with sakura extract,NA_18130500040,SHINZU'I,Skin Lightening Soap,Matsu With Sakura Extract,NA18130500040,side,usable,unseen_exact_sku,False,False,False
+tb_0084.jpg,development,image:tb 0084 jpg,,,,,,top,unidentifiable,unseen_exact_sku,False,False,False
+tb_0085.jpg,development,label:fs|gula kristal putih|,MD_120967000400311,FS,Gula Kristal Putih,,MD 120967000400311,front,usable,seen_exact_id,True,True,True
+tb_0086.jpg,development,label:del monte|minuman|red velvet dengan popping boba,MD_252882005000812,Del Monte,Minuman,Red Velvet dengan Popping Boba,MD 252882005000812,mixed,usable,seen_exact_id,True,False,True
+tb_0087.jpg,retrospective_test,label:slai o lai|biskuit sandwich|susu dan selai rasa nanas,MD_243139001000348,SLAI O LAI,Biskuit Sandwich,Susu dan Selai Rasa Nanas,MD 243139001000348,back,good,unseen_exact_sku,False,False,False
+tb_0088.jpg,development,label:kara|krim kelapa santan siap pakai lemak nabati 24|,MD_240427000400048,KARA,Krim Kelapa Santan Siap Pakai Lemak Nabati +/-24%,,MD 240427000400048,front,usable,seen_exact_id,True,True,True
+tb_0089.jpg,retrospective_test,label:sipla|air minum dalam kemasan|air mineral,MD_122182000100066,SIPLA,Air Minum Dalam Kemasan,Air Mineral,MD 122182000100066,top,usable,unseen_exact_sku,False,False,False
+tb_0090.jpg,retrospective_test,label:buavita|minuman sari buah campuran leci apel dan pir|leci,MD_242882006400298,BUAVITA,"Minuman Sari Buah Campuran Leci, Apel dan Pir",Leci,MD 242882006400298,side,usable,unseen_exact_sku,False,False,False
+tb_0091.jpg,development,label:kinder bueno|wafer lapis cokelat isi krim susu dan kacang hazel|,ML_236109001730,Kinder Bueno,Wafer Lapis Cokelat Isi Krim Susu dan Kacang Hazel,,ML 236109001730,front,usable,unseen_exact_sku,False,False,False
+tb_0092.jpg,development,label:dettol|antibakteri wet wipes 2in1 skin surface|original,PKL_20503220010,Dettol,Antibakteri Wet Wipes 2in1 Skin & Surface,Original,PKL 20503220010,front,usable,unseen_exact_sku,False,False,False
+tb_0093.jpg,development,label:indomilk|susu uht|vanila busan vanilla flavor,MD_243711008900356,INDOMILK,Susu UHT,Vanila (Busan Vanilla Flavor),MD 243711008900356,top,usable,seen_exact_id,True,False,True
+tb_0094.jpg,development,label:frestea|minuman teh hijau|madu dengan mint,MD_222882000600395,FRESTEA,Minuman Teh Hijau,Madu dengan Mint,MD 222882000600395,front,usable,seen_exact_id,True,False,True
+tb_0095.jpg,retrospective_test,label:himalaya salt|mint candy|lemon flavour,ML_224409311016,HIMALAYA SALT,Mint Candy,Lemon Flavour,ML 224409311016,front,usable,unseen_exact_sku,False,False,False
+tb_0096.jpg,development,label:soffell|lotion anti nyamuk|diethyltoluamide 13,PKD_30702900117,Soffell,Lotion Anti Nyamuk,Diethyltoluamide 13%,PKD 30702900117,back,usable,unseen_exact_sku,False,False,False
+tb_0097.jpg,retrospective_test,label:nestle bear brand|susu lemak penuh plain cair susu steril|,MD_253711008900051,NESTLE BEAR BRAND,Susu Lemak Penuh Plain Cair (Susu Steril),,MD 253711008900051,back,usable,seen_exact_id,True,True,True
+tb_0098.jpg,development,label:hansaplast|koyo hangat|,QL_071800021,Hansaplast,Koyo Hangat,,QL071800021,back,usable,seen_exact_id,True,False,True
+tb_0099.jpg,retrospective_test,image:tb 0099 jpg,,,,,,back,unidentifiable,unseen_exact_sku,False,False,False
+tb_0100.jpg,development,label:scarlett|aqua reset barrier gel moisturizer|glow bright,NA18241901946,SCARLETT,Aqua Reset & Barrier Gel Moisturizer,Glow Bright,NA18241901946,top,usable,seen_exact_id,True,False,True
+tb_0101.jpg,development,image:tb 0101 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0102.jpg,retrospective_test,label:beng beng maxx|wafer dengan sereal bersalut cokelat|,MD_236131022071,BENG-BENG MAXX,Wafer Dengan Sereal Bersalut Cokelat,,MD 236131022071,back,usable,seen_exact_id,True,True,True
+tb_0103.jpg,development,image:tb 0103 jpg,,,,,,back,unidentifiable,unseen_exact_sku,False,False,False
+tb_0104.jpg,retrospective_test,label:tropicana slim|pemanis rendah kalori|classic,MD_852210157026,Tropicana Slim,Pemanis Rendah Kalori,Classic,MD 852210157026,front,usable,unseen_exact_sku,False,False,False
+tb_0105.jpg,development,label:counterpain|counterpain|,QD_111709511,Counterpain,COUNTERPAIN,,QD111709511,top,usable,seen_exact_id,True,True,True
+tb_0106.jpg,retrospective_test,label:cool vita|healthy skin collagen vitamin c|,SI_225071321,COOL-VITA,Healthy Skin Collagen + Vitamin C,,SI225071321,back,usable,unseen_exact_sku,False,False,False
+tb_0107.jpg,development,label:ultrajaya|sari asem asli|,MD_466610010129,Ultrajaya,Sari Asem Asli,,MD 466610010129,back,usable,unseen_exact_sku,False,False,False
+tb_0108.jpg,development,label:frisian flag|keju cheddar blok|,MD_270911002600190,Frisian Flag,Keju Cheddar Blok,,MD 270911002600190,side,usable,unseen_exact_sku,False,False,False
+tb_0109.jpg,retrospective_test,label:lays stax|makanan ringan kentang|original,ML_020988009100159,Lays STAX,Makanan Ringan Kentang,Original,ML 020988009100159,mixed,usable,seen_exact_id,True,False,True
+tb_0110.jpg,development,label:neo rheumacyl|extra hot cream|,QD161714911,Neo Rheumacyl,Extra Hot Cream,,QD161714911,side,usable,unseen_exact_sku,False,False,False
+tb_0111.jpg,development,label:cheetos|puff|keju,,Cheetos,Puff,Keju,,front,usable,unseen_exact_sku,False,False,False
+tb_0112.jpg,development,label:ovaltine|crunchy cream|,ML_123909168639,Ovaltine,Crunchy Cream,,ML 123909168639,back,usable,unseen_exact_sku,False,False,False
+tb_0113.jpg,retrospective_test,label:indomilk|minuman susu steril|rasa stroberi,MD_200809030116,Indomilk,Minuman Susu Steril,Rasa Stroberi,MD 200809030116,back,usable,seen_exact_id,True,False,True
+tb_0114.jpg,development,label:good day|minuman serbuk kopi krimer|rasa cappuccino cappuccino,MD_243782023900236,GOOD DAY,Minuman Serbuk Kopi Krimer,Rasa Cappuccino; Cappuccino,MD 243782023900236,side,usable,seen_exact_id,True,False,True
+tb_0115.jpg,retrospective_test,label:nestle goodnes|susu cair|kurma,MD253711000100051,Nestle GOODNES,Susu Cair,Kurma,MD 253711000100051,front,usable,unseen_exact_sku,False,False,False
+tb_0116.jpg,retrospective_test,label:vicks|sirup obat batuk|44,,VICKS,Sirup Obat Batuk,44,,side,usable,unseen_exact_sku,False,False,False
+tb_0117.jpg,development,label:sido muncul|tolak angin flu|,TR032622221,Sido Muncul,Tolak Angin Flu,,TR032622221,front,usable,seen_exact_id,True,False,True
+tb_0118.jpg,development,label:garuda|makanan ringan jagung|sea salt,MD_241188002700138,Garuda,Makanan Ringan Jagung,Sea Salt,MD 241188002700138,back,usable,seen_exact_id,True,False,True
+tb_0119.jpg,development,label:|norit cartiv|,TR263010951,,NORIT CARTIV,,TR263010951,bottom,usable,seen_exact_id,True,False,True
+tb_0120.jpg,retrospective_test,label:pantene|miracles biotin strength supplement conditioner|,NA18251003388,PANTENE,Miracles Biotin Strength Supplement Conditioner,,NA18251003388,back,usable,seen_exact_id,True,True,True
+tb_0121.jpg,development,label:2tang|teh celup|vanilla,,2Tang,Teh Celup,Vanilla,,side,usable,unseen_exact_sku,False,False,False
+tb_0122.jpg,development,label:pantene|miracles collagen repair supplement conditioner|,NA18251003387,PANTENE,Miracles Collagen Repair Supplement Conditioner,,NA18251003387,front,usable,seen_exact_id,True,True,True
+tb_0123.jpg,development,label:cap lang|minyak telon lang plus|,TR132670861,Cap Lang,Minyak Telon Lang Plus,,TR132670861,front,usable,unseen_exact_sku,False,False,False
+tb_0124.jpg,retrospective_test,label:antis|hand sanitizer|,,Antis,Hand Sanitizer,,,back,usable,unseen_exact_sku,False,False,False
+tb_0125.jpg,development,label:proris|kaplet|,DTL9621619109A1,Proris,Kaplet,,DTL9621619109A1,front,usable,unseen_exact_sku,False,False,False
+tb_0126.jpg,development,label:psm|gula kristal|premium,,PSM,Gula Kristal,Premium,MD 120867000200055,front,usable,unseen_exact_sku,False,False,False
+tb_0127.jpg,development,label:mister potato|makanan ringan simulasi kentang|rasa rendang wagyu rendang,MD_243188000100147,MISTER POTATO,Makanan Ringan Simulasi Kentang,Rasa Rendang Wagyu; Rendang,MD 243188000100147,front,usable,seen_exact_id,True,False,True
+tb_0128.jpg,development,label:imboost|bone effervescent|,SD_225002821,IMBOOST,Bone Effervescent,,SD225002821,front,usable,unseen_exact_sku,False,False,False
+tb_0129.jpg,development,label:pantene|pro vitamin conditioner perawatan rambut rontok|,NA18231000672,PANTENE,Pro-Vitamin Conditioner Perawatan Rambut Rontok,,NA18231000672,front,usable,seen_exact_id,True,False,True
+tb_0130.jpg,retrospective_test,label:counterpain|analgesic cream|,QD111709511,Counterpain,Analgesic Cream,,QD111709511,front,usable,seen_exact_id,True,False,True
+tb_0131.jpg,development,label:maestro|blue cheese|rasa keju,,Maestro,Blue Cheese,Rasa Keju,MD 256228834901,front,usable,unseen_exact_sku,False,False,False
+tb_0132.jpg,development,label:indofood racik|bumbu instan|rawon,MD_242871015400321,Indofood Racik,Bumbu Instan,Rawon,MD 242871015400321,front,usable,seen_exact_id,True,False,True
+tb_0133.jpg,retrospective_test,label:cool vita|healthy skin collagen vitamin c|,SI_225071321,COOL-VITA,Healthy Skin Collagen + Vitamin C,,SI225071321,back,usable,unseen_exact_sku,False,False,False
+tb_0134.jpg,development,label:makarizo|hair serum|royal jelly,,MAKARIZO,Hair Serum,royal jelly,,front,usable,unseen_exact_sku,False,False,False
+tb_0135.jpg,development,label:olay|total effects 7 in one bb cream|,,Olay,Total Effects 7 in One BB Cream,,,side,usable,unseen_exact_sku,False,False,False
+tb_0136.jpg,retrospective_test,label:la fonte|spaghetti dengan saus|rasa ayam,MD_070935002100207,LA FONTE,SPAGHETTI DENGAN SAUS,Rasa Ayam,MD 070935002100207,front,usable,seen_exact_id,True,False,True
+tb_0137.jpg,development,label:blue band|cake and cookie|,MD_210728041397,Blue Band,Cake and Cookie,,MD 210728041397,front,usable,unseen_exact_sku,False,False,False
+tb_0138.jpg,development,label:dettol|antiseptic wet wipes|,,Dettol,Antiseptic Wet Wipes,,,partial,usable,unseen_exact_sku,False,False,False
+tb_0139.jpg,development,label:cap lang|minyak telon lang plus|,TR132670861,Cap Lang,Minyak Telon Lang Plus,,TR132670861,back,usable,unseen_exact_sku,False,False,False
+tb_0140.jpg,retrospective_test,label:fortune|minyak goreng|,MD_208113067048,Fortune,Minyak Goreng,,MD 208113067048,partial,usable,unseen_exact_sku,False,False,False
+tb_0141.jpg,development,label:nuvo family|sabun|,,Nuvo Family,Sabun,,,side,usable,unseen_exact_sku,False,False,False
+tb_0142.jpg,retrospective_test,label:sasha|professional hair bleaching|,NKIT230002579,SASHA,Professional Hair Bleaching,,NKIT230002579,side,usable,unseen_exact_sku,False,False,False
+tb_0143.jpg,development,label:|roasted chickpeas|jagung bakar,,,Roasted Chickpeas,Jagung Bakar,,back,usable,unseen_exact_sku,False,False,False
+tb_0144.jpg,development,label:hit|non stop refill|fresh,PKD_30701210295,HIT,Non Stop Refill,Fresh,PKD 30701210295,bottom,usable,unseen_exact_sku,False,False,False
+tb_0145.jpg,development,label:del monte|pandan latte chewy boba|,,Del Monte,Pandan Latte Chewy Boba,,,back,usable,unseen_exact_sku,False,False,False
+tb_0146.jpg,development,label:pantene|miracles collagen repair supplement conditioner|,NA18251003387,PANTENE,Miracles Collagen Repair Supplement Conditioner,,NA18251003387,back,usable,seen_exact_id,True,True,True
+tb_0147.jpg,development,label:ladang lima|blackmond cookies|,MD_236237003944,Ladang Lima,Blackmond Cookies,,MD 236237003944,front,usable,seen_exact_id,True,False,True
+tb_0148.jpg,development,label:pop mie|mi instan|tori miso,MD_331509405002,Pop Mie,Mi Instan,Tori Miso,MD 331509405002,top,usable,seen_exact_id,True,False,True
+tb_0149.jpg,retrospective_test,label:cool vita|healthy skin collagen vitamin c|,SI_225071321,COOL-VITA,Healthy Skin Collagen + Vitamin C,,SI225071321,side,usable,unseen_exact_sku,False,False,False
+tb_0150.jpg,development,label:herocyn|medicated skin powder|,QD151213441,Herocyn,Medicated Skin Powder,,QD151213441,back,usable,unseen_exact_sku,False,False,False
+tb_0151.jpg,development,label:casablanca|body mist|aqua,NA18140601877,Casablanca,Body Mist,Aqua,NA18140601877,front,usable,seen_exact_id,True,False,True
+tb_0152.jpg,development,label:indomaret|mi goreng|pedas,MD_242835000300349,INDOMARET,Mi Goreng,Pedas,MD 242835000300349,top,usable,seen_exact_id,True,False,True
+tb_0153.jpg,development,label:teh botol sosro|teh melati|less sugar,,Teh Botol Sosro,Teh Melati,Less Sugar,,side,usable,unseen_exact_sku,False,False,False
+tb_0154.jpg,retrospective_test,label:nuvo|sabun batang|merah,,Nuvo,Sabun Batang,Merah,,side,usable,unseen_exact_sku,False,False,False
+tb_0155.jpg,development,label:curcuma plus|support appetite|,SD041618351,Curcuma Plus,Support Appetite,,SD041618351,side,usable,unseen_exact_sku,False,False,False
+tb_0156.jpg,development,label:abc|kecap manis pedas|pedas,MD_222871007500373,ABC,Kecap Manis Pedas,Pedas,MD 222871007500373,back,usable,seen_exact_id,True,True,True
+tb_0157.jpg,development,label:oatside|minuman oat|barista blend,MD_466628070223,OATSIDE,Minuman Oat,Barista Blend,MD 466628070223,side,usable,seen_exact_id,True,False,True
+tb_0158.jpg,development,label:amh|minuman serbuk jahe merah|,MD_242882001600765,AMH,Minuman Serbuk Jahe Merah,,MD 242882001600765,side,usable,seen_exact_id,True,True,True
+tb_0159.jpg,development,label:chitato lite|keripik kentang|saus krim bawang,MD_243188003000300,Chitato Lite,Keripik Kentang,Saus Krim Bawang,MD 243188003000300,front,usable,seen_exact_id,True,False,True
+tb_0160.jpg,development,label:roma sari|biskuit gandum sandwich dengan telur susu dan krim|cokelat,MD_243139003100213,ROMA SARI,"Biskuit Gandum Sandwich dengan Telur, Susu dan Krim",Cokelat,MD 243139003100213,front,usable,seen_exact_id,True,False,True
+tb_0161.jpg,development,label:roma sari gandum|biskuit sandwich|susu dan cokelat,MD_243139003100213,Roma Sari Gandum,Biskuit Sandwich,Susu dan Cokelat,MD 243139003100213,back,usable,seen_exact_id,True,False,True
+tb_0162.jpg,development,label:unibis|mega ring|coklat,MD_240239001600127,Unibis,Mega Ring,Coklat,MD 240239001600127,side,usable,seen_exact_id,True,False,True
+tb_0163.jpg,development,label:abc|minuman sari buah jambu|,MD_46628339010,ABC,Minuman Sari Buah Jambu,,MD 46628339010,front,usable,unseen_exact_sku,False,False,False
+tb_0164.jpg,development,label:buavita|minuman sari buah|orange,,Buavita,Minuman Sari Buah,Orange,,side,usable,unseen_exact_sku,False,False,False
+tb_0165.jpg,development,label:kobe boncabe|sambal tabur|rasa bawang goreng level,MD_256331063021,KOBE BonCabe,Sambal Tabur,Rasa Bawang Goreng Level,MD 256331063021,back,usable,seen_exact_id,True,False,True
+tb_0166.jpg,retrospective_test,label:la fonte|spaghetti dengan saus|rasa ayam,MD_070935002100207,LA FONTE,SPAGHETTI DENGAN SAUS,Rasa Ayam,MD 070935002100207,back,usable,seen_exact_id,True,False,True
+tb_0167.jpg,development,label:roma|sandwichi|chocolate,,Roma,Sandwichi,Chocolate,,side,usable,unseen_exact_sku,False,False,False
+tb_0168.jpg,retrospective_test,label:indomie|mi goreng|rasa rendang,MD_242835014600044,Indomie,Mi Goreng,Rasa Rendang,MD 242835014600044,back,usable,seen_exact_id,True,False,True
+tb_0169.jpg,development,label:greenfields|yogurt drink|stroberi,MD_243711007900020,Greenfields,Yogurt Drink,Stroberi,MD 243711007900020,back,usable,seen_exact_id,True,False,True
+tb_0170.jpg,development,label:vicks|formula 44|,DTL0304518837A1,Vicks,Formula 44,,DTL0304518837A1,top,usable,seen_exact_id,True,False,True
+tb_0171.jpg,development,label:pop mie|mi instan|korean ramen fiery chikin,MD_240935005500027,Pop Mie,Mi Instan,Korean Ramen Fiery Chikin,MD 240935005500027,back,usable,seen_exact_id,True,False,True
+tb_0172.jpg,retrospective_test,label:emeron lovely naturals|hand body lotion|deep caring hijau,,Emeron Lovely Naturals,Hand & Body Lotion,Deep Caring Hijau,,front,usable,unseen_exact_sku,False,False,False
+tb_0173.jpg,retrospective_test,label:aku|saus sambal|spicy hot sauce,,Aku,Saus Sambal,Spicy Hot Sauce,,mixed,usable,unseen_exact_sku,False,False,False
+tb_0174.jpg,development,label:nivea|hijab soft deodorant roll on|bright fresh,NA18210900252,NIVEA,Hijab Soft Deodorant Roll On,Bright & Fresh,NA18210900252,back,usable,seen_exact_id,True,False,True
+tb_0175.jpg,development,label:hydro coco|minuman air kelapa|,MD_242882034000015,Hydro Coco,Minuman Air Kelapa,,MD 242882034000015,bottom,usable,seen_exact_id,True,True,True
+tb_0176.jpg,development,label:makarizo|hair body fragrance|morning dew,NA18220601105,Makarizo,Hair & Body Fragrance,Morning Dew,NA18220601105,front,usable,unseen_exact_sku,False,False,False
+tb_0177.jpg,development,label:hydro coco|minuman air kelapa|,MD_242882034000015,Hydro Coco,Minuman Air Kelapa,,MD 242882034000015,back,usable,seen_exact_id,True,True,True
+tb_0178.jpg,development,label:diabetamil|sweetener|,MD_852210161026,Diabetamil,Sweetener,,MD 852210161026,side,usable,unseen_exact_sku,False,False,False
+tb_0179.jpg,development,label:oatside|cereal bar|kacang,,Oatside,Cereal Bar,Kacang,,front,usable,unseen_exact_sku,False,False,False
+tb_0180.jpg,retrospective_test,label:cap gajah|aceton|,NA18181500675,Cap Gajah,Aceton,,NA18181500675,back,usable,seen_exact_id,True,True,True
+tb_0181.jpg,development,label:hansaplast koyo panas|hansaplast koyo panas|10 lembar,QL071800031,Hansaplast Koyo Panas,HANSAPLAST KOYO PANAS,10 Lembar,QL071800031,front,usable,seen_exact_id,True,False,True
+tb_0182.jpg,development,label:bamboe|bumbu nasi goreng|,,Bamboe,Bumbu Nasi Goreng,,,front,usable,unseen_exact_sku,False,False,False
+tb_0183.jpg,development,label:dapurasa|bumbu nasi goreng|cabe merah,MD_255611817011,Dapurasa,Bumbu Nasi Goreng,Cabe Merah,MD 255611817011,back,usable,unseen_exact_sku,False,False,False
+tb_0184.jpg,retrospective_test,label:gpu|cream|,QD142712731E,GPU,Cream,,QD142712731E,side,usable,seen_exact_id,True,False,True
+tb_0185.jpg,development,label:pop mie|mi instan|korean ramen fiery chikin,MD_240935005500027,Pop Mie,Mi Instan,Korean Ramen Fiery Chikin,MD 240935005500027,mixed,usable,seen_exact_id,True,False,True
+tb_0186.jpg,development,label:oatside|minuman oat|barista blend,MD_466628070223,OATSIDE,Minuman Oat,Barista Blend,MD 466628070223,bottom,usable,seen_exact_id,True,False,True
+tb_0187.jpg,development,label:del monte|pandan latte chewy boba|,,Del Monte,Pandan Latte Chewy Boba,,,front,usable,unseen_exact_sku,False,False,False
+tb_0188.jpg,retrospective_test,label:sunsilk|soft shampoo|smooth,NA18231000363,SUNSILK,Soft & Shampoo,Smooth,NA18231000363,front,usable,seen_exact_id,True,False,True
+tb_0189.jpg,development,label:meg|meg cheese|serbaguna,,MEG,MEG Cheese,Serbaguna,,back,usable,unseen_exact_sku,False,False,False
+tb_0190.jpg,development,label:del monte|boba drink|coffee caramel cheese,MD_252882001500812,Del Monte,Boba Drink,Coffee Caramel Cheese,MD 252882001500812,mixed,usable,seen_exact_id,True,False,True
+tb_0191.jpg,development,label:abc|minuman sari buah jambu|,MD_242882008500373,ABC,Minuman Sari Buah Jambu,,MD 242882008500373,top,usable,unseen_exact_sku,False,False,False
+tb_0192.jpg,development,image:tb 0192 jpg,,,,,,top,unidentifiable,unseen_exact_sku,False,False,False
+tb_0193.jpg,development,label:indomaret|gula halus|smooth,MD_020967000700139,INDOMARET,GULA HALUS,Smooth,MD 020967000700139,front,usable,seen_exact_id,True,False,True
+tb_0194.jpg,development,label:cap gajah|minyak sereh|,TR162692061,Cap Gajah,Minyak Sereh,,TR162692061,mixed,usable,unseen_exact_sku,False,False,False
+tb_0195.jpg,development,label:brio|go potato|,MD_235613160024,Brio,Go! Potato,,MD 235613160024,side,usable,unseen_exact_sku,False,False,False
+tb_0196.jpg,retrospective_test,label:prochiz gold|keju cheddar olahan|slice,MD_204010026080,Prochiz Gold,Keju Cheddar Olahan,Slice,MD 204010026080,back,usable,seen_exact_id,True,False,True
+tb_0197.jpg,development,label:cussons baby|powder soft smooth|,NA_18250400253,CUSSONS BABY,Powder Soft & Smooth,,NA18250400253,front,usable,seen_exact_id,True,True,True
+tb_0198.jpg,development,label:kewpie|salad dressing|thousand island,MD_222871003100947,Kewpie,Salad Dressing,Thousand Island,MD 222871003100947,mixed,usable,seen_exact_id,True,False,True
+tb_0199.jpg,development,label:curcuma plus|support appetite|,SD041618351,Curcuma Plus,Support Appetite,,SD041618351,top,usable,unseen_exact_sku,False,False,False
+tb_0200.jpg,development,label:|proceles|,,,Proceles,,,front,usable,unseen_exact_sku,False,False,False
+tb_0201.jpg,development,label:tolak angin|obat herbal terstandar|,TR032622221,Tolak Angin,Obat Herbal Terstandar,,TR032622221,side,usable,seen_exact_id,True,False,True
+tb_0202.jpg,retrospective_test,label:ultra milk|susu uht|coklat,MD_400810069129,Ultra Milk,Susu UHT,Coklat,MD 400810069129,top,usable,seen_exact_id,True,False,True
+tb_0203.jpg,development,label:unibis|mega ring|coklat,MD_240239001600127,Unibis,Mega Ring,Coklat,MD 240239001600127,back,usable,seen_exact_id,True,False,True
+tb_0204.jpg,retrospective_test,label:monde|egg rolls|original,MD_536209085010,Monde,Egg Rolls,Original,MD 536209085010,back,usable,unseen_exact_sku,False,False,False
+tb_0205.jpg,retrospective_test,label:heavenly blush|yoguruto|stroberi,MD_401110082269,Heavenly Blush,Yoguruto,Stroberi,MD 401110082269,side,usable,unseen_exact_sku,False,False,False
+tb_0206.jpg,development,label:la fonte|macaroni|saus bolognese,MD_831109244006,La Fonte,Macaroni,Saus Bolognese,MD 831109244006,front,usable,seen_exact_id,True,False,True
+tb_0207.jpg,development,label:royale|detergent|spring blossom,,Royale,Detergent,Spring Blossom,,back,usable,unseen_exact_sku,False,False,False
+tb_0208.jpg,retrospective_test,label:haan|ice cream|strawberry,,Haan,Ice Cream,Strawberry,,front,usable,unseen_exact_sku,False,False,False
+tb_0209.jpg,development,label:chupa chups|jeli|panda bears,,Chupa Chups,Jeli,Panda Bears,,back,usable,unseen_exact_sku,False,False,False
+tb_0210.jpg,retrospective_test,label:good day|minuman kopi|rasa cappuccino,MD_221182001100112,GOOD DAY,Minuman Kopi,Rasa Cappuccino,MD 221182001100112,back,usable,seen_exact_id,True,False,True
+tb_0211.jpg,retrospective_test,label:bayer|cdr fortos|rasa jeruk mandarin,SD211597151,Bayer,CDR FORTOS,Rasa Jeruk Mandarin,SD211597151,top,usable,seen_exact_id,True,False,True
+tb_0212.jpg,development,label:ellenka|fibercreme|,MD_802313004107,Ellenka,FiberCreme,,MD 802313004107,back,usable,unseen_exact_sku,False,False,False
+tb_0213.jpg,retrospective_test,label:kusuka|keripik singkong|rasa ayam lada hitam,MD_242888015400173,Kusuka,Keripik Singkong,Rasa Ayam Lada Hitam,MD 242888015400173,back,usable,seen_exact_id,True,False,True
+tb_0214.jpg,development,label:sido muncul|tolak angin flu|,TR032622221,Sido Muncul,Tolak Angin Flu,,TR032622221,side,usable,seen_exact_id,True,False,True
+tb_0215.jpg,development,label:shinzu i|skin lightening bar soap|kirei,NA18150500135,Shinzu'i,Skin Lightening Bar Soap,Kirei,NA18150500135,side,usable,unseen_exact_sku,False,False,False
+tb_0216.jpg,development,label:cap panda|cincau cincau selasih|,,Cap Panda,Cincau Cincau Selasih,,,front,usable,unseen_exact_sku,False,False,False
+tb_0217.jpg,retrospective_test,label:stimuno|sirup|original,FF152600631,Stimuno,Sirup,Original,FF152600631,side,usable,unseen_exact_sku,False,False,False
+tb_0218.jpg,retrospective_test,label:sasa|tepung bumbu ala kentucky ayam krispi|,MD_242835003000396,Sasa,Tepung Bumbu Ala Kentucky Ayam Krispi,,MD 242835003000396,back,usable,seen_exact_id,True,True,True
+tb_0219.jpg,development,image:tb 0219 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0220.jpg,development,label:multi sari|madu murni ternakan|madu,MD_023167000100289,MULTI SARI,MADU MURNI TERNAKAN,Madu,MD 023167000100289,back,usable,seen_exact_id,True,True,True
+tb_0221.jpg,development,label:ultrajaya|sari asem asli|,MD_466610010129,Ultrajaya,Sari Asem Asli,,MD 466610010129,back,usable,unseen_exact_sku,False,False,False
+tb_0222.jpg,retrospective_test,label:indomaret|teh apel|,,Indomaret,Teh Apel,,,back,usable,unseen_exact_sku,False,False,False
+tb_0223.jpg,development,label:obh combi|batuk berdahak|jahe,DBL0804130437A1,OBH COMBI,Batuk Berdahak,Jahe,DBL0804130437A1,side,usable,unseen_exact_sku,False,False,False
+tb_0224.jpg,retrospective_test,label:good day|minuman serbuk kopi|freeze mocafrio,MD_267013011005,Good Day,Minuman Serbuk Kopi,Freeze Mocafrio,MD 267013011005,back,usable,seen_exact_id,True,False,True
+tb_0225.jpg,development,label:sido muncul|tolak angin flu|,TR032622221,Sido Muncul,Tolak Angin Flu,,TR032622221,side,usable,seen_exact_id,True,False,True
+tb_0226.jpg,retrospective_test,label:del monte|minuman teh susu rasa taro dengan popping boba|taro,MD_252882001300812,Del Monte,Minuman Teh Susu Rasa Taro dengan Popping Boba,Taro,MD 252882001300812,mixed,usable,seen_exact_id,True,False,True
+tb_0227.jpg,development,label:frestea|minuman teh hijau|madu dengan mint,MD_222882000600395,FRESTEA,Minuman Teh Hijau,Madu dengan Mint,MD 222882000600395,back,usable,seen_exact_id,True,False,True
+tb_0228.jpg,development,label:cap gajah|sirup indra|,QD172615021,Cap Gajah,Sirup Indra,,QD172615021,back,usable,unseen_exact_sku,False,False,False
+tb_0229.jpg,development,label:maya|sarden saus tomat|,MD_543913007464,Maya,Sarden Saus Tomat,,MD 543913007464,mixed,usable,unseen_exact_sku,False,False,False
+tb_0230.jpg,development,image:tb 0230 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0231.jpg,retrospective_test,label:zinc|shampoo|green tea,,Zinc,Shampoo,Green Tea,,front,usable,unseen_exact_sku,False,False,False
+tb_0232.jpg,development,label:nivea|hijab soft deodorant roll on|bright fresh,NA18210900252,NIVEA,Hijab Soft Deodorant Roll On,Bright & Fresh,NA18210900252,front,usable,seen_exact_id,True,False,True
+tb_0233.jpg,development,label:pond s men|ultra bright oil fighter icy foam|,NA18221201551,Pond's Men,Ultra Bright Oil Fighter Icy Foam,,NA18221201551,back,usable,unseen_exact_sku,False,False,False
+tb_0234.jpg,development,label:lotte choco pie|keik isi salut cokelat|cokelat,MD_272839000200635,LOTTE - CHOCO PIE,Keik Isi Salut Cokelat,Cokelat,MD 272839000200635,top,usable,seen_exact_id,True,False,True
+tb_0235.jpg,development,label:pop mie|mi instan|korean ramen fiery chikin,MD_240935005500027,Pop Mie,Mi Instan,Korean Ramen Fiery Chikin,MD 240935005500027,back,usable,seen_exact_id,True,False,True
+tb_0236.jpg,development,label:ovale|2in1 facial lotion|anti acne,NA18151201573,Ovale,2in1 Facial Lotion,Anti Acne,NA18151201573,front,usable,seen_exact_id,True,False,True
+tb_0237.jpg,retrospective_test,label:qtela|keripik singkong|rasa ayam lada hitam rasa ayam,MD_272811043080,QTELA,Keripik singkong,Rasa Ayam Lada Hitam; Rasa Ayam,MD 272811043080,partial,usable,seen_exact_id,True,False,True
+tb_0238.jpg,development,label:prochiz|keju mozarella olahan|cheese,MD_272811002100440,PROCHIZ,Keju Mozarella Olahan,Cheese,MD 272811002100440,side,usable,seen_exact_id,True,False,True
+tb_0239.jpg,retrospective_test,label:sensodyne|deep clean toothpaste|,NA18231400041,SENSODYNE,Deep Clean Toothpaste,,NA18231400041,back,usable,seen_exact_id,True,True,True
+tb_0240.jpg,retrospective_test,label:sedaap|mi instan kuah|rasa kari ayam,MD_240235000800055,Sedaap,Mi Instan Kuah,Rasa Kari Ayam,MD 240235000800055,back,usable,seen_exact_id,True,False,True
+tb_0241.jpg,retrospective_test,label:tong tji|tematic lemongrass tea|tematic,,Tong Tji,Tematic Lemongrass Tea,Tematic,,side,usable,unseen_exact_sku,False,False,False
+tb_0242.jpg,development,label:bpom|merek yang terlihat|,,BPOM,Merek yang terlihat,,,bottom,usable,unseen_exact_sku,False,False,False
+tb_0243.jpg,development,label:pop mie|mi instan cup ramyeon kuah|rasa sup jamur pedas pedas,MD_240935006100027,POP MIE,Mi Instan Cup Ramyeon Kuah,Rasa Sup Jamur Pedas; Pedas,MD 240935006100027,top,usable,seen_exact_id,True,False,True
+tb_0244.jpg,development,label:nu|minuman teh matcha dengan susu|matcha latte,MD_242882004700480,Nu,Minuman Teh Matcha Dengan Susu,Matcha Latte,MD 242882004700480,side,usable,seen_exact_id,True,False,True
+tb_0245.jpg,development,label:freshcare strong|freshcare strong|,QD212633761,Freshcare Strong,FRESHCARE STRONG,,QD212633761,bottom,good,seen_exact_id,True,True,True
+tb_0246.jpg,retrospective_test,label:prochiz gold|keju cheddar olahan|slice,MD_204010026080,Prochiz Gold,Keju Cheddar Olahan,Slice,MD 204010026080,side,usable,seen_exact_id,True,False,True
+tb_0247.jpg,retrospective_test,label:pringles|keripik kentang|original,ML_240988004600246,Pringles,Keripik Kentang,Original,ML 240988004600246,side,good,seen_exact_id,True,False,True
+tb_0248.jpg,development,label:skin aqua|uv whitening milk|,NA18201700547,Skin Aqua,UV Whitening Milk,,NA18201700547,front,usable,unseen_exact_sku,False,False,False
+tb_0249.jpg,development,label:cimory|minuman yogurt|rasa stroberi,MD_272811002100710,Cimory,Minuman Yogurt,Rasa Stroberi,MD 272811002100710,back,good,seen_exact_id,True,False,True
+tb_0250.jpg,development,label:ultrajaya|minuman sari kacang ijo|original,MD_469110002129,Ultrajaya,Minuman Sari Kacang Ijo,Original,MD 469110002129,back,usable,unseen_exact_sku,False,False,False
+tb_0251.jpg,retrospective_test,label:indomilk|minuman susu steril|rasa stroberi,MD_200809030116,Indomilk,Minuman Susu Steril,Rasa Stroberi,MD 200809030116,front,usable,seen_exact_id,True,False,True
+tb_0252.jpg,development,label:prochiz|keju mozarella olahan|cheese,MD_272811002100440,PROCHIZ,Keju Mozarella Olahan,Cheese,MD 272811002100440,side,usable,seen_exact_id,True,False,True
+tb_0253.jpg,development,label:close up|pasta gigi|menthol fresh,NA18231400069,Close Up,Pasta Gigi,Menthol Fresh,NA18231400069,back,usable,seen_exact_id,True,False,True
+tb_0254.jpg,development,label:indomilk|susu uht|rasa dalgona coffee,MD_243711009600356,INDOMILK,Susu UHT,Rasa Dalgona Coffee,MD 243711009600356,front,usable,seen_exact_id,True,False,True
+tb_0255.jpg,retrospective_test,label:qtela|keripik singkong|rasa balado,MD_241188000200421,Qtela,Keripik Singkong,Rasa Balado,MD 241188000200421,back,usable,seen_exact_id,True,False,True
+tb_0256.jpg,development,label:merek yang terlihat|jenis nama produk pisahkan dari merek dan varian|rasa seri varian kosong jika tidak yakin,,merek yang terlihat,"jenis/nama produk, pisahkan dari merek dan varian","rasa/seri/varian, kosong jika tidak yakin",,partial,good,unseen_exact_sku,False,False,False
+tb_0257.jpg,retrospective_test,label:indomie|mi goreng|rasa rendang,MD_240935005200027,Indomie,Mi Goreng,Rasa Rendang,MD 240935005200027,back,usable,seen_exact_id,True,False,True
+tb_0258.jpg,retrospective_test,label:posh|fascinate fine fragrance spray|fresh pear raspberry,,Posh,Fascinate Fine Fragrance Spray,Fresh Pear & Raspberry,,back,usable,unseen_exact_sku,False,False,False
+tb_0259.jpg,development,label:fortune|minyak goreng sawit|,MD208113067048,Fortune,Minyak Goreng Sawit,,MD 208113067048,back,usable,unseen_exact_sku,False,False,False
+tb_0260.jpg,development,label:vaseline|healthy bright spf 24|sun pollution protection,NA18220100508,Vaseline,Healthy Bright SPF 24,Sun + Pollution Protection,NA18220100508,back,usable,seen_exact_id,True,False,True
+tb_0261.jpg,development,label:wow|spagheti|meaty bolognese,,WOW,Spagheti,Meaty Bolognese,,back,usable,unseen_exact_sku,False,False,False
+tb_0262.jpg,development,label:sariwangi|teh hitam celup|asli,MD_367910303024,SariWangi,Teh Hitam Celup,Asli,MD 367910303024,side,usable,unseen_exact_sku,False,False,False
+tb_0263.jpg,development,label:frestea|minuman teh hijau|rasa madu,MD_668310005111,Frestea,Minuman Teh Hijau,Rasa Madu,MD 668310005111,mixed,usable,unseen_exact_sku,False,False,False
+tb_0264.jpg,development,label:greenfields|susu pasteurisasi fresh milk|summer fresh,MD_243711003100020,Greenfields,Susu Pasteurisasi Fresh Milk,Summer Fresh,MD 243711003100020,back,usable,seen_exact_id,True,False,True
+tb_0265.jpg,development,label:teh rio|minuman teh|rasa gula batu,MD_268313039040,Teh Rio,Minuman Teh,Rasa Gula Batu,MD 268313039040,front,usable,unseen_exact_sku,False,False,False
+tb_0266.jpg,development,label:scarlett|aqua reset barrier gel moisturizer|glow bright,NA18241901946,SCARLETT,Aqua Reset & Barrier Gel Moisturizer,Glow Bright,NA18241901946,front,usable,seen_exact_id,True,False,True
+tb_0267.jpg,retrospective_test,label:lay s stax|makanan ringan kentang|sour cream onion,ML_240988000700713,Lay's STAX,Makanan Ringan Kentang,Sour Cream & Onion,ML 240988000700713,mixed,usable,seen_exact_id,True,False,True
+tb_0268.jpg,development,label:cling|pembersih kaca|tanpa kaca,,Cling,Pembersih Kaca,Tanpa Kaca,,front,usable,unseen_exact_sku,False,False,False
+tb_0269.jpg,development,label:nivea|deodorant brightening hijab fresh roll on|bright fresh,NA_18210900217,NIVEA,Deodorant Brightening Hijab Fresh Roll On,Bright & Fresh,NA18210900217,front,usable,seen_exact_id,True,False,True
+tb_0270.jpg,development,image:tb 0270 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0271.jpg,development,label:gpu|krim|minyak sereh,POMQD_142712731,GPU,Krim,Minyak Sereh,POM QD 142 712 731,back,good,unseen_exact_sku,False,False,False
+tb_0272.jpg,development,label:mie sedaap|mi instan goreng|korean cheese buldak spicy chicken,MD_231510094091,Mie Sedaap,Mi Instan Goreng,Korean Cheese Buldak Spicy Chicken,MD 231510094091,front,usable,seen_exact_id,True,False,True
+tb_0273.jpg,retrospective_test,label:2 minut|mengandung nabati|alami,,2-Minut,Mengandung Nabati,Alami,,back,usable,unseen_exact_sku,False,False,False
+tb_0274.jpg,development,label:merek yang tidak terlihat|yogurt|strawberry,,merek yang tidak terlihat,Yogurt,Strawberry,,side,usable,unseen_exact_sku,False,False,False
+tb_0275.jpg,retrospective_test,label:pinkberry|eau de parfum|wild berry,NA_18230601976,PINKBERRY,Eau de Parfum,Wild Berry,NA18230601976,side,usable,unseen_exact_sku,False,False,False
+tb_0276.jpg,development,label:diamond|juice drink|guava,MD_4666280306007,Diamond,Juice Drink,Guava,MD 4666280306007,back,usable,unseen_exact_sku,False,False,False
+tb_0277.jpg,development,label:roma|biskuit kelapa|,MD_243139006100213,ROMA,Biskuit Kelapa,,MD 243139006100213,back,usable,seen_exact_id,True,True,True
+tb_0278.jpg,retrospective_test,label:kapal api|kopi bubuk|special,,Kapal Api,Kopi Bubuk,Special,,front,usable,unseen_exact_sku,False,False,False
+tb_0279.jpg,retrospective_test,label:sakatonik abc rasa jeruk|sakatonik abc|rasa jeruk,SD071530471,Sakatonik ABC Rasa Jeruk,SAKATONIK ABC,Rasa Jeruk,SD071530471,back,usable,seen_exact_id,True,False,True
+tb_0280.jpg,retrospective_test,label:tolak angin anak madu|tolak angin anak madu|madu,TR092600071,Tolak angin anak + Madu,TOLAK ANGIN ANAK + MADU,Madu,TR092600071,side,usable,seen_exact_id,True,True,True
+tb_0281.jpg,retrospective_test,label:laurier|healthy skin|non wing,,Laurier,Healthy Skin,non-wing,,front,usable,unseen_exact_sku,False,False,False
+tb_0282.jpg,development,label:mie sedaap|mi instan kuah|rasa soto,MD_242835001900386,Mie Sedaap,Mi Instan Kuah,Rasa Soto,MD 242835001900386,back,usable,seen_exact_id,True,False,True
+tb_0283.jpg,development,label:oatside|minuman oat|barista blend,MD_466628070223,OATSIDE,Minuman Oat,Barista Blend,MD 466628070223,top,good,seen_exact_id,True,False,True
+tb_0284.jpg,retrospective_test,label:pinkberry|eau de parfum|wild berry,NA_18230601976,PINKBERRY,Eau de Parfum,Wild Berry,NA18230601976,front,usable,unseen_exact_sku,False,False,False
+tb_0285.jpg,retrospective_test,label:gulaku|gula kristal putih|premium,MD_120867000100206,GULAKU,Gula Kristal Putih,Premium,MD 120867000100206,back,usable,unseen_exact_sku,False,False,False
+tb_0286.jpg,development,label:tropical|minyak goreng sawit|,MD_120919001100010,TROPICAL,Minyak Goreng Sawit,,MD 120919001100010,back,usable,unseen_exact_sku,False,False,False
+tb_0287.jpg,development,label:viva|face tonic|bengkuang,NA_18121201349,VIVA,Face Tonic,Bengkuang,NA18121201349,back,usable,unseen_exact_sku,False,False,False
+tb_0288.jpg,development,image:tb 0288 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0289.jpg,development,label:poise|luminous micellair water|,,POISE,LUMINOUS MICELLAIR WATER,,,front,usable,unseen_exact_sku,False,False,False
+tb_0290.jpg,development,image:tb 0290 jpg,,,,,,side,unidentifiable,unseen_exact_sku,False,False,False
+tb_0291.jpg,development,label:nextar|brownies|richoco,MD_272839000300716,Nextar,Brownies,Richoco,MD 272839000300716,front,usable,unseen_exact_sku,False,False,False
+tb_0292.jpg,retrospective_test,label:onemed|kasa steril|16cm x 16cm,,ONEMED,Kasa Steril,16cm x 16cm,,bottom,usable,unseen_exact_sku,False,False,False
+tb_0293.jpg,retrospective_test,label:lay s stax|makanan ringan kentang|sour cream onion,ML_240988000700713,Lay's STAX,Makanan Ringan Kentang,Sour Cream & Onion,ML 240988000700713,mixed,usable,seen_exact_id,True,False,True
+tb_0294.jpg,development,label:onemed|kasa steril|,,ONEMED,Kasa Steril,,,front,usable,unseen_exact_sku,False,False,False
+tb_0295.jpg,retrospective_test,label:psm|gula kristal putih|gula premium,MD_120867000200055,PSM,Gula Kristal Putih,Gula Premium,MD 120867000200055,bottom,usable,unseen_exact_sku,False,False,False
+tb_0296.jpg,development,image:tb 0296 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0297.jpg,retrospective_test,label:glico pocky|biskuit stik rasa cokelat|chocolate flavour,MD_835628009678,Glico Pocky,Biskuit Stik Rasa Cokelat,Chocolate Flavour,MD 835628009678,side,usable,seen_exact_id,True,False,True
+tb_0298.jpg,development,label:del monte|minuman teh hijau susu dengan popping boba|matcha popping boba,MD_568310304027,Del Monte,Minuman Teh Hijau Susu dengan Popping Boba,Matcha Popping Boba,MD 568310304027,mixed,usable,seen_exact_id,True,False,True
+tb_0299.jpg,retrospective_test,label:prochiz|keju cheddar olahan slices|original,MD_204010018080,PROCHIZ,Keju Cheddar Olahan Slices,Original,MD 204010018080,front,usable,seen_exact_id,True,False,True
+tb_0300.jpg,retrospective_test,label:lervia|sabun susu|lervia milk base,,Lervia,Sabun Susu,Lervia Milk Base,,front,usable,unseen_exact_sku,False,False,False
+tb_0301.jpg,development,label:abc|sari buah jeruk|orange,,ABC,sari buah jeruk,orange,,side,usable,unseen_exact_sku,False,False,False
+tb_0302.jpg,development,label:mentholatum acnes|acnes natural care deep pore cleanser face wash|,NA_18221203249,MENTHOLATUM ACNES,Acnes Natural Care Deep Pore Cleanser Face Wash,,NA18221203249,front,usable,seen_exact_id,True,True,True
+tb_0303.jpg,development,label:cetaphil|moisturising cream|dry to very dry sensitive skin,,Cetaphil,Moisturising Cream,"Dry to Very Dry, Sensitive Skin",,back,usable,unseen_exact_sku,False,False,False
+tb_0304.jpg,retrospective_test,label:indomaret|santan kelapa|,MD_418232010003,INDOMARET,Santan Kelapa,,MD 418232010003,back,usable,seen_exact_id,True,True,True
+tb_0305.jpg,development,label:cheetos|puffs|rasa keju,,Cheetos,Puffs,Rasa Keju,,front,usable,unseen_exact_sku,False,False,False
+tb_0306.jpg,retrospective_test,label:selection|round facial cotton|,,Selection,Round Facial Cotton,,,front,usable,unseen_exact_sku,False,False,False
+tb_0307.jpg,retrospective_test,label:gatsby|water gloss|solid,,Gatsby,Water Gloss,Solid,,front,usable,unseen_exact_sku,False,False,False
+tb_0308.jpg,retrospective_test,image:tb 0308 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0309.jpg,development,label:my baby|natural oil plus|citronella,,MY BABY,Natural Oil Plus,Citronella,,front,usable,unseen_exact_sku,False,False,False
+tb_0310.jpg,retrospective_test,label:sunsilk|soft shampoo|smooth,NA18231000363,SUNSILK,Soft & Shampoo,Smooth,NA18231000363,back,usable,seen_exact_id,True,False,True
+tb_0311.jpg,development,label:scotch brite|scrub sponge|,,Scotch-Brite,Scrub Sponge,,,front,usable,unseen_exact_sku,False,False,False
+tb_0312.jpg,retrospective_test,label:ot crystalin aeon|air minum dalam kemasan|air mineral,MD_122882015100309,OT CRYSTALIN (AEON),Air Minum Dalam Kemasan,Air Mineral,MD 122882015100309,partial,usable,seen_exact_id,True,False,True
+tb_0313.jpg,development,label:cap lang|minyak kayu putih|,,CAP LANG,Minyak Kayu Putih,,,back,good,unseen_exact_sku,False,False,False
+tb_0314.jpg,development,label:diabetasol|sweetener|,,Diabetasol,Sweetener,,,back,usable,unseen_exact_sku,False,False,False
+tb_0315.jpg,development,image:tb 0315 jpg,,,,,,partial,unidentifiable,unseen_exact_sku,False,False,False
+tb_0316.jpg,development,label:sari roti|roti sobek isi|cokelat sarikaya,MD_235410305210,Sari Roti,Roti Sobek Isi,Cokelat Sarikaya,MD 235410305210,front,usable,seen_exact_id,True,False,True
+tb_0317.jpg,development,label:kewpie|salad dressing|caesar,MD_222871000300947,KEWPIE,Salad Dressing,Caesar,MD 222871000300947,front,usable,seen_exact_id,True,False,True
+tb_0318.jpg,development,label:nivea|deodorant brightening hijab fresh roll on|bright fresh,NA_18210900217,NIVEA,Deodorant Brightening Hijab Fresh Roll On,Bright & Fresh,NA18210900217,front,usable,seen_exact_id,True,False,True
+tb_0319.jpg,development,image:tb 0319 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0320.jpg,development,label:salonpas|gel|,QL031700081,Salonpas,Gel,,QL031700081,side,usable,seen_exact_id,True,False,True
+tb_0321.jpg,development,label:curcuma plus|support appetite|,SD041618351,Curcuma Plus,Support Appetite,,SD041618351,back,usable,unseen_exact_sku,False,False,False
+tb_0322.jpg,development,label:mie sedaap|mi instan kuah|rasa kari ayam,MD_242835001300386,Mie Sedaap,Mi Instan Kuah,Rasa Kari Ayam,MD 242835001300386,front,usable,seen_exact_id,True,False,True
+tb_0323.jpg,development,label:derma angel|acne patch|original ultra thin day night invisible,AKL_11603814707,Derma Angel,Acne Patch,Original Ultra Thin Day & Night (Invisible),AKL 11603814707,side,usable,unseen_exact_sku,False,False,False
+tb_0324.jpg,development,label:miranda|hair color|mc 1 natural black 2 0,NA_11151002171,MIRANDA,Hair Color,MC-1 Natural Black 2.0,NA11151002171,top,usable,seen_exact_id,True,False,True
+tb_0325.jpg,development,label:gulaku|gula tebu putih|premium,,GULAKU,Gula Tebu Putih,Premium,,front,usable,unseen_exact_sku,False,False,False
+tb_0326.jpg,development,label:garuda|pilus|rasa mi goreng,MD_241188000900138,GARUDA,Pilus,Rasa Mi Goreng,MD 241188000900138,back,usable,seen_exact_id,True,False,True
+tb_0327.jpg,retrospective_test,label:tehbotol sosro|minuman teh melati|original,,Tehbotol Sosro,Minuman Teh Melati,Original,,back,usable,unseen_exact_sku,False,False,False
+tb_0328.jpg,development,label:nestle goodnes|susu steril|kurma madu dan habbatussauda,MD_253711000100051,Nestle GOODNES,Susu Steril,"Kurma, Madu, dan Habbatussauda",MD 253711000100051,front,usable,unseen_exact_sku,False,False,False
+tb_0329.jpg,retrospective_test,label:milku|susu uht|stroberi,MD_222811002200438,MILKU,Susu UHT,Stroberi,MD 222811002200438,back,usable,seen_exact_id,True,False,True
+tb_0330.jpg,retrospective_test,label:gpu|gosok|halal,,GPU,Gosok,Halal,,side,usable,unseen_exact_sku,False,False,False
+tb_0331.jpg,development,label:mr natta|nata de coco jelly|leci,,Mr. Natta,Nata de Coco & Jelly,Leci,,back,usable,unseen_exact_sku,False,False,False
+tb_0332.jpg,development,label:walens|choco choco soes|susu kering,,Walens,Choco Choco Soes,Susu Kering,,bottom,usable,unseen_exact_sku,False,False,False
+tb_0333.jpg,development,label:teh cap poci|teh hitam|,,Teh Cap Poci,Teh Hitam,,,side,good,unseen_exact_sku,False,False,False
+tb_0334.jpg,retrospective_test,label:nestle goodnes|susu cair|kurma,MD253711000100051,Nestle GOODNES,Susu Cair,Kurma,MD 253711000100051,back,usable,unseen_exact_sku,False,False,False
+tb_0335.jpg,development,image:tb 0335 jpg,,,,,,top,unidentifiable,unseen_exact_sku,False,False,False
+tb_0336.jpg,development,label:frestea|minuman teh hijau|madu dengan mint,MD_222882000600395,FRESTEA,Minuman Teh Hijau,Madu dengan Mint,MD 222882000600395,mixed,usable,seen_exact_id,True,False,True
+tb_0337.jpg,development,label:mie sedaap|mi instan kuah|rasa soto,MD_242835001900386,Mie Sedaap,Mi Instan Kuah,Rasa Soto,MD 242835001900386,back,usable,seen_exact_id,True,False,True
+tb_0338.jpg,retrospective_test,label:afis life|brownies crispy almond oat|double cheese,MD_243739005400404,AFIS Life,Brownies Crispy Almond Oat,Double Cheese,MD 243739005400404,front,usable,unseen_exact_sku,False,False,False
+tb_0339.jpg,development,label:cap lang|minyak kayu putih|,,CAP LANG,Minyak Kayu Putih,,,front,usable,unseen_exact_sku,False,False,False
+tb_0340.jpg,development,label:ladang lima|kukis|almond blackmond,MD236237003944,Ladang Lima,Kukis,Almond / Blackmond,MD 236237003944,front,usable,seen_exact_id,True,False,True
+tb_0341.jpg,development,label:chupa chups|jeli|panda bears,,Chupa Chups,Jeli,Panda Bears,,front,usable,unseen_exact_sku,False,False,False
+tb_0342.jpg,development,label:nipis madu|minuman berkarbonasi|jeruk nipis dan madu,MD_223782000400043,NIPIS MADU,Minuman Berkarbonasi,Jeruk Nipis dan Madu,MD 223782000400043,partial,good,unseen_exact_sku,False,False,False
+tb_0343.jpg,development,label:bpom ri|bpom ri|,,BPOM RI,BPOM RI,,,bottom,usable,unseen_exact_sku,False,False,False
+tb_0344.jpg,development,label:enervon c|multivitamin|,SD_011500991,ENERVON-C,Multivitamin,,SD 011500991,back,usable,unseen_exact_sku,False,False,False
+tb_0345.jpg,retrospective_test,label:afis life|brownies crispy almond oat|choco almond,MD_243739004900404,AFIS Life,Brownies Crispy Almond Oat,Choco Almond,MD 243739004900404,front,usable,unseen_exact_sku,False,False,False
+tb_0346.jpg,development,image:tb 0346 jpg,,,,,,bottom,unidentifiable,unseen_exact_sku,False,False,False
+tb_0347.jpg,retrospective_test,label:instance|hand sanitizer liquid|spray,PKD_20501320705,Instance,Hand Sanitizer Liquid,Spray,PKD 20501320705,back,usable,unseen_exact_sku,False,False,False
+tb_0348.jpg,development,label:kara|krim kelapa santan siap pakai lemak nabati 24|,MD_240427000400048,KARA,Krim Kelapa Santan Siap Pakai Lemak Nabati +/-24%,,MD 240427000400048,side,usable,seen_exact_id,True,True,True
+tb_0349.jpg,retrospective_test,label:2tang|teh melati|premium,,2Tang,Teh Melati,Premium,,front,usable,unseen_exact_sku,False,False,False

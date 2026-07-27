@@ -1,0 +1,43 @@
+{
+  "analysis_label": "retrospective_product_disjoint_fixed_policy_evaluation",
+  "warning": "All 349 images influenced historical rule/threshold development. The retrospective_test subset is product-disjoint but not genuinely untouched. Do not describe it as a prospective held-out test set.",
+  "seed": 42,
+  "test_fraction_target": 0.3,
+  "n_images": 349,
+  "n_product_groups": 301,
+  "n_development": 244,
+  "n_retrospective_test": 105,
+  "kb_rows": 17423,
+  "input_files": {
+    "fast": {
+      "path": "evaluation_per_image/MAIN_FAST_PADDLEOCR_QWEN25_FIXED25B_FIXED25B_BPV_EVAL.csv",
+      "sha256": "7bc086fb7c907e8ed0dadc7c0fe0963dbf21d21abcd195fc2cb362f0f642760f"
+    },
+    "deep": {
+      "path": "evaluation_per_image/MAIN_DEEP_PADDLEOCR_QWEN25VL_FIXED25B_FIXED25B_BPV_EVAL.csv",
+      "sha256": "2aeb236bae7fe8af1a40c6443bd52c719acdc17ad73817fbfe551b6384eafd94"
+    },
+    "v5": {
+      "path": "evaluation_per_image/MAIN_QWEN25VL_SMART_GATED_V5.csv",
+      "sha256": "54858da3395fa7c444748af41e3c7e222d48bdceff5c8264be4ac46f6747eed8"
+    },
+    "v6": {
+      "path": "evaluation_per_image/MAIN_QWEN25VL_SMART_GATED_V6.csv",
+      "sha256": "46879351a594f211b5416853d808c1d27d3b4b8dc2970da367f487b992d96d72"
+    },
+    "kb": {
+      "path": "../bpom_product_knowledge_flat_dedup.csv",
+      "sha256": "5fa9549f8e531b6b158b86e9a40c866cab3dd2ce0b842656348ef10c40a4de43"
+    }
+  },
+  "kb_seen_definition": {
+    "seen_exact_id": "GT product_id or BPOM identifier exactly matches KB.",
+    "seen_exact_label": "Normalized GT brand/product and, when present, variant exactly match a KB entry.",
+    "unseen_exact_sku": "Neither exact identifier nor exact label matched."
+  },
+  "policy_mapping": {
+    "BSP": "SMART-GATED V5",
+    "SSP": "SMART-GATED V6"
+  },
+  "confidence_interval": "Two-sided 95% Clopper-Pearson exact binomial."
+}

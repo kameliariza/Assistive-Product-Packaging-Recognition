@@ -1,0 +1,13 @@
+system,system_type,kb_status,eligible_n,evaluated_or_spoken_n,correct_n,metric_name,metric_pct,metric_ci95_low_pct,metric_ci95_high_pct,coverage_pct
+FAST,always_answer_route,seen_exact_id,51,51,26,brand_or_product_accuracy,50.98,36.6,65.25,100.0
+FAST,always_answer_route,seen_exact_label,0,0,0,brand_or_product_accuracy,,,,
+FAST,always_answer_route,unseen_exact_sku,48,48,8,brand_or_product_accuracy,16.67,7.48,30.22,100.0
+DEEP,always_answer_route,seen_exact_id,51,51,33,brand_or_product_accuracy,64.71,50.07,77.57,100.0
+DEEP,always_answer_route,seen_exact_label,0,0,0,brand_or_product_accuracy,,,,
+DEEP,always_answer_route,unseen_exact_sku,48,48,19,brand_or_product_accuracy,39.58,25.77,54.73,100.0
+BSP / SMART-GATED V5,selective_policy,seen_exact_id,51,8,7,spoken_precision,87.5,47.35,99.68,15.69
+BSP / SMART-GATED V5,selective_policy,seen_exact_label,0,0,0,spoken_precision,,,,
+BSP / SMART-GATED V5,selective_policy,unseen_exact_sku,48,1,1,spoken_precision,100.0,2.5,100.0,2.08
+SSP / SMART-GATED V6,selective_policy,seen_exact_id,51,5,5,spoken_precision,100.0,47.82,100.0,9.8
+SSP / SMART-GATED V6,selective_policy,seen_exact_label,0,0,0,spoken_precision,,,,
+SSP / SMART-GATED V6,selective_policy,unseen_exact_sku,48,1,1,spoken_precision,100.0,2.5,100.0,2.08

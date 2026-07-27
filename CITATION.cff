@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or its evaluation artifacts, please cite it."
+title: "Journal1 FIXED26 FAST/DEEP Reproducibility Package"
+type: software
+authors:
+  - name: "BPV Assistive Product Recognition contributors"
+version: 1.0.0
+date-released: 2026-07-27
+license: MIT
+abstract: >-
+  A cleaned reproducibility core for the FIXED26 FAST and DEEP packaged-product
+  recognition routes, including verbatim Qwen prompts and evaluation artifacts.
