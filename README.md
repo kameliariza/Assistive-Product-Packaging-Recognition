@@ -115,7 +115,7 @@ python -m unittest discover -s tests -v
 The tests verify prompt construction, FAST's no-VLM guarantee, DEEP fallback, image
 payload creation, and conservative routing without contacting Ollama.
 
-## Retrospective reviewer analyses
+## Retrospective extended analyses
 
 Run the product-disjoint split, exact-KB leakage audit, and exact binomial
 confidence intervals with the frozen experiment outputs:
@@ -135,6 +135,23 @@ Methodological warning: all 349 images influenced historical rule or threshold
 development. The generated test subset is product-disjoint, but it is a
 retrospective fixed-policy evaluation—not a genuinely untouched prospective test
 set. A new external dataset is still required for the strongest held-out claim.
+
+## Prospective untouched test set
+
+The historical `raw_images` pool cannot be repurposed as a new untouched test:
+all 1,807 image hashes already occur in the frozen split manifest. The repository
+therefore includes a prospective collection protocol and a hash-gated builder:
+
+```bash
+python tools/build_untouched_test_set.py \
+  --incoming ../new_capture_raw \
+  --output-dir ../new_test_untouched_local \
+  --historical-manifest ../dataset_splits/master_split.csv
+```
+
+See `docs/NEW_TEST_PROTOCOL.md` and `data/new_test_untouched/README.md`. The tool
+copies only hash-novel images, anonymizes their filenames, and writes an auditable
+manifest, annotation template, rejection log, and JSON audit summary.
 
 ## Evaluation artifacts
 
