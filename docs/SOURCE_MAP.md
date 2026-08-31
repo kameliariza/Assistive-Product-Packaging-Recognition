@@ -14,6 +14,8 @@ prompt, payload, image, and routing settings.
 | Conservative VLM merge | same file, lines 1693-1755 |
 | VLM fallback reasons | same file, lines 2889-2930 |
 | FAST hard-disable behavior | `app_scanner/scan_FIXED26_FAST_batch_001.py`, lines 6928-6997 |
+| Contour-based ROI extraction | `app_scanner/scan_FIXED26_DEEP_batch_001.py`, `auto_crop_object_lens()`, lines 797-880 |
+| Packaging/category screening | `app_scanner/scan_FIXED26_DEEP_batch_001.py`, `category_for_object()` and `choose_prediction_after_lens()` router, lines 8300-8500 |
 
 The experimental files for batches 001-004 contain the same prompts. Batch
 differences are limited to input paths and generated metadata.
